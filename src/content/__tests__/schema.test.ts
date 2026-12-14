@@ -24,7 +24,7 @@ describe('content schemas', () => {
   it('accepts the seed notes bank', () => {
     const bank = parseBank(notesBank);
     expect(bank.kind).toBe('notes');
-    expect(bank.items).toHaveLength(24);
+    expect(bank.items).toHaveLength(25);
   });
 
   it('accepts the seed mains bank', () => {

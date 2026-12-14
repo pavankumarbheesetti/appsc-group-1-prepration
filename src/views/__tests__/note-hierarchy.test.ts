@@ -216,7 +216,7 @@ describe('Learn Notes — numbered sections and nested contents', () => {
     expect(group(0).querySelector('.toc-link')?.getAttribute('aria-current')).toBe('location');
     // Find a note with sections and move the tracker into its 2nd section.
     const groups = [...side.querySelectorAll<HTMLElement>('li.toc-group')];
-    const gi = groups.findIndex((g) => g.querySelectorAll('.toc-sublink').length > 1);
+    const gi = groups.findIndex((g, i) => i > 0 && g.querySelectorAll('.toc-sublink').length > 1);
     expect(gi).toBeGreaterThan(0);
     __setTocCurrentForTests(gi, 1);
     expect(group(0).classList.contains('is-current')).toBe(false);

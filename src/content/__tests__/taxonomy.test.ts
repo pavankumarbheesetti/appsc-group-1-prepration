@@ -74,7 +74,7 @@ describe('taxonomy loader', () => {
     expect(ivc?.meta.band).toBe('A');
     // The IVC banks are grouped in by subtopicId.
     expect(ivc?.mcqs).toHaveLength(ivcMcqBank.items.length);
-    expect(ivc?.notes).toHaveLength(24);
+    expect(ivc?.notes).toHaveLength(25);
     expect(ivc?.mains).toHaveLength(8);
   });
 
@@ -86,8 +86,9 @@ describe('taxonomy loader', () => {
     // Re-authored to a lean, coverage-driven exam-level bank (3 refreshers + 16 exam,
     // incl. an added chronology item from the review pipeline).
     // +13 MCQs closing the Stone Age fact universe (content/facts, 2026-10-17).
-    expect(stone?.mcqs).toHaveLength(60);
-    expect(stone?.notes).toHaveLength(16);
+    // +8 Start Here MCQs (2026-12-15).
+    expect(stone?.mcqs).toHaveLength(68);
+    expect(stone?.notes).toHaveLength(17);
     expect(stone?.mains).toHaveLength(3);
     // Batch-1 rollout: the subtopic now declares an examPoints checklist that its
     // bank covers 100% (exam-point coverage, not the band-target fallback).
