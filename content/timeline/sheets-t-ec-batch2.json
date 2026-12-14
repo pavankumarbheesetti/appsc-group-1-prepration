@@ -1,0 +1,670 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ec-rbi",
+      "part": "Economy",
+      "title": "RBI, money and banking",
+      "order": 4,
+      "intro": "The headman of the country's money: tools, MPC, money measures, banks and the latest rates (4 December 2026).",
+      "keys": [
+        {
+          "id": "bp-ec-rbi",
+          "name": "Big picture: the water board of money",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A water board that fills the tank: repo is the refill price"
+            },
+            {
+              "k": "The one idea",
+              "v": "Raise rates and reserves to cool prices; cut them to push growth"
+            },
+            {
+              "k": "Now",
+              "v": "Repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25% (4 December 2026)"
+            },
+            {
+              "k": "Who decides",
+              "v": "MPC: six members, Governor chairs, target 4% plus or minus 2%"
+            }
+          ],
+          "hook": "35-49-69; repo 6.00",
+          "traps": [
+            "SDF is the floor; MSF is the ceiling",
+            "CRR is cash with the RBI; SLR is held by the bank itself"
+          ]
+        },
+        {
+          "id": "rbi-tools",
+          "name": "Tools and direction",
+          "tag": "Tools",
+          "rows": [
+            {
+              "k": "Repo",
+              "v": "Rate banks pay the RBI; raise to fight inflation"
+            },
+            {
+              "k": "SDF (2022)",
+              "v": "Floor of the corridor; no collateral"
+            },
+            {
+              "k": "MSF and Bank Rate",
+              "v": "Ceiling of the corridor"
+            },
+            {
+              "k": "CRR",
+              "v": "Cash with the RBI; raise to soak up money"
+            },
+            {
+              "k": "SLR",
+              "v": "Safe assets held by the bank"
+            },
+            {
+              "k": "OMO",
+              "v": "Sell securities to drain money"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cycle",
+          "name": "Rate moves 2025-26",
+          "tag": "Rates",
+          "rows": [
+            {
+              "k": "2025",
+              "v": "Cuts of 125 bps to 5.25% by December 2025"
+            },
+            {
+              "k": "7 Oct 2026",
+              "v": "Hike of 25 bps to 5.50%; first since February 2023"
+            },
+            {
+              "k": "4 Dec 2026",
+              "v": "Hike of 50 bps to 6.00%; calibrated tightening"
+            },
+            {
+              "k": "Forecast 4 Dec",
+              "v": "FY27 growth 7.5%; CPI inflation 5.3%"
+            }
+          ]
+        },
+        {
+          "id": "rbi-mpc",
+          "name": "MPC",
+          "tag": "Body",
+          "rows": [
+            {
+              "k": "Set up",
+              "v": "2016, Section 45ZB of the RBI Act"
+            },
+            {
+              "k": "Members",
+              "v": "Six: three from the RBI, three external"
+            },
+            {
+              "k": "Chair",
+              "v": "RBI Governor, with casting vote"
+            },
+            {
+              "k": "Target",
+              "v": "CPI 4%, band 2% to 6%"
+            }
+          ]
+        },
+        {
+          "id": "rbi-dates",
+          "name": "RBI and bank dates",
+          "tag": "History",
+          "rows": [
+            {
+              "k": "1926",
+              "v": "Hilton Young Commission"
+            },
+            {
+              "k": "1 April 1935",
+              "v": "RBI begins in Calcutta"
+            },
+            {
+              "k": "1 January 1949",
+              "v": "RBI nationalised"
+            },
+            {
+              "k": "19 July 1969",
+              "v": "14 banks nationalised"
+            },
+            {
+              "k": "15 April 1980",
+              "v": "6 more banks nationalised"
+            },
+            {
+              "k": "2002 and 2016",
+              "v": "SARFAESI and IBC"
+            }
+          ]
+        },
+        {
+          "id": "rbi-money",
+          "name": "Money measures",
+          "tag": "Money",
+          "rows": [
+            {
+              "k": "M0",
+              "v": "Reserve money"
+            },
+            {
+              "k": "M1",
+              "v": "Narrow money"
+            },
+            {
+              "k": "M3",
+              "v": "M1 plus time deposits; broad money"
+            },
+            {
+              "k": "Multiplier",
+              "v": "1 ÷ reserve ratio; 20% gives 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec-fiscal",
+      "part": "Economy",
+      "title": "Budget, deficits, GST and Finance Commission",
+      "order": 5,
+      "intro": "A family budget scaled up: deficits and their formulas, FRBM, GST, and how the Centre shares taxes.",
+      "keys": [
+        {
+          "id": "bp-ec-fiscal",
+          "name": "Big picture: the family budget",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Salary, spending and a loan: the gap is the deficit"
+            },
+            {
+              "k": "The one idea",
+              "v": "Fiscal deficit equals the borrowing need"
+            },
+            {
+              "k": "GST",
+              "v": "101st Amendment; 1 July 2017; Council under Article 279A"
+            },
+            {
+              "k": "Latest",
+              "v": "Budget 2026-27: 4.3% fiscal deficit target; GST 2.0 from 22 September 2025"
+            }
+          ],
+          "hook": "112-279A-280",
+          "traps": [
+            "Primary deficit = fiscal deficit minus interest",
+            "Budget is presented on 1 February since 2017"
+          ]
+        },
+        {
+          "id": "fi-def",
+          "name": "Deficits",
+          "tag": "Formulas",
+          "rows": [
+            {
+              "k": "Revenue deficit",
+              "v": "Revenue expenditure − revenue receipts"
+            },
+            {
+              "k": "Fiscal deficit",
+              "v": "Total expenditure − receipts other than borrowing"
+            },
+            {
+              "k": "Primary deficit",
+              "v": "Fiscal deficit − interest"
+            },
+            {
+              "k": "Sum",
+              "v": "100, 70 and 12 give 30 and 18"
+            }
+          ]
+        },
+        {
+          "id": "fi-art",
+          "name": "Budget Articles and funds",
+          "tag": "Budget",
+          "rows": [
+            {
+              "k": "112",
+              "v": "Annual Financial Statement"
+            },
+            {
+              "k": "113",
+              "v": "Demands for grants"
+            },
+            {
+              "k": "114",
+              "v": "Appropriation Bill"
+            },
+            {
+              "k": "116",
+              "v": "Vote on account"
+            },
+            {
+              "k": "Funds",
+              "v": "Consolidated, Public Account, Contingency"
+            }
+          ]
+        },
+        {
+          "id": "fi-gst",
+          "name": "GST",
+          "tag": "GST",
+          "rows": [
+            {
+              "k": "Amendment",
+              "v": "101st, 2016; Assam first to ratify"
+            },
+            {
+              "k": "Date",
+              "v": "1 July 2017"
+            },
+            {
+              "k": "Taxes",
+              "v": "CGST, SGST, IGST; destination-based"
+            },
+            {
+              "k": "Council",
+              "v": "Centre 1/3, States 2/3, decisions by 3/4"
+            },
+            {
+              "k": "GST 2.0",
+              "v": "5%, 18%, 40% from 22 September 2025"
+            },
+            {
+              "k": "Outside",
+              "v": "Petroleum and alcohol for human consumption"
+            }
+          ]
+        },
+        {
+          "id": "fi-fc",
+          "name": "Finance Commission",
+          "tag": "FC",
+          "rows": [
+            {
+              "k": "Article",
+              "v": "280; every five years"
+            },
+            {
+              "k": "14th",
+              "v": "Y.V. Reddy; 42%"
+            },
+            {
+              "k": "15th",
+              "v": "N.K. Singh; 41%"
+            },
+            {
+              "k": "16th",
+              "v": "Arvind Panagariya; 2026-31; 41% kept; tabled 1 February 2026"
+            }
+          ]
+        },
+        {
+          "id": "fi-frbm",
+          "name": "FRBM",
+          "tag": "Law",
+          "rows": [
+            {
+              "k": "Act",
+              "v": "2003"
+            },
+            {
+              "k": "Target",
+              "v": "Fiscal deficit 3% of GDP"
+            },
+            {
+              "k": "N.K. Singh Committee",
+              "v": "Debt anchor 60% (Centre 40, States 20)"
+            },
+            {
+              "k": "Escape clause",
+              "v": "Calamity, security, structural reform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec-reforms",
+      "part": "Economy",
+      "title": "1991 reforms, BoP, FDI and the WTO",
+      "order": 6,
+      "intro": "Two weeks of imports in the till: the 1991 crisis, what changed, and the rules of world trade.",
+      "keys": [
+        {
+          "id": "bp-ec-reforms",
+          "name": "Big picture: the family shop opens its doors",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A shop that pledged its gold, dropped old permits, and opened to the world"
+            },
+            {
+              "k": "The one idea",
+              "v": "The 1991 balance-of-payments crisis forced LPG"
+            },
+            {
+              "k": "Leaders",
+              "v": "P.V. Narasimha Rao and Manmohan Singh"
+            },
+            {
+              "k": "Then",
+              "v": "1994 convertible, 1995 WTO, 1999 FEMA, 2002 Competition Act"
+            }
+          ],
+          "hook": "91-92-94-95",
+          "traps": [
+            "Reserves could pay for only about two weeks of imports (NCERT)",
+            "FEMA replaced FERA, not MRTP"
+          ]
+        },
+        {
+          "id": "rf-1991",
+          "name": "1991 in order",
+          "tag": "History",
+          "rows": [
+            {
+              "k": "1 and 3 July",
+              "v": "Rupee devalued in two steps"
+            },
+            {
+              "k": "24 July",
+              "v": "New Industrial Policy"
+            },
+            {
+              "k": "1992",
+              "v": "SEBI gets statutory power"
+            },
+            {
+              "k": "1994",
+              "v": "Current-account convertibility"
+            },
+            {
+              "k": "1999",
+              "v": "FEMA replaces FERA"
+            },
+            {
+              "k": "2002",
+              "v": "Competition Act replaces MRTP"
+            }
+          ]
+        },
+        {
+          "id": "rf-bop",
+          "name": "BoP accounts",
+          "tag": "BoP",
+          "rows": [
+            {
+              "k": "Current",
+              "v": "Goods, services, income, transfers"
+            },
+            {
+              "k": "Capital",
+              "v": "Capital transfers and non-produced assets"
+            },
+            {
+              "k": "Financial",
+              "v": "FDI, portfolio, reserve assets"
+            },
+            {
+              "k": "Pattern",
+              "v": "Goods deficit; services surplus"
+            }
+          ]
+        },
+        {
+          "id": "rf-fdi",
+          "name": "FDI versus FPI",
+          "tag": "Investment",
+          "rows": [
+            {
+              "k": "FDI",
+              "v": "Long term; control; DPIIT and RBI under FEMA"
+            },
+            {
+              "k": "FPI",
+              "v": "Short term; no control; SEBI"
+            },
+            {
+              "k": "Risk",
+              "v": "FPI can leave fast"
+            }
+          ]
+        },
+        {
+          "id": "rf-wto",
+          "name": "WTO",
+          "tag": "WTO",
+          "rows": [
+            {
+              "k": "Dates",
+              "v": "GATT 1947; Marrakesh 15 April 1994; WTO 1 January 1995"
+            },
+            {
+              "k": "HQ",
+              "v": "Geneva"
+            },
+            {
+              "k": "Principles",
+              "v": "MFN; National Treatment"
+            },
+            {
+              "k": "Agreements",
+              "v": "AoA, TRIPS, TRIMS, GATS"
+            },
+            {
+              "k": "Boxes",
+              "v": "Amber, Blue, Green"
+            },
+            {
+              "k": "Bali 2013",
+              "v": "Trade Facilitation Agreement; Peace Clause"
+            }
+          ]
+        },
+        {
+          "id": "rf-fta",
+          "name": "Trade policy and deals",
+          "tag": "Trade",
+          "rows": [
+            {
+              "k": "FTP 2023",
+              "v": "From 1 April 2023; US$2 trillion exports by 2030"
+            },
+            {
+              "k": "UAE and Australia",
+              "v": "CEPA and ECTA, 2022"
+            },
+            {
+              "k": "EFTA",
+              "v": "TEPA in force 1 October 2025"
+            },
+            {
+              "k": "UK",
+              "v": "CETA signed 24 July 2025"
+            },
+            {
+              "k": "RCEP",
+              "v": "India left in November 2019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec-poverty",
+      "part": "Economy",
+      "title": "Poverty and unemployment",
+      "order": 7,
+      "intro": "A basket on the street and idle hands on the farm: poverty lines, the MPI, types of unemployment and PLFS.",
+      "keys": [
+        {
+          "id": "bp-ec-pov",
+          "name": "Big picture: the basket and the idle hands",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "The cost of a basket of needs draws the line; idle farm workers show hidden joblessness"
+            },
+            {
+              "k": "The one idea",
+              "v": "Income alone misses health and schooling, so the MPI was added"
+            },
+            {
+              "k": "Numbers",
+              "v": "Tendulkar 21.9%, Rangarajan 29.5% for 2011-12; MPI 29.17% to 11.28%"
+            },
+            {
+              "k": "Work data",
+              "v": "PLFS 2023-24: unemployment rate 3.2%, LFPR 60.1%"
+            }
+          ],
+          "hook": "T 21.9, R 29.5; 12 indicators",
+          "traps": [
+            "National MPI has 12 indicators; Global MPI has 10",
+            "Rangarajan's line was not officially adopted"
+          ]
+        },
+        {
+          "id": "pv-line",
+          "name": "Poverty line committees",
+          "tag": "Poverty",
+          "rows": [
+            {
+              "k": "Alagh 1979",
+              "v": "2,400 kcal rural; 2,100 kcal urban"
+            },
+            {
+              "k": "Lakdawala 1993",
+              "v": "State-specific lines"
+            },
+            {
+              "k": "Tendulkar",
+              "v": "Report December 2009; 21.9% in 2011-12"
+            },
+            {
+              "k": "Rangarajan 2014",
+              "v": "29.5% in 2011-12"
+            },
+            {
+              "k": "Absolute and relative",
+              "v": "Fixed minimum against comparison with others"
+            }
+          ]
+        },
+        {
+          "id": "pv-mpi",
+          "name": "Multidimensional poverty",
+          "tag": "MPI",
+          "rows": [
+            {
+              "k": "Method",
+              "v": "Alkire-Foster counting"
+            },
+            {
+              "k": "Global MPI",
+              "v": "OPHI and UNDP; 3 dimensions, 10 indicators"
+            },
+            {
+              "k": "National MPI",
+              "v": "NITI Aayog; 3 dimensions, 12 indicators; NFHS"
+            },
+            {
+              "k": "Result",
+              "v": "29.17% (2013-14) to 11.28% (2022-23); 24.82 crore out"
+            }
+          ]
+        },
+        {
+          "id": "pv-unemp",
+          "name": "Types of unemployment",
+          "tag": "Jobs",
+          "rows": [
+            {
+              "k": "Structural",
+              "v": "Skills do not match jobs"
+            },
+            {
+              "k": "Frictional",
+              "v": "Gap between jobs"
+            },
+            {
+              "k": "Cyclical",
+              "v": "Follows the business cycle"
+            },
+            {
+              "k": "Disguised",
+              "v": "Extra workers; zero marginal product"
+            },
+            {
+              "k": "Educated",
+              "v": "Qualified youth without work"
+            },
+            {
+              "k": "Technological",
+              "v": "Machines replace workers"
+            }
+          ]
+        },
+        {
+          "id": "pv-plfs",
+          "name": "PLFS terms",
+          "tag": "Survey",
+          "rows": [
+            {
+              "k": "Body",
+              "v": "NSO under MoSPI; started 2017"
+            },
+            {
+              "k": "Usual status",
+              "v": "365-day reference"
+            },
+            {
+              "k": "CWS",
+              "v": "7-day reference; one hour counts"
+            },
+            {
+              "k": "LFPR and WPR",
+              "v": "Labour force and employed, each ÷ population"
+            },
+            {
+              "k": "Unemployment rate",
+              "v": "Unemployed ÷ labour force × 100"
+            }
+          ]
+        },
+        {
+          "id": "pv-schemes",
+          "name": "Schemes",
+          "tag": "Schemes",
+          "rows": [
+            {
+              "k": "MGNREGA",
+              "v": "Passed 23 August 2005; launched 2 February 2006 at Bandlapalli, Anantapur"
+            },
+            {
+              "k": "VB-G RAM G",
+              "v": "Replaced MGNREGA from 1 July 2026; 125 days; 60:40"
+            },
+            {
+              "k": "Others",
+              "v": "PMEGP, DDU-GKY, Stand-Up India, e-Shram, DAY-NRLM"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
