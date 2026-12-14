@@ -4,6 +4,28 @@
   "topic": "Mensuration (Area & Volume)",
   "items": [
     {
+      "id": "ment-mensuration-note-start-here",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "title": "Start Here — Mensuration: A Fence, a Floor and a Tank (from zero)",
+      "body": "## In one line\n\nMensuration is measuring shapes: the length around them (perimeter), the flat space inside them (area) and the space inside a solid (volume). Each shape has one formula to learn.\n\n## Start with the story\n\nA farmer has a rectangular field **40 m long and 25 m wide**. He wants to fence it, then sow it.\n\n1. The **fence** goes around the edge, so he needs the **perimeter**: 2 x (40 + 25) = **130 m**.\n2. The **seed** covers the surface, so he needs the **area**: 40 x 25 = **1,000 square metres**.\n3. If he doubles both sides, the fence doubles to 260 m, but the area becomes **4,000**, which is four times as much.\n\nLength and area grow at different rates. Most wrong answers come from mixing the two.\n\n## Why it exists\n\n- Land, paint, tiles, water tanks and pipes all need a measured amount.\n- Area grows with the **square** of the size, and volume with the **cube**.\n- APPSC asks one or two area or volume questions in most papers.\n\n## The picture: a wall, a floor and a tank\n\n| In the picture | In the topic |\n|---|---|\n| A fence around the field | **Perimeter**, measured in metres |\n| The floor tiles | **Area**, measured in square metres |\n| The water in a tank | **Volume**, measured in cubic metres |\n| Paint on the outside of the tank | **Surface area** |\n\n## Cause and effect, in order\n\n**Flat shapes**\n1. **Rectangle**: area = l x b; perimeter = 2(l + b).\n2. **Square**: area = a squared; perimeter = 4a.\n3. **Triangle**: area = half x base x height. Base 10 and height 8 give **40**.\n4. **Circle**: area = pi x r squared; circumference = 2 x pi x r. Use pi = 22/7 when the radius is a multiple of 7. With r = 7: area **154**, circumference **44**.\n\n**Solids**\n1. **Cube** of side a: volume **a cubed**, surface area **6 a squared**. Side 5 gives 150.\n2. **Cuboid**: volume = l x b x h. For 5 x 4 x 3 it is **60**.\n3. **Cylinder**: volume = pi r squared h. With r = 7 and h = 10 it is **1,540**.\n4. **Cone**: volume = one-third pi r squared h. With r = 3 and h = 7 it is **66**.\n5. **Sphere**: surface = 4 pi r squared; volume = 4/3 pi r cubed.\n6. **Hemisphere**: total surface = **3 pi r squared**.\n\n**Units**\n1. **1 cubic metre = 1,000 litres.**\n2. **1 hectare = 10,000 square metres.**\n\n## Shortcuts and tricks\n\n| Trick | How it saves time |\n|---|---|\n| **Double the side, the area is x 4; the volume is x 8** | No formula needed for ratio questions |\n| **If a side grows by x%, the area grows by (2x + x squared / 100)%** | 10% more on a side gives 21% more area |\n| **Cone = one-third of the cylinder** with the same r and h | Find the cylinder first, then divide by 3 |\n| **Radius a multiple of 7: use 22/7** | The 7 cancels and you avoid decimals |\n| **Cost of tiles = area x rate** | A floor of 8 m by 6 m at Rs 50 per square metre costs 48 x 50 = **Rs 2,400** |\n| **Equilateral triangle area = (root 3 / 4) x side squared** | No height needed |\n| **Perimeter fixed: the square has the largest area** | Quick check in maximum-area questions |\n| **Cube diagonal = a x root 3** | Side 3 gives 3 root 3 |\n\n## Hooks to remember\n\n- **Fence is perimeter. Seed is area. Water is volume.**\n- **Square for area, cube for volume** when the size changes.\n- **Cone is a third of a cylinder.**\n- **22/7 for radius 7.**\n\n## How APPSC asks it\n\nMensuration has no mapped Group 1 question in the 2019, 2023 and 2024 map, but it is a standard topic in the mental ability section. Expect an area, volume or cost question.\n\n| Shape | What the question gives | What to use |\n|---|---|---|\n| Area or perimeter | A field or a room | The flat-shape formulas |\n| Volume or surface | A tank, pipe or ball | The solid formulas |\n| Cost | A rate per unit | Area or volume x rate |\n\nWrong options are usually the perimeter used in place of the area, or an area growth read as a length growth.\n\n## Terms explained\n\n- **Perimeter**: the total length around a flat shape.\n- **Area**: the amount of flat surface inside a shape.\n- **Volume**: the space inside a solid.\n- **Radius**: the distance from the centre of a circle to its edge.\n- **Hectare**: a unit of land area equal to 10,000 square metres.\n\n## Test yourself in 30 seconds\n\nCover the answers and try.\n\n1. What is the area of a rectangle 15 m by 8 m? **120 square metres.**\n2. What is the area of a circle of radius 7 (use 22/7)? **154.**\n3. If the radius of a circle is doubled, how many times does the area grow? **4 times.**\n",
+      "keyPoints": [
+        "Perimeter is the length around a shape, area the flat space inside and volume the space inside a solid; a 40 m by 25 m field has perimeter 130 m and area 1,000 square metres.",
+        "Circle: area pi r squared and circumference 2 pi r; with r = 7 they are 154 and 44.",
+        "Cube: volume a cubed and surface 6 a squared; cylinder volume pi r squared h; cone volume is one-third of that; hemisphere total surface 3 pi r squared.",
+        "Doubling a side multiplies area by 4 and volume by 8.",
+        "1 cubic metre = 1,000 litres; 1 hectare = 10,000 square metres."
+      ],
+      "source": "Standard mensuration formulas (pi = 22/7); checked by calculation",
+      "verified": true,
+      "tags": [
+        "start-here",
+        "mensuration",
+        "area",
+        "volume"
+      ]
+    },
+    {
       "id": "ment-mensuration-note-2d-formulae",
       "subjectCode": "MENT",
       "subtopicId": "ment-mensuration",

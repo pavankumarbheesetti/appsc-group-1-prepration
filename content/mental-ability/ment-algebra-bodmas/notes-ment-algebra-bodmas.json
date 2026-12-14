@@ -4,6 +4,28 @@
   "topic": "Algebra & BODMAS",
   "items": [
     {
+      "id": "ment-algebra-bodmas-note-start-here",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "title": "Start Here — Algebra and BODMAS: A Recipe Order (from zero)",
+      "body": "## In one line\n\nAlgebra is arithmetic with letters standing for numbers. BODMAS tells you which sum to do first, and a few identities turn long calculations into short ones.\n\n## Start with the story\n\nA shop bill reads: **20 + 3 x 5**. What is the total?\n\n1. If you work left to right you get 20 + 3 = 23, then 23 x 5 = **115**.\n2. The shopkeeper means 3 pens at Rs 5 each, added to a Rs 20 notebook. That is 15 + 20 = **35**.\n3. The rule that settles it is **BODMAS**: do multiplication before addition.\n\nThe same bill gives two answers unless everyone follows one order. That is why the order exists.\n\n## Why it exists\n\n- Without a fixed order, one sum would have many answers.\n- Identities such as (a + b) squared turn hard squares into easy ones. 99 squared is (100 minus 1) squared.\n- APPSC asks one BODMAS or simplification question and one question on identities or equations in most papers.\n\n## The picture: a kitchen with a recipe order\n\n| In the picture | In the topic |\n|---|---|\n| Open the bracket first, as you open a lid | **Brackets (B)** |\n| Powers and roots, like heating something to full strength | **Orders (O)**: squares, cubes, roots |\n| Divide and multiply, in the order they come, left to right | **D and M** |\n| Add and subtract, in the order they come, left to right | **A and S** |\n| A balance scale | An **equation**: do the same to both sides |\n\n## Cause and effect, in order\n\n**BODMAS**\n1. Do the **brackets** first.\n2. Then **orders** (powers and roots).\n3. Then **division and multiplication**, from the left. They are equal in rank.\n4. Then **addition and subtraction**, from the left.\n5. Example: 18 minus 6 / 3 x 2 + 4. Division first: 6 / 3 = 2. Then multiplication: 2 x 2 = 4. Then 18 minus 4 + 4 = **18**.\n\n**Identities**\n1. **(a + b) squared = a squared + 2ab + b squared.**\n2. **(a minus b) squared = a squared minus 2ab + b squared.**\n3. **a squared minus b squared = (a minus b)(a + b).**\n4. If a + b = s and ab = p, then **a squared + b squared = s squared minus 2p**. With a + b = 7 and ab = 12, it is 49 minus 24 = **25**.\n5. If x + 1/x = k, then **x squared + 1/x squared = k squared minus 2**. With k = 3 it is **7**, and x cubed + 1/x cubed = k cubed minus 3k = **18**.\n\n**Equations**\n1. Do the same thing to both sides until the letter stands alone.\n2. For x squared minus 5x + 6 = 0 the roots are **2 and 3**. The **sum of roots = minus b / a = 5**. The **product of roots = c / a = 6**.\n\n## Shortcuts and tricks\n\n| Trick | How it saves time |\n|---|---|\n| **Square near 100**: 99 squared = (100 minus 1) squared | 9,801 in one step. 101 squared = 10,201 |\n| **a squared minus b squared**: 97 x 103 = 100 squared minus 3 squared | **9,991** with no long multiplication |\n| **(a + b) squared minus (a minus b) squared = 4ab** | If a = 9 and b = 4, the difference is 144 |\n| **a squared + b squared = s squared minus 2p** | You never need to find a and b |\n| **x + 1/x = k gives x squared + 1/x squared = k squared minus 2** | One step for the second power |\n| **Sum and product of roots** | Check your roots in your head |\n| **Plug the options in** for an equation question | With four options, trial is often faster than solving |\n\n## Hooks to remember\n\n- **BODMAS: brackets, orders, then division and multiplication, then addition and subtraction.**\n- **Sum squared minus twice the product.**\n- **Near 100, use the hundred.**\n- **Roots: sum is minus b over a, product is c over a.**\n\n## How APPSC asks it\n\nThe Group 1 past-paper map has one shape for this topic: simplification and algebra.\n\n| Shape | What the question gives | What to use |\n|---|---|---|\n| Simplify | A line of numbers and operators | BODMAS, left to right |\n| Identity or equation | A sum and product, or a quadratic | Identities and root rules |\n\nWrong options are usually the answer from working left to right with no order.\n\n## Terms explained\n\n- **BODMAS**: Brackets, Orders, Division, Multiplication, Addition, Subtraction.\n- **Identity**: a statement that is true for every value of the letters.\n- **Quadratic equation**: an equation whose highest power is a square, such as x squared minus 5x + 6 = 0.\n- **Root**: a value of the letter that makes the equation true.\n\n## Test yourself in 30 seconds\n\nCover the answers and try.\n\n1. Find 8 minus 2 x 3. **2.**\n2. Find 99 squared. **9,801.**\n3. If a + b = 7 and ab = 12, find a squared + b squared. **25.**\n",
+      "keyPoints": [
+        "BODMAS: brackets, orders, then division and multiplication, then addition and subtraction; 20 + 3 x 5 = 35 and 18 - 6/3 x 2 + 4 = 18.",
+        "(a+b) squared = a squared + 2ab + b squared; a squared - b squared = (a-b)(a+b).",
+        "If a + b = s and ab = p then a squared + b squared = s squared - 2p; if x + 1/x = k then x squared + 1/x squared = k squared - 2.",
+        "For x squared - 5x + 6 = 0 the roots are 2 and 3; sum of roots = -b/a and product = c/a.",
+        "Near 100 use the hundred: 99 squared = 9,801 and 97 x 103 = 9,991."
+      ],
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "tags": [
+        "start-here",
+        "algebra",
+        "bodmas",
+        "identities"
+      ]
+    },
+    {
       "id": "ment-algebra-bodmas-note-bodmas",
       "subjectCode": "MENT",
       "subtopicId": "ment-algebra-bodmas",

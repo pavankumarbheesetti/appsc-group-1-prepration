@@ -1564,6 +1564,298 @@
         "algebra-bodmas",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-65",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Consider the following statements about BODMAS:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The value of 20 + 3 x 5 is 35.",
+        "The value of 8 - 2 x 3 is 2.",
+        "The value of 24 / 4 x 2 is 3."
+      ],
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. Division and multiplication have equal rank and go left to right, so 24 / 4 x 2 = 6 x 2 = 12, not 3.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the value is 12\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 20 + 3 x 5 | 20 + 15 = 35 |\n| 8 - 2 x 3 | 8 - 6 = 2 |\n| 24 / 4 x 2 | 12 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "BODMAS"
+      ],
+      "tags": [
+        "start-here",
+        "bodmas"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-66",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Consider the following statements about algebraic identities:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "(a + b) squared = a squared + 2ab + b squared.",
+        "a squared minus b squared = (a minus b)(a + b).",
+        "(a minus b) squared = a squared minus b squared."
+      ],
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. (a minus b) squared = a squared minus 2ab + b squared, so statement 3 leaves out the middle term.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the middle term minus 2ab is missing\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| (a+b) squared | a squared + 2ab + b squared |\n| (a-b) squared | a squared - 2ab + b squared |\n| Difference of squares | (a-b)(a+b) |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Identities"
+      ],
+      "tags": [
+        "start-here",
+        "identities"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-67",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Consider the following statements about values from a sum and a product:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "If a + b = 7 and ab = 12, then a squared + b squared = 25.",
+        "If x + 1/x = 3, then x squared + 1/x squared = 7.",
+        "If x + 1/x = 3, then x cubed + 1/x cubed = 27."
+      ],
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. x cubed + 1/x cubed = 3 cubed minus 3 x 3 = 27 minus 9 = 18, not 27.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the value is 18\n- 1 and 3 only — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| a squared + b squared | 49 - 24 = 25 |\n| x squared + 1/x squared | 9 - 2 = 7 |\n| x cubed + 1/x cubed | 27 - 9 = 18 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sum and product"
+      ],
+      "tags": [
+        "start-here",
+        "identities"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-68",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Consider the following statements about the equation x squared - 5x + 6 = 0 and its relatives:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "The roots of x squared - 5x + 6 = 0 are 2 and 3.",
+        "The sum of the roots of x squared - 5x + 6 = 0 is 5.",
+        "The product of the roots of x squared - 7x + 10 = 0 is 7."
+      ],
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. The product of the roots is c / a = 10, not 7. The roots are 2 and 5, and 2 x 5 = 10.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 1 and 3 only — statement 3 is wrong; the product is 10\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Roots | 2 and 3 |\n| Sum | -b / a = 5 |\n| Product of the second equation | 10 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Quadratic roots"
+      ],
+      "tags": [
+        "start-here",
+        "quadratic"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-69",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-2, B-3, C-4, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-2, B-3, C-1, D-4",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "99 squared"
+          },
+          {
+            "key": "B",
+            "text": "101 squared"
+          },
+          {
+            "key": "C",
+            "text": "105 squared"
+          },
+          {
+            "key": "D",
+            "text": "97 x 103"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "9,991"
+          },
+          {
+            "key": "2",
+            "text": "9,801"
+          },
+          {
+            "key": "3",
+            "text": "10,201"
+          },
+          {
+            "key": "4",
+            "text": "11,025"
+          }
+        ]
+      },
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "A-2, B-3, C-4, D-1 is correct.\n\n**Why not the others**\n- A-3, B-2, C-4, D-1 — 99 squared and 101 squared are swapped\n- A-2, B-3, C-1, D-4 — the answers for 105 squared and 97 x 103 are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 99 squared | (100 - 1) squared = 9,801 |\n| 101 squared | 10,201 |\n| 105 squared | 11,025 |\n| 97 x 103 | 100 squared - 3 squared = 9,991 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Squares near 100"
+      ],
+      "tags": [
+        "start-here",
+        "squares"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-70",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "x + 1/x = 4; find x squared + 1/x squared"
+          },
+          {
+            "key": "B",
+            "text": "a + b = 10 and ab = 21; find a squared + b squared"
+          },
+          {
+            "key": "C",
+            "text": "a - b = 2 and ab = 15; find a squared + b squared"
+          },
+          {
+            "key": "D",
+            "text": "x + 1/x = 3; find x cubed + 1/x cubed"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "34"
+          },
+          {
+            "key": "2",
+            "text": "14"
+          },
+          {
+            "key": "3",
+            "text": "18"
+          },
+          {
+            "key": "4",
+            "text": "58"
+          }
+        ]
+      },
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "A-2, B-4, C-1, D-3 is correct.\n\n**Why not the others**\n- A-4, B-2, C-1, D-3 — the answers for A and B are swapped\n- A-2, B-4, C-3, D-1 — the answers for C and D are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| A | 16 - 2 = 14 |\n| B | 100 - 42 = 58 |\n| C | 4 + 30 = 34 |\n| D | 27 - 9 = 18 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Identity values"
+      ],
+      "tags": [
+        "start-here",
+        "identities"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-71",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Simplify the following expression using BODMAS: 18 - 6 / 3 x 2 + 4",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "22"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "18 is correct. Division and multiplication go first, from the left: 6 / 3 = 2, then 2 x 2 = 4. Then 18 - 4 + 4 = 18.\n\n**Why not the others**\n- 14 — this does not follow from the correct order of steps\n- 16 — this comes from adding before dividing\n- 22 — this adds 4 twice\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Step 1 | 6 / 3 = 2 |\n| Step 2 | 2 x 2 = 4 |\n| Step 3 | 18 - 4 + 4 = 18 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "BODMAS"
+      ],
+      "tags": [
+        "start-here",
+        "bodmas"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-72",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "If x + y = 12 and xy = 35, what is x squared + y squared?",
+      "options": [
+        "70",
+        "74",
+        "84",
+        "94"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "74 is correct. x squared + y squared = (x + y) squared minus 2xy = 144 minus 70 = 74.\n\n**Why not the others**\n- 70 — this is 2xy and not the required value\n- 84 — this does not follow from 144 and 70\n- 94 — this adds 2xy instead of subtracting it\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | s squared minus 2p |\n| Value | 144 - 70 = 74 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sum and product"
+      ],
+      "tags": [
+        "start-here",
+        "identities"
+      ]
     }
   ]
 }

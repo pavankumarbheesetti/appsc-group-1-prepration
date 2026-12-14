@@ -2007,6 +2007,298 @@
         "geometry",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-geometry-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Consider the following statements about polygons:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "The sum of the interior angles of a hexagon is 720 degrees.",
+        "Each interior angle of a regular pentagon is 120 degrees.",
+        "An octagon has 18 diagonals."
+      ],
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "Only statement 1 is correct. Each interior angle of a regular pentagon is 540 / 5 = 108 degrees, not 120. An octagon has 8 x 5 / 2 = 20 diagonals, not 18.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; the pentagon angle is 108\n- 2 and 3 only — statements 2 and 3 are both wrong\n- 1, 2 and 3 — statements 2 and 3 are wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Hexagon | (6 - 2) x 180 = 720 |\n| Regular pentagon | 108 degrees at each corner |\n| Octagon diagonals | 8 x 5 / 2 = 20 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Polygons"
+      ],
+      "tags": [
+        "start-here",
+        "polygon"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Consider the following statements about circles:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "The angle at the centre is equal to the angle at the circumference on the same arc.",
+        "The angle in a semicircle is 90 degrees.",
+        "Opposite angles of a cyclic quadrilateral add up to 180 degrees."
+      ],
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. The angle at the centre is twice the angle at the circumference on the same arc, not equal to it.\n\n**Why not the others**\n- 1 and 2 only — statement 1 is wrong and statement 3 is also correct\n- 1 and 3 only — statement 1 is wrong and statement 2 is also correct\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Centre angle | Twice the circumference angle |\n| Semicircle | 90 degrees |\n| Cyclic quadrilateral | Opposite angles add to 180 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Circles"
+      ],
+      "tags": [
+        "start-here",
+        "circle"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-85",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Consider the following statements about triangles:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "An exterior angle of a triangle equals the sum of the two opposite interior angles.",
+        "A triangle with two angles of 50 and 60 degrees has a third angle of 80 degrees.",
+        "A triangle with sides 3, 4 and 8 cannot exist."
+      ],
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. The third angle is 180 - 50 - 60 = 70 degrees, not 80. Also 3 + 4 is less than 8, so such a triangle cannot exist.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 2 and 3 only — statement 2 is wrong; the angle is 70\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Exterior angle | Sum of the opposite interior angles |\n| Third angle | 180 - 110 = 70 |\n| 3, 4, 8 | Two sides must add to more than the third |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Triangles"
+      ],
+      "tags": [
+        "start-here",
+        "triangle"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-86",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Consider the following statements about right triangles:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "A triangle with sides 7, 24 and 26 is a right triangle.",
+        "A triangle with sides 9, 12 and 15 is a right triangle.",
+        "A triangle with sides 20, 21 and 29 is a right triangle."
+      ],
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. The triple is 7, 24, 25. Sides 7, 24 and 26 do not satisfy a squared + b squared = c squared.\n\n**Why not the others**\n- 1 only — statement 1 is wrong; the hypotenuse should be 25\n- 1 and 2 only — statement 1 is wrong\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 7, 24, 25 | 49 + 576 = 625 |\n| 9, 12, 15 | 81 + 144 = 225 |\n| 20, 21, 29 | 400 + 441 = 841 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Pythagorean triples"
+      ],
+      "tags": [
+        "start-here",
+        "pythagoras"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-87",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "Triangle"
+          },
+          {
+            "key": "B",
+            "text": "Quadrilateral"
+          },
+          {
+            "key": "C",
+            "text": "Pentagon"
+          },
+          {
+            "key": "D",
+            "text": "Hexagon"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "540 degrees"
+          },
+          {
+            "key": "2",
+            "text": "180 degrees"
+          },
+          {
+            "key": "3",
+            "text": "720 degrees"
+          },
+          {
+            "key": "4",
+            "text": "360 degrees"
+          }
+        ]
+      },
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "A-2, B-4, C-1, D-3 is correct.\n\n**Why not the others**\n- A-4, B-2, C-1, D-3 — the triangle and quadrilateral totals are swapped\n- A-2, B-4, C-3, D-1 — the pentagon and hexagon totals are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Triangle | 180 |\n| Quadrilateral | 360 |\n| Pentagon | 540 |\n| Hexagon | 720 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Angle sums"
+      ],
+      "tags": [
+        "start-here",
+        "polygon"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-88",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-4, C-1, D-3"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "Regular pentagon"
+          },
+          {
+            "key": "B",
+            "text": "Regular hexagon"
+          },
+          {
+            "key": "C",
+            "text": "Regular octagon"
+          },
+          {
+            "key": "D",
+            "text": "Regular decagon"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "120 degrees"
+          },
+          {
+            "key": "2",
+            "text": "144 degrees"
+          },
+          {
+            "key": "3",
+            "text": "108 degrees"
+          },
+          {
+            "key": "4",
+            "text": "135 degrees"
+          }
+        ]
+      },
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "A-3, B-1, C-4, D-2 is correct.\n\n**Why not the others**\n- A-1, B-3, C-4, D-2 — the pentagon and hexagon angles are swapped\n- A-3, B-1, C-2, D-4 — the octagon and decagon angles are swapped\n- A-2, B-4, C-1, D-3 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Pentagon | 540 / 5 = 108 |\n| Hexagon | 720 / 6 = 120 |\n| Octagon | 1,080 / 8 = 135 |\n| Decagon | 1,440 / 10 = 144 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Regular polygon angles"
+      ],
+      "tags": [
+        "start-here",
+        "polygon"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-89",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "The two shorter sides of a right triangle are 9 cm and 12 cm. What is the length of the hypotenuse?",
+      "options": [
+        "13 cm",
+        "14 cm",
+        "15 cm",
+        "21 cm"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "15 cm is correct. The square root of 81 + 144 = 225 is 15.\n\n**Why not the others**\n- 13 cm — this is the hypotenuse for sides 5 and 12\n- 14 cm — this does not satisfy a squared + b squared = c squared\n- 21 cm — this adds the two sides\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | a squared + b squared = c squared |\n| Triple | 9, 12, 15 is 3 times 3, 4, 5 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Pythagoras"
+      ],
+      "tags": [
+        "start-here",
+        "pythagoras"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-90",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "The angle at the centre of a circle is 110 degrees. What is the angle at the circumference on the same arc?",
+      "options": [
+        "40 degrees",
+        "55 degrees",
+        "110 degrees",
+        "220 degrees"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "55 degrees is correct. The angle at the centre is twice the angle at the circumference, so the circumference angle is 110 / 2 = 55 degrees.\n\n**Why not the others**\n- 40 degrees — this does not follow from the rule\n- 110 degrees — this is the centre angle\n- 220 degrees — this doubles the centre angle instead of halving it\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | Centre angle = 2 x circumference angle |\n| Value | 110 / 2 = 55 |\n\n*Source: Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard geometry rules (angles, polygons, circles, Pythagoras); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Circle angles"
+      ],
+      "tags": [
+        "start-here",
+        "circle"
+      ]
     }
   ]
 }

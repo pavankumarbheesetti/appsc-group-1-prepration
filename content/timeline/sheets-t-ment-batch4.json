@@ -1,0 +1,320 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ment-algebra",
+      "part": "Mental Ability",
+      "title": "Algebra and BODMAS",
+      "order": 10,
+      "intro": "A kitchen with a recipe order: brackets first, then the rest.",
+      "keys": [
+        {
+          "id": "bp-ment-algebra",
+          "name": "Big picture: a recipe order",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Brackets, orders, division and multiplication, addition and subtraction"
+            },
+            {
+              "k": "The one idea",
+              "v": "One fixed order gives one answer"
+            },
+            {
+              "k": "Story",
+              "v": "20 + 3 x 5 = 35, not 115"
+            },
+            {
+              "k": "Identity",
+              "v": "a squared + b squared = s squared minus 2p"
+            }
+          ],
+          "hook": "BODMAS; sum squared minus twice the product",
+          "traps": [
+            "Division and multiplication have equal rank: go left to right",
+            "(a minus b) squared has a middle term minus 2ab"
+          ]
+        },
+        {
+          "id": "ma-identities",
+          "name": "Identities",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "(a+b) squared",
+              "v": "a squared + 2ab + b squared"
+            },
+            {
+              "k": "(a-b) squared",
+              "v": "a squared minus 2ab + b squared"
+            },
+            {
+              "k": "a squared minus b squared",
+              "v": "(a-b)(a+b)"
+            },
+            {
+              "k": "x + 1/x = k",
+              "v": "x squared + 1/x squared = k squared minus 2; x cubed + 1/x cubed = k cubed minus 3k"
+            },
+            {
+              "k": "Quadratic",
+              "v": "Sum of roots = minus b / a; product = c / a"
+            }
+          ]
+        },
+        {
+          "id": "ma-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Near 100",
+              "v": "99 squared = 9,801; 101 squared = 10,201; 97 x 103 = 9,991"
+            },
+            {
+              "k": "Difference of squares of sums",
+              "v": "(a+b) squared minus (a-b) squared = 4ab"
+            },
+            {
+              "k": "Plug the options in",
+              "v": "Often faster than solving"
+            },
+            {
+              "k": "Examples",
+              "v": "a + b = 7, ab = 12 gives 25; x + 1/x = 3 gives 7 and 18"
+            }
+          ],
+          "hook": "Near 100, use the hundred"
+        }
+      ]
+    },
+    {
+      "id": "ment-geometry",
+      "part": "Mental Ability",
+      "title": "Geometry",
+      "order": 11,
+      "intro": "A pizza and its slices: fixed totals of 180 and 360 degrees.",
+      "keys": [
+        {
+          "id": "bp-ment-geometry",
+          "name": "Big picture: a pizza and its slices",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Full pizza 360, half pizza 180, triangle slice 180"
+            },
+            {
+              "k": "The one idea",
+              "v": "A few fixed totals solve most angle questions"
+            },
+            {
+              "k": "Story",
+              "v": "A knotted rope 3-4-5 makes a right angle (Sulba Sutras use rope rules)"
+            },
+            {
+              "k": "Polygon",
+              "v": "Sum of interior angles = (n minus 2) x 180"
+            }
+          ],
+          "hook": "Triangle 180; polygon (n - 2) x 180; centre is double",
+          "traps": [
+            "Semicircle angle is 90, not 60",
+            "A 3, 4, 8 triangle cannot exist"
+          ]
+        },
+        {
+          "id": "mg-poly",
+          "name": "Polygons",
+          "tag": "Counts",
+          "rows": [
+            {
+              "k": "Angle sums",
+              "v": "Triangle 180; quadrilateral 360; pentagon 540; hexagon 720"
+            },
+            {
+              "k": "Regular, each angle",
+              "v": "Pentagon 108; hexagon 120; octagon 135; decagon 144"
+            },
+            {
+              "k": "Diagonals",
+              "v": "n(n-3)/2; octagon 20"
+            },
+            {
+              "k": "Exterior angles",
+              "v": "Always add to 360"
+            }
+          ]
+        },
+        {
+          "id": "mg-circle",
+          "name": "Triangles and circles",
+          "tag": "Rules",
+          "rows": [
+            {
+              "k": "Exterior angle",
+              "v": "Sum of the two opposite interior angles"
+            },
+            {
+              "k": "Triangle inequality",
+              "v": "Two sides must add to more than the third"
+            },
+            {
+              "k": "Centre angle",
+              "v": "Twice the circumference angle; 110 gives 55"
+            },
+            {
+              "k": "Semicircle",
+              "v": "90 degrees"
+            },
+            {
+              "k": "Cyclic quadrilateral",
+              "v": "Opposite angles add to 180"
+            }
+          ]
+        },
+        {
+          "id": "mg-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Right-triangle triples",
+              "v": "3-4-5; 5-12-13; 8-15-17; 7-24-25; 9-12-15; 20-21-29"
+            },
+            {
+              "k": "Regular polygon angle",
+              "v": "180 minus 360/n"
+            },
+            {
+              "k": "Similar triangles",
+              "v": "Areas are in the ratio of the squares of the sides"
+            },
+            {
+              "k": "Centroid",
+              "v": "Divides each median 2 : 1"
+            }
+          ],
+          "hook": "Triples; 180 - 360/n"
+        }
+      ]
+    },
+    {
+      "id": "ment-mensuration",
+      "part": "Mental Ability",
+      "title": "Mensuration",
+      "order": 12,
+      "intro": "A fence, a floor and a tank: perimeter, area and volume.",
+      "keys": [
+        {
+          "id": "bp-ment-mensuration",
+          "name": "Big picture: a fence, a floor and a tank",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Fence is perimeter; seed or tiles are area; water is volume"
+            },
+            {
+              "k": "The one idea",
+              "v": "Area grows with the square, volume with the cube"
+            },
+            {
+              "k": "Story",
+              "v": "Field 40 m by 25 m: perimeter 130 m, area 1,000 square metres"
+            },
+            {
+              "k": "Units",
+              "v": "1 cubic metre = 1,000 litres; 1 hectare = 10,000 square metres"
+            }
+          ],
+          "hook": "Fence perimeter, seed area, water volume",
+          "traps": [
+            "Doubling a side makes the area x 4, not x 2",
+            "A cone is one-third of the cylinder"
+          ]
+        },
+        {
+          "id": "mm-flat",
+          "name": "Flat shapes",
+          "tag": "Formulas",
+          "rows": [
+            {
+              "k": "Rectangle",
+              "v": "Area lb; perimeter 2(l+b)"
+            },
+            {
+              "k": "Triangle",
+              "v": "Half x base x height"
+            },
+            {
+              "k": "Circle",
+              "v": "pi r squared; 2 pi r; r = 7 gives 154 and 44"
+            },
+            {
+              "k": "Equilateral triangle",
+              "v": "(root 3 / 4) x side squared"
+            }
+          ]
+        },
+        {
+          "id": "mm-solid",
+          "name": "Solids",
+          "tag": "Formulas",
+          "rows": [
+            {
+              "k": "Cube",
+              "v": "Volume a cubed; surface 6 a squared"
+            },
+            {
+              "k": "Cuboid",
+              "v": "l x b x h"
+            },
+            {
+              "k": "Cylinder",
+              "v": "pi r squared h; r = 7, h = 10 gives 1,540"
+            },
+            {
+              "k": "Cone",
+              "v": "One-third pi r squared h; r = 3, h = 7 gives 66"
+            },
+            {
+              "k": "Sphere",
+              "v": "Surface 4 pi r squared; volume 4/3 pi r cubed"
+            },
+            {
+              "k": "Hemisphere",
+              "v": "Total surface 3 pi r squared"
+            }
+          ]
+        },
+        {
+          "id": "mm-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Scaling",
+              "v": "Double the side: area x 4, volume x 8"
+            },
+            {
+              "k": "Percent growth",
+              "v": "Side up x%: area up 2x + x squared / 100 %"
+            },
+            {
+              "k": "22/7",
+              "v": "Use it when the radius is a multiple of 7"
+            },
+            {
+              "k": "Cost",
+              "v": "Area x rate; 8 m by 6 m at Rs 50 is Rs 2,400"
+            }
+          ],
+          "hook": "Double the side: x4, x8"
+        }
+      ]
+    }
+  ]
+}
