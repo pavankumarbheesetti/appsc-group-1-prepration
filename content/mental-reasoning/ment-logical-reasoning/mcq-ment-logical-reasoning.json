@@ -2221,6 +2221,298 @@
         "logical-reasoning",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-93",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "Consider the following statements about syllogism rules:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "All A are B and All B are C give All A are C.",
+        "Some A are B and All B are C give Some A are C.",
+        "All A are B gives All B are A."
+      ],
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. All A are B does not give All B are A, because B may be a bigger group.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the statement does not flip\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| All then All | All A are C |\n| Some then All | Some A are C |\n| All A are B | Does not give All B are A |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Syllogism rules"
+      ],
+      "tags": [
+        "start-here",
+        "syllogism"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-94",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "Consider the following statements about converting statements:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "No A is B gives No B is A.",
+        "Some A are not B gives Some B are not A.",
+        "Some A are B gives Some B are A."
+      ],
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. Some A are not B does not give Some B are not A. For example, if all B are A, no B lies outside A.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| No A is B | No B is A |\n| Some A are B | Some B are A |\n| Some A are not B | Does not flip |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Conversion"
+      ],
+      "tags": [
+        "start-here",
+        "syllogism"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "Consider the following statements about coded inequalities:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "If P > Q >= R >= S, then P > S.",
+        "If P > Q >= R >= S, then Q >= S.",
+        "If P > Q >= R >= S, then R > Q."
+      ],
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. From Q >= R we know R is not more than Q, so R > Q is false.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Chain | P > Q >= R >= S |\n| P and S | P > S (a strict symbol is in the chain) |\n| Q and S | Q >= S |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Inequalities"
+      ],
+      "tags": [
+        "start-here",
+        "inequality"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "Consider the following statements about statements and conclusions:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "An assumption is something taken for granted in the statement.",
+        "In a course-of-action question the best action is the most extreme one.",
+        "A valid conclusion is true in every possible drawing of the premises."
+      ],
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. In a course-of-action question the practical and lawful step is best, not the most extreme.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Assumption | Taken for granted |\n| Valid conclusion | True in every drawing |\n| Course of action | Practical and lawful |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Statement-based reasoning"
+      ],
+      "tags": [
+        "start-here",
+        "statements"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-97",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "All A are B"
+          },
+          {
+            "key": "B",
+            "text": "No A is B"
+          },
+          {
+            "key": "C",
+            "text": "Some A are B"
+          },
+          {
+            "key": "D",
+            "text": "Some A are not B"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "No A is B"
+          },
+          {
+            "key": "2",
+            "text": "All A are B"
+          },
+          {
+            "key": "3",
+            "text": "Some A are not B"
+          },
+          {
+            "key": "4",
+            "text": "Some A are B"
+          }
+        ]
+      },
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "A-3, B-4, C-1, D-2 is correct. Each pair lists a statement and its direct opposite.\n\n**Why not the others**\n- A-4, B-3, C-1, D-2 — the opposites of the first two are swapped\n- A-3, B-4, C-2, D-1 — the opposites of the last two are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| All A are B | Opposite: Some A are not B |\n| No A is B | Opposite: Some A are B |\n| Some A are B | Opposite: No A is B |\n| Some A are not B | Opposite: All A are B |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Opposite pairs"
+      ],
+      "tags": [
+        "start-here",
+        "syllogism"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-98",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "All A are B"
+          },
+          {
+            "key": "B",
+            "text": "No A is B"
+          },
+          {
+            "key": "C",
+            "text": "Some A are B"
+          },
+          {
+            "key": "D",
+            "text": "Some A are not B"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "Two circles that overlap"
+          },
+          {
+            "key": "2",
+            "text": "One circle inside another"
+          },
+          {
+            "key": "3",
+            "text": "Part of the A circle outside the B circle"
+          },
+          {
+            "key": "4",
+            "text": "Two circles apart"
+          }
+        ]
+      },
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "A-2, B-4, C-1, D-3 is correct.\n\n**Why not the others**\n- A-4, B-2, C-1, D-3 — the pictures for All and No are swapped\n- A-2, B-4, C-3, D-1 — the pictures for Some and Some-not are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| All A are B | A inside B |\n| No A is B | Apart |\n| Some A are B | Overlap |\n| Some A are not B | Part of A outside B |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Venn pictures"
+      ],
+      "tags": [
+        "start-here",
+        "venn"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-99",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "All pens are books. All books are tables. Which conclusion definitely follows?",
+      "options": [
+        "All tables are pens",
+        "All pens are tables",
+        "Some tables are not books",
+        "No pen is a table"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "All pens are tables is correct. The pens circle is inside the books circle, which is inside the tables circle.\n\n**Why not the others**\n- All tables are pens — the statement does not flip\n- Some tables are not books — this may or may not be true, so it does not definitely follow\n- No pen is a table — this contradicts the premises\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | All A are B and All B are C give All A are C |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Syllogism"
+      ],
+      "tags": [
+        "start-here",
+        "syllogism"
+      ]
+    },
+    {
+      "id": "ment-logical-reasoning-mcq-100",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-logical-reasoning",
+      "question": "P > Q and Q >= R. Which of the following is definitely true?",
+      "options": [
+        "R > P",
+        "P > R",
+        "P = R",
+        "R >= P"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-logical-reasoning-note-start-here",
+      "explanation": "P > R is correct. P is greater than Q, and Q is at least R, so P must be greater than R.\n\n**Why not the others**\n- R > P — this is the reverse of what the chain gives\n- P = R — the strict symbol rules this out\n- R >= P — this is the reverse of what the chain gives\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Chain | P > Q >= R |\n| Result | P > R |\n\n*Source: Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases.*",
+      "source": "Standard syllogism and inequality rules; the Group 1 past-paper map; each rule checked by testing all possible cases",
+      "verified": true,
+      "covers": [
+        "Inequalities"
+      ],
+      "tags": [
+        "start-here",
+        "inequality"
+      ]
     }
   ]
 }

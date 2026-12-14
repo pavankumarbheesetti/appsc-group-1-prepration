@@ -1,0 +1,354 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ment-stats",
+      "part": "Mental Ability",
+      "title": "Mean, median, mode and spread",
+      "order": 13,
+      "intro": "Friends on a see-saw: mean balances, median is the middle, mode is the most.",
+      "keys": [
+        {
+          "id": "bp-ment-stats",
+          "name": "Big picture: friends on a see-saw",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Mean is the balance point, median the middle friend, mode the busiest seat"
+            },
+            {
+              "k": "The one idea",
+              "v": "One big value pulls the mean but not the median"
+            },
+            {
+              "k": "Story",
+              "v": "Scores 30, 40, 40, 50, 90: mean 50, median 40, mode 40"
+            },
+            {
+              "k": "Spread",
+              "v": "Variance 4, SD 2, CV 40% for 2, 4, 4, 4, 5, 5, 7, 9"
+            }
+          ],
+          "hook": "3 median minus 2 mean; adding shifts the mean, not the SD",
+          "traps": [
+            "Even count: the median is the mean of the two middle values",
+            "Mean of 1 to n is (n+1)/2, not n/2"
+          ]
+        },
+        {
+          "id": "mc5-rules",
+          "name": "Rules",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Mean",
+              "v": "Sum / count"
+            },
+            {
+              "k": "Median, even count",
+              "v": "Mean of the two middle values; 3, 5, 7, 9 gives 6"
+            },
+            {
+              "k": "Empirical mode",
+              "v": "3 median minus 2 mean; mean 20 and median 18 give 14"
+            },
+            {
+              "k": "Deviations",
+              "v": "Sum of deviations from the mean is 0"
+            },
+            {
+              "k": "CV",
+              "v": "SD / mean x 100"
+            }
+          ]
+        },
+        {
+          "id": "mc5-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Replace one value",
+              "v": "New mean = old mean + (new minus old) / n"
+            },
+            {
+              "k": "Add k to all",
+              "v": "Mean and median + k; SD unchanged"
+            },
+            {
+              "k": "Multiply all by k",
+              "v": "Mean, median and SD x k"
+            },
+            {
+              "k": "Combined mean",
+              "v": "(n1 m1 + n2 m2) / (n1 + n2)"
+            },
+            {
+              "k": "Variance",
+              "v": "Mean of squares minus square of the mean"
+            }
+          ],
+          "hook": "Replace one value: add the difference over n"
+        }
+      ]
+    },
+    {
+      "id": "ment-ei",
+      "part": "Mental Ability",
+      "title": "Emotional intelligence",
+      "order": 14,
+      "intro": "A thermostat: read the feeling, then handle it and fix the task.",
+      "keys": [
+        {
+          "id": "bp-ment-ei",
+          "name": "Big picture: a thermostat",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Read the feeling, turn the dial calmly, fix the heater"
+            },
+            {
+              "k": "The one idea",
+              "v": "The best answer handles the emotion and the task"
+            },
+            {
+              "k": "Method",
+              "v": "CAVA: calm, acknowledge, verify, act fairly"
+            },
+            {
+              "k": "Dates",
+              "v": "1990 Salovey and Mayer; 1995 Goleman; 1997 four-branch model"
+            }
+          ],
+          "hook": "CAVA; five components; perceive, use, understand, manage",
+          "traps": [
+            "The intelligence quotient is not one of the five components",
+            "A threat is an aggressive response"
+          ]
+        },
+        {
+          "id": "me-models",
+          "name": "Models",
+          "tag": "Concepts",
+          "rows": [
+            {
+              "k": "Goleman five",
+              "v": "Self-awareness, self-regulation, motivation, empathy, social skills"
+            },
+            {
+              "k": "Personal and social",
+              "v": "First three are personal; empathy and social skills are social"
+            },
+            {
+              "k": "Mayer-Salovey four",
+              "v": "Perceive, use, understand, manage"
+            },
+            {
+              "k": "Type",
+              "v": "Mayer-Salovey is an ability model"
+            }
+          ]
+        },
+        {
+          "id": "me-scenario",
+          "name": "Scenario filter",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Aggressive",
+              "v": "Threaten or shout: wrong"
+            },
+            {
+              "k": "Avoidant",
+              "v": "Ignore or pass on: wrong"
+            },
+            {
+              "k": "Over-reaction",
+              "v": "Drastic punishment or transfer: wrong"
+            },
+            {
+              "k": "Balanced",
+              "v": "Calm, acknowledge, verify, act fairly: correct"
+            }
+          ],
+          "hook": "Strike three, keep the balanced one"
+        }
+      ]
+    },
+    {
+      "id": "ment-social",
+      "part": "Mental Ability",
+      "title": "Social intelligence and decision-making",
+      "order": 15,
+      "intro": "A traffic signal for answers: strike out red, choose green.",
+      "keys": [
+        {
+          "id": "bp-ment-social",
+          "name": "Big picture: a traffic signal",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Red is extreme, amber is partial, green is calm and lawful"
+            },
+            {
+              "k": "The one idea",
+              "v": "Remove the extreme options first"
+            },
+            {
+              "k": "Story",
+              "v": "A teacher who cannot answer a question promises to find out tomorrow"
+            },
+            {
+              "k": "Dates",
+              "v": "Thorndike 1920; Gardner 1983; Goleman 1995"
+            }
+          ],
+          "hook": "Strike red, choose green; OCEAN; satisfice",
+          "traps": [
+            "Social intelligence was first used by Thorndike in 1920, not Goleman",
+            "Bounded rationality assumes limited information"
+          ]
+        },
+        {
+          "id": "ms-ideas",
+          "name": "Ideas",
+          "tag": "Concepts",
+          "rows": [
+            {
+              "k": "Gardner",
+              "v": "Eight intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, naturalistic, interpersonal, intrapersonal"
+            },
+            {
+              "k": "Big Five",
+              "v": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism"
+            },
+            {
+              "k": "Simon",
+              "v": "Bounded rationality and satisficing"
+            },
+            {
+              "k": "Decision steps",
+              "v": "Define, gather, list, weigh, choose, act, review"
+            }
+          ]
+        },
+        {
+          "id": "ms-srt",
+          "name": "SRT rules",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Positive and proactive",
+              "v": "Act, do not wait"
+            },
+            {
+              "k": "Practical",
+              "v": "No extreme actions"
+            },
+            {
+              "k": "Responsible",
+              "v": "Own the problem"
+            },
+            {
+              "k": "Strike out",
+              "v": "Anger, deception, violence, avoidance, illegality"
+            }
+          ],
+          "hook": "Positive, practical, responsible, adaptive"
+        }
+      ]
+    },
+    {
+      "id": "ment-logic",
+      "part": "Mental Ability",
+      "title": "Logical reasoning",
+      "order": 16,
+      "intro": "Circles in a room: a conclusion is valid only if it holds in every drawing.",
+      "keys": [
+        {
+          "id": "bp-ment-logic",
+          "name": "Big picture: circles in a room",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "All is inside, No is apart, Some overlaps, Some-not leaves part outside"
+            },
+            {
+              "k": "The one idea",
+              "v": "Valid means true in every possible drawing"
+            },
+            {
+              "k": "Story",
+              "v": "All doctors are graduates, all graduates are literate, so all doctors are literate"
+            },
+            {
+              "k": "Inequality",
+              "v": "P > Q >= R gives P > R"
+            }
+          ],
+          "hook": "Valid in every drawing; some and some give none",
+          "traps": [
+            "All A are B does not give All B are A",
+            "Some A are not B does not give Some B are not A"
+          ]
+        },
+        {
+          "id": "ml-rules",
+          "name": "Syllogism rules",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "All, All",
+              "v": "All A are C"
+            },
+            {
+              "k": "Some, All",
+              "v": "Some A are C"
+            },
+            {
+              "k": "Some, Some",
+              "v": "No conclusion"
+            },
+            {
+              "k": "No A is B",
+              "v": "No B is A"
+            },
+            {
+              "k": "Opposite pairs",
+              "v": "All vs Some-not; No vs Some; either-or when neither alone follows"
+            }
+          ]
+        },
+        {
+          "id": "ml-ineq",
+          "name": "Inequalities and statements",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Chain",
+              "v": "P > Q >= R >= S gives P > S and Q >= S"
+            },
+            {
+              "k": "Opposite directions",
+              "v": "P > Q < R gives no link between P and R"
+            },
+            {
+              "k": "Assumption",
+              "v": "Something taken for granted"
+            },
+            {
+              "k": "Course of action",
+              "v": "Pick the practical and lawful step"
+            }
+          ],
+          "hook": "Strict symbol wins"
+        }
+      ]
+    }
+  ]
+}
