@@ -1861,6 +1861,298 @@
         "di-probability",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-77",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Consider the following statements about probability:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The probability that two dice add up to 7 is 1/6.",
+        "The probability of a head in one toss of a fair coin is 1/2.",
+        "The probability of drawing a red card from a pack of 52 is 1/4."
+      ],
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. Half the 52 cards are red, so the probability of a red card is 26/52 = 1/2, not 1/4.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the probability is 1/2\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Two dice, total 7 | 6 of 36 = 1/6 |\n| Coin | 1/2 |\n| Red card | 26/52 = 1/2 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Basic probability"
+      ],
+      "tags": [
+        "start-here",
+        "probability"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-78",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Consider the following statements about counting:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "The value of 5P2 is 10.",
+        "The letters of the word MAMA can be arranged in 6 ways.",
+        "Five people who each shake hands once with all the others make 10 handshakes."
+      ],
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. 5P2 = 5 x 4 = 20, not 10. The value 10 is 5C2.\n\n**Why not the others**\n- 1 only — statement 1 is wrong; 5P2 is 20\n- 1 and 3 only — statement 1 is wrong\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 5P2 | 20 (order matters) |\n| 5C2 | 10 (order does not matter) |\n| MAMA | 4! / (2! x 2!) = 6 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Permutations and combinations"
+      ],
+      "tags": [
+        "start-here",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-79",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Consider the following statements about data interpretation:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "A 25% slice of a pie chart has an angle of 90 degrees.",
+        "A 30% slice of a pie chart has an angle of 100 degrees.",
+        "A value that rises from 80 to 100 has risen by 25%."
+      ],
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. Each percent is 3.6 degrees, so 30% is 108 degrees, not 100.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 1 and 2 only — statement 2 is wrong; it is 108 degrees\n- 2 and 3 only — statement 2 is wrong and statement 1 is also correct\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Pie angle | Percent x 3.6 |\n| 25% | 90 degrees |\n| 30% | 108 degrees |\n| 80 to 100 | (100 - 80) / 80 = 25% |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Pie charts and change"
+      ],
+      "tags": [
+        "start-here",
+        "di"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-80",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Consider the following statements about probability rules:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "The probability of at least one head in two tosses of a coin is 1/2.",
+        "The probability of not A equals 1 minus the probability of A.",
+        "The probability of a double when two dice are rolled is 1/6."
+      ],
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. The probability of at least one head in two tosses is 1 - 1/4 = 3/4, not 1/2.\n\n**Why not the others**\n- 1 only — statement 1 is wrong; the chance is 3/4\n- 1 and 2 only — statement 1 is wrong and statement 3 is also correct\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| At least one head | 1 - 1/4 = 3/4 |\n| Not A | 1 - P(A) |\n| A double | 6/36 = 1/6 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Probability rules"
+      ],
+      "tags": [
+        "start-here",
+        "probability"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-81",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-3, B-4, C-2, D-1",
+        "A-3, B-4, C-1, D-2",
+        "A-1, B-2, C-3, D-4",
+        "A-4, B-3, C-2, D-1"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "A head on a fair coin"
+          },
+          {
+            "key": "B",
+            "text": "A total of 7 on two dice"
+          },
+          {
+            "key": "C",
+            "text": "A king from 52 cards"
+          },
+          {
+            "key": "D",
+            "text": "Two heads in two tosses"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "1/4"
+          },
+          {
+            "key": "2",
+            "text": "1/13"
+          },
+          {
+            "key": "3",
+            "text": "1/2"
+          },
+          {
+            "key": "4",
+            "text": "1/6"
+          }
+        ]
+      },
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "A-3, B-4, C-2, D-1 is correct.\n\n**Why not the others**\n- A-3, B-4, C-1, D-2 — the answers for C and D are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n- A-4, B-3, C-2, D-1 — the answers for A and B are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Head | 1/2 |\n| Total of 7 | 6/36 = 1/6 |\n| King | 4/52 = 1/13 |\n| Two heads | 1/4 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Probability values"
+      ],
+      "tags": [
+        "start-here",
+        "probability"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-3, B-1, C-2, D-4",
+        "A-3, B-4, C-1, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "answerIndex": 3,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "5C2"
+          },
+          {
+            "key": "B",
+            "text": "4!"
+          },
+          {
+            "key": "C",
+            "text": "5P2"
+          },
+          {
+            "key": "D",
+            "text": "6C2"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "24"
+          },
+          {
+            "key": "2",
+            "text": "15"
+          },
+          {
+            "key": "3",
+            "text": "10"
+          },
+          {
+            "key": "4",
+            "text": "20"
+          }
+        ]
+      },
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "A-3, B-1, C-4, D-2 is correct.\n\n**Why not the others**\n- A-3, B-1, C-2, D-4 — the answers for 5P2 and 6C2 are swapped\n- A-1, B-3, C-4, D-2 — the answers for 5C2 and 4! are swapped\n- A-3, B-4, C-1, D-2 — the answers for 4! and 5P2 are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 5C2 | 10 |\n| 4! | 24 |\n| 5P2 | 20 |\n| 6C2 | 15 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Counting values"
+      ],
+      "tags": [
+        "start-here",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "In a pie chart a sector shows 15% of the total. What is the angle of the sector?",
+      "options": [
+        "36 degrees",
+        "45 degrees",
+        "54 degrees",
+        "60 degrees"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "54 degrees is correct. Each percent is 3.6 degrees, so 15% is 15 x 3.6 = 54 degrees.\n\n**Why not the others**\n- 36 degrees — this is 10%\n- 45 degrees — this is 12.5%\n- 60 degrees — this is about 16.7%\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | Angle = percent x 3.6 |\n| Check | 360 x 15 / 100 = 54 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Pie charts"
+      ],
+      "tags": [
+        "start-here",
+        "di"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "A card is drawn at random from a pack of 52. What is the probability that it is a king or a queen?",
+      "options": [
+        "1/13",
+        "2/13",
+        "1/26",
+        "3/13"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "2/13 is correct. There are 4 kings and 4 queens, so 8 favourable cards out of 52, which is 2/13.\n\n**Why not the others**\n- 1/13 — this counts only one of the two ranks\n- 1/26 — this is half the probability of a single rank\n- 3/13 — this counts three ranks\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Favourable | 4 + 4 = 8 |\n| Probability | 8 / 52 = 2/13 |\n\n*Source: Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard data-interpretation, counting and probability rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Cards"
+      ],
+      "tags": [
+        "start-here",
+        "cards"
+      ]
     }
   ]
 }

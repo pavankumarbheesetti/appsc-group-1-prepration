@@ -3526,6 +3526,298 @@
         "number-system",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-number-system-mcq-142",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Consider the following statements about divisibility:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "A number is divisible by 9 if the sum of its digits is divisible by 9.",
+        "A number is divisible by 11 if the sum of digits in odd places minus the sum in even places is 0 or a multiple of 11.",
+        "The number 2026 is divisible by 3."
+      ],
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. The digits of 2026 add to 10, which is not a multiple of 3, so 2026 is not divisible by 3.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the digit sum 10 is not a multiple of 3\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| By 9 | Digit sum divisible by 9 |\n| By 11 | Alternate digit sums differ by 0 or a multiple of 11 |\n| 2026 | 2 x 1,013; digit sum 10 |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Divisibility tests"
+      ],
+      "tags": [
+        "start-here",
+        "divisibility"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-143",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Consider the following statements about primes and factors:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The number 72 has 12 factors.",
+        "The number 1 is a prime number.",
+        "The number 2 is the only even prime number."
+      ],
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. A prime has exactly two factors, and 1 has only one, so 1 is not prime.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 2 and 3 only — statement 2 is wrong; 1 is not a prime\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 72 | 2 cubed x 3 squared, so (3+1)(2+1) = 12 factors |\n| Primes | 2, 3, 5, 7 ...; 2 is the only even one |\n| 1 | Not prime, not composite |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Primes and factors"
+      ],
+      "tags": [
+        "start-here",
+        "factors"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-144",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Consider the following statements about unit digits and zeros:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "The number 7 to the power 4 ends in 7.",
+        "The number 100! ends in 24 zeros.",
+        "The number 2 to the power 10 ends in 4."
+      ],
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. 7 to the power 4 is 2,401, which ends in 1, not 7.\n\n**Why not the others**\n- 1 and 2 only — statement 1 is wrong; it ends in 1\n- 1 only — statement 1 is wrong\n- 1 and 3 only — statement 1 is wrong and statement 2 is also correct\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 7 to the power 4 | 2,401, so the unit digit is 1 |\n| 100! | 20 + 4 = 24 trailing zeros |\n| 2 to the power 10 | 1,024, so the unit digit is 4 |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Unit digits and zeros"
+      ],
+      "tags": [
+        "start-here",
+        "unitdigit"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-145",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Consider the following statements about HCF and LCM:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "The HCF multiplied by the LCM of two numbers equals the product of the two numbers.",
+        "The smallest number that leaves remainder 3 when divided by 4, 5 and 6 is 63.",
+        "The largest number that divides both 40 and 60 exactly is 10."
+      ],
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. The HCF of 40 and 60 is 20, not 10.\n\n**Why not the others**\n- 2 and 3 only — statement 3 is wrong; the HCF is 20\n- 1 and 3 only — statement 3 is wrong\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| HCF x LCM | 20 x 120 = 2,400 = 40 x 60 |\n| Remainder 3 | LCM of 4, 5, 6 is 60; 60 + 3 = 63 |\n| HCF of 40 and 60 | 20 |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "HCF and LCM"
+      ],
+      "tags": [
+        "start-here",
+        "hcflcm"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-146",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "answerIndex": 2,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "12"
+          },
+          {
+            "key": "B",
+            "text": "36"
+          },
+          {
+            "key": "C",
+            "text": "72"
+          },
+          {
+            "key": "D",
+            "text": "48"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "6 factors"
+          },
+          {
+            "key": "2",
+            "text": "9 factors"
+          },
+          {
+            "key": "3",
+            "text": "10 factors"
+          },
+          {
+            "key": "4",
+            "text": "12 factors"
+          }
+        ]
+      },
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "A-1, B-2, C-4, D-3 is correct.\n\n**Why not the others**\n- A-1, B-2, C-3, D-4 — the answers for 72 and 48 are swapped\n- A-2, B-1, C-4, D-3 — the answers for 12 and 36 are swapped\n- A-1, B-3, C-4, D-2 — the answers for 36 and 48 are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 12 | 2 squared x 3: 6 factors |\n| 36 | 2 squared x 3 squared: 9 factors |\n| 72 | 2 cubed x 3 squared: 12 factors |\n| 48 | 2 to the power 4 x 3: 10 factors |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Counting factors"
+      ],
+      "tags": [
+        "start-here",
+        "factors"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-147",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-1, B-4, C-3, D-2",
+        "A-4, B-1, C-3, D-2",
+        "A-1, B-4, C-2, D-3",
+        "A-3, B-4, C-1, D-2"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "Unit digit of 3 to the power 4"
+          },
+          {
+            "key": "B",
+            "text": "Unit digit of 7 to the power 2"
+          },
+          {
+            "key": "C",
+            "text": "Unit digit of 6 to the power 5"
+          },
+          {
+            "key": "D",
+            "text": "Unit digit of 2 to the power 5"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "1"
+          },
+          {
+            "key": "2",
+            "text": "2"
+          },
+          {
+            "key": "3",
+            "text": "6"
+          },
+          {
+            "key": "4",
+            "text": "9"
+          }
+        ]
+      },
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "A-1, B-4, C-3, D-2 is correct.\n\n**Why not the others**\n- A-4, B-1, C-3, D-2 — the answers for A and B are swapped\n- A-1, B-4, C-2, D-3 — the answers for C and D are swapped\n- A-3, B-4, C-1, D-2 — the answers for A and C are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 3 to the power 4 | 81, ends in 1 |\n| 7 squared | 49, ends in 9 |\n| 6 to the power 5 | Always ends in 6 |\n| 2 to the power 5 | 32, ends in 2 |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Unit digits"
+      ],
+      "tags": [
+        "start-here",
+        "unitdigit"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-148",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "How many zeros are there at the end of 100! (100 factorial)?",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "25"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "24 is correct. Count the factors of 5: 100 / 5 = 20, plus 100 / 25 = 4. The total is 24.\n\n**Why not the others**\n- 20 — this counts only the multiples of 5 and misses the extra 5 in 25, 50, 75 and 100\n- 22 — this does not follow from counting the 5s\n- 25 — this adds 100 / 25 twice\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | n / 5 + n / 25 + n / 125 ... |\n| 100! | 20 + 4 = 24 |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Trailing zeros"
+      ],
+      "tags": [
+        "start-here",
+        "zeros"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-149",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "What is the smallest number that leaves a remainder of 5 when divided by 12, 15 and 20?",
+      "options": [
+        "55",
+        "60",
+        "65",
+        "125"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "65 is correct. The LCM of 12, 15 and 20 is 60. Adding the remainder gives 60 + 5 = 65.\n\n**Why not the others**\n- 55 — this leaves remainder 7 when divided by 12\n- 60 — this is the LCM, which leaves remainder 0\n- 125 — this is 60 x 2 + 5, which works but is not the smallest\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| LCM | 60 |\n| Smallest number | LCM + remainder = 65 |\n\n*Source: Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard number-system rules (divisibility, factors, cyclicity, HCF and LCM); the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "LCM and remainder"
+      ],
+      "tags": [
+        "start-here",
+        "hcflcm"
+      ]
     }
   ]
 }

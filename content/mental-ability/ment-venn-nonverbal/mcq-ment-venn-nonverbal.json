@@ -1943,6 +1943,298 @@
         "venn-nonverbal",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-81",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Consider the following statements about Venn diagrams:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "If n(A) = 30, n(B) = 25 and n(A and B) = 10, then n(A or B) = 45.",
+        "In a class of 50 with n(A or B) = 45, five students are in neither group.",
+        "The formula is n(A or B) = n(A) + n(B) + n(A and B)."
+      ],
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. The overlap must be subtracted, not added: n(A or B) = n(A) + n(B) minus n(A and B).\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the overlap is subtracted\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Union | 30 + 25 - 10 = 45 |\n| Neither | 50 - 45 = 5 |\n| Rule | Add the groups, subtract the overlap |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Venn formulas"
+      ],
+      "tags": [
+        "start-here",
+        "venn"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Consider the following statements about a painted 3 x 3 x 3 cube cut into 27 small cubes:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "The cut gives 27 small cubes.",
+        "Twelve small cubes have three faces painted.",
+        "Six small cubes have exactly one face painted."
+      ],
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. Eight corner cubes have three faces painted. The 12 cubes on the edges have two faces painted.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 2 and 3 only — statement 2 is wrong; 8 cubes have three faces painted\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Three faces | 8 corners |\n| Two faces | 12 edges |\n| One face | 6 face centres |\n| No face | 1 centre |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Painted cubes"
+      ],
+      "tags": [
+        "start-here",
+        "cube"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Consider the following statements about dice and mirrors:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "On a standard die opposite faces add up to 6.",
+        "The mirror image of a clock showing 3:40 shows 8:20.",
+        "On a standard die the face with 1 is opposite the face with 6."
+      ],
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. Opposite faces of a standard die add up to 7, not 6.\n\n**Why not the others**\n- 1 and 2 only — statement 1 is wrong; the sum is 7\n- 1 and 3 only — statement 1 is wrong\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Opposite faces | 1-6, 2-5, 3-4; sum 7 |\n| Mirror clock | 11:60 - 3:40 = 8:20 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Dice and mirrors"
+      ],
+      "tags": [
+        "start-here",
+        "dice"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Consider the following statements about a chessboard of 8 x 8 squares:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "It contains 204 squares of all sizes.",
+        "It contains 1,000 rectangles of all sizes.",
+        "It contains 64 smallest squares."
+      ],
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. Rectangles of all sizes, squares included, number 9C2 x 9C2 = 36 x 36 = 1,296, not 1,000.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 1 and 2 only — statement 2 is wrong; the count is 1,296\n- 2 and 3 only — statement 2 is wrong and statement 1 is also correct\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Squares | 1 squared + ... + 8 squared = 204 |\n| Rectangles | 36 x 36 = 1,296 |\n| Smallest squares | 64 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Counting figures"
+      ],
+      "tags": [
+        "start-here",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-85",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-4, D-3",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-1, C-2, D-3"
+      ],
+      "answerIndex": 0,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "Mango and Fruit"
+          },
+          {
+            "key": "B",
+            "text": "Doctors and Women"
+          },
+          {
+            "key": "C",
+            "text": "Cats, Dogs and Animals"
+          },
+          {
+            "key": "D",
+            "text": "Cat and Table"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "Two overlapping circles"
+          },
+          {
+            "key": "2",
+            "text": "One circle inside another"
+          },
+          {
+            "key": "3",
+            "text": "Two separate circles"
+          },
+          {
+            "key": "4",
+            "text": "Two circles inside a bigger circle"
+          }
+        ]
+      },
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "A-2, B-1, C-4, D-3 is correct.\n\n**Why not the others**\n- A-1, B-2, C-4, D-3 — the pictures for Mango-Fruit and Doctors-Women are swapped\n- A-2, B-1, C-3, D-4 — the pictures for the last two are swapped\n- A-4, B-1, C-2, D-3 — the pictures for the first and third are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mango and Fruit | One inside the other |\n| Doctors and Women | Overlapping |\n| Cats, Dogs and Animals | Two circles inside a bigger one |\n| Cat and Table | Separate |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Venn pictures"
+      ],
+      "tags": [
+        "start-here",
+        "venn"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-86",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-3, B-2, C-4, D-1",
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-1, D-2"
+      ],
+      "answerIndex": 1,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "Cube 3 x 3 x 3, three faces painted"
+          },
+          {
+            "key": "B",
+            "text": "Cube 3 x 3 x 3, two faces painted"
+          },
+          {
+            "key": "C",
+            "text": "Cube 3 x 3 x 3, one face painted"
+          },
+          {
+            "key": "D",
+            "text": "Cube 3 x 3 x 3, no face painted"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "1"
+          },
+          {
+            "key": "2",
+            "text": "6"
+          },
+          {
+            "key": "3",
+            "text": "8"
+          },
+          {
+            "key": "4",
+            "text": "12"
+          }
+        ]
+      },
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "A-3, B-4, C-2, D-1 is correct.\n\n**Why not the others**\n- A-3, B-2, C-4, D-1 — the answers for two faces and one face are swapped\n- A-4, B-3, C-2, D-1 — the answers for three faces and two faces are swapped\n- A-3, B-4, C-1, D-2 — the answers for one face and no face are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Three faces | 8 |\n| Two faces | 12 |\n| One face | 6 |\n| No face | 1 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Painted cubes"
+      ],
+      "tags": [
+        "start-here",
+        "cube"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-87",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "A big cube of side 4 is painted on all faces and cut into 64 small cubes. How many small cubes have exactly one face painted?",
+      "options": [
+        "8",
+        "16",
+        "24",
+        "32"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "24 is correct. Each face has (4 - 2) x (4 - 2) = 4 such cubes, and there are 6 faces, so 6 x 4 = 24.\n\n**Why not the others**\n- 8 — this is the number of corner cubes\n- 16 — this counts four faces only\n- 32 — this does not come from the one-face formula 6 x (n - 2) squared\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | 6 x (n - 2) squared |\n| n = 4 | 6 x 4 = 24 |\n| No face painted | (4 - 2) cubed = 8 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Painted cubes"
+      ],
+      "tags": [
+        "start-here",
+        "cube"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-88",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "A clock shows 4:25. What time does its mirror image show?",
+      "options": [
+        "7:35",
+        "8:35",
+        "7:25",
+        "8:25"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "7:35 is correct. The mirror image is 11:60 minus the time, so 11:60 minus 4:25 = 7:35.\n\n**Why not the others**\n- 8:35 — this uses 12:60 minus the time\n- 7:25 — only the hour was changed\n- 8:25 — this uses 12:50 minus the time\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | 11:60 minus the time |\n| Check | 4:25 + 7:35 = 12:00 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
+      "verified": true,
+      "covers": [
+        "Mirror clock"
+      ],
+      "tags": [
+        "start-here",
+        "mirror"
+      ]
     }
   ]
 }

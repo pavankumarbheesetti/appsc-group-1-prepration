@@ -1,0 +1,408 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ment-number",
+      "part": "Mental Ability",
+      "title": "Number system",
+      "order": 7,
+      "intro": "A number is a Lego model built from prime bricks.",
+      "keys": [
+        {
+          "id": "bp-ment-number",
+          "name": "Big picture: a Lego model",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Prime factors are the bricks; the number is the model"
+            },
+            {
+              "k": "The one idea",
+              "v": "Break the number into primes, then every question is easy"
+            },
+            {
+              "k": "Story",
+              "v": "2026 = 2 x 1,013, digit sum 10, so not divisible by 3, and it has 4 factors"
+            },
+            {
+              "k": "Factors",
+              "v": "Add 1 to every power and multiply; 72 has 12"
+            }
+          ],
+          "hook": "Add 1 to every power; HCF x LCM = product",
+          "traps": [
+            "1 is not prime",
+            "LCM plus the remainder, not the LCM alone"
+          ]
+        },
+        {
+          "id": "mn-tests",
+          "name": "Divisibility tests",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "By 3 and 9",
+              "v": "Digit sum divisible by 3 or 9"
+            },
+            {
+              "k": "By 4 and 8",
+              "v": "Last two or three digits"
+            },
+            {
+              "k": "By 11",
+              "v": "Odd-place sum minus even-place sum is 0 or a multiple of 11"
+            },
+            {
+              "k": "By 7, 11, 13",
+              "v": "1,001 = 7 x 11 x 13; 123,123 divides by all three"
+            }
+          ]
+        },
+        {
+          "id": "mn-digits",
+          "name": "Unit digits and zeros",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Cycles of four",
+              "v": "2: 2,4,8,6; 3: 3,9,7,1; 7: 7,9,3,1; 4: 4,6; 9: 9,1"
+            },
+            {
+              "k": "Fixed digits",
+              "v": "0, 1, 5 and 6 never change"
+            },
+            {
+              "k": "Trailing zeros of n!",
+              "v": "n/5 + n/25 + n/125 ...; 100! has 24"
+            },
+            {
+              "k": "Examples",
+              "v": "7 to the 4 ends in 1; 2 to the 10 ends in 4"
+            }
+          ]
+        },
+        {
+          "id": "mn-hcf",
+          "name": "HCF and LCM",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Product rule",
+              "v": "HCF x LCM = product of the two numbers"
+            },
+            {
+              "k": "Remainder r for several divisors",
+              "v": "LCM + r; 4, 5, 6 with r = 3 gives 63"
+            },
+            {
+              "k": "Same remainder",
+              "v": "Largest divisor = HCF of the differences"
+            },
+            {
+              "k": "Example",
+              "v": "HCF of 40 and 60 is 20"
+            }
+          ]
+        },
+        {
+          "id": "mn-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Square ending in 5",
+              "v": "n5 squared = n(n+1) then 25; 35 squared = 1,225"
+            },
+            {
+              "k": "Times 11",
+              "v": "72 x 11 = 792"
+            },
+            {
+              "k": "Sum of 1 to n",
+              "v": "n(n+1)/2; 1 to 100 = 5,050"
+            },
+            {
+              "k": "Sum of squares",
+              "v": "n(n+1)(2n+1)/6; 1 to 10 = 385"
+            },
+            {
+              "k": "Difference of squares",
+              "v": "101 squared minus 99 squared = 400"
+            },
+            {
+              "k": "Square ends",
+              "v": "Only 0, 1, 4, 5, 6, 9"
+            }
+          ],
+          "hook": "n(n+1)/2; 35 squared"
+        }
+      ]
+    },
+    {
+      "id": "ment-di",
+      "part": "Mental Ability",
+      "title": "Data interpretation, counting and probability",
+      "order": 8,
+      "intro": "A grid of all outcomes: count what you want over everything.",
+      "keys": [
+        {
+          "id": "bp-ment-di",
+          "name": "Big picture: a grid of all outcomes",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Every outcome is a cell; shaded cells are the ones you want"
+            },
+            {
+              "k": "The one idea",
+              "v": "Count what you want, count everything, divide"
+            },
+            {
+              "k": "Story",
+              "v": "Two dice: 36 pairs; a total of 7 has 6 pairs, so 1/6"
+            },
+            {
+              "k": "Pie chart",
+              "v": "Each percent is 3.6 degrees"
+            }
+          ],
+          "hook": "Want over all; order matters: P, else C",
+          "traps": [
+            "5P2 = 20 but 5C2 = 10",
+            "Percent change is on the old value"
+          ]
+        },
+        {
+          "id": "md-di",
+          "name": "Data interpretation",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Percent change",
+              "v": "(new minus old) / old x 100; 80 to 100 is 25%"
+            },
+            {
+              "k": "Pie angle",
+              "v": "Percent x 3.6; 15% is 54, 25% is 90, 30% is 108"
+            },
+            {
+              "k": "First step",
+              "v": "Read the title and units"
+            }
+          ]
+        },
+        {
+          "id": "md-count",
+          "name": "Counting",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Permutations",
+              "v": "nPr = n!/(n-r)!; 5P2 = 20"
+            },
+            {
+              "k": "Combinations",
+              "v": "nCr = n!/(r!(n-r)!); 5C2 = 10; 6C2 = 15"
+            },
+            {
+              "k": "Handshakes",
+              "v": "nC2; 5 people: 10"
+            },
+            {
+              "k": "Word arrangements",
+              "v": "n!/(p! q!); MAMA = 6"
+            }
+          ]
+        },
+        {
+          "id": "md-prob",
+          "name": "Probability",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Basic",
+              "v": "Favourable / total"
+            },
+            {
+              "k": "Two dice",
+              "v": "36 outcomes; total 7 is 1/6; a double is 1/6"
+            },
+            {
+              "k": "Cards",
+              "v": "52 cards; red 1/2; king 1/13; king or queen 2/13"
+            },
+            {
+              "k": "Complement",
+              "v": "P(not A) = 1 - P(A); at least one head in two tosses = 3/4"
+            }
+          ]
+        },
+        {
+          "id": "md-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "At least one",
+              "v": "1 minus none"
+            },
+            {
+              "k": "nCr symmetry",
+              "v": "nCr = nC(n-r); 100C98 = 100C2 = 4,950"
+            },
+            {
+              "k": "Handshakes",
+              "v": "n(n-1)/2"
+            },
+            {
+              "k": "Seating",
+              "v": "Line n!, circle (n-1)!"
+            },
+            {
+              "k": "Dice",
+              "v": "k dice have 6 to the k outcomes"
+            }
+          ],
+          "hook": "At least one: 1 minus none"
+        }
+      ]
+    },
+    {
+      "id": "ment-venn",
+      "part": "Mental Ability",
+      "title": "Venn diagrams and non-verbal reasoning",
+      "order": 9,
+      "intro": "Circles that overlap: add the groups, take away the overlap.",
+      "keys": [
+        {
+          "id": "bp-ment-venn",
+          "name": "Big picture: circles that overlap",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Each group is a circle; the overlap is counted once"
+            },
+            {
+              "k": "The one idea",
+              "v": "Add the groups, take away the overlap"
+            },
+            {
+              "k": "Story",
+              "v": "Class of 50: 30 tea, 25 coffee, 10 both gives 45 and 5 neither"
+            },
+            {
+              "k": "Cube",
+              "v": "3 x 3 x 3: 8 corners, 12 edges, 6 faces, 1 centre"
+            }
+          ],
+          "hook": "Add, subtract overlap; 8-12-6-1",
+          "traps": [
+            "The overlap is subtracted, not added",
+            "Opposite faces of a die add to 7"
+          ]
+        },
+        {
+          "id": "mv-venn",
+          "name": "Venn",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Two groups",
+              "v": "n(A or B) = n(A) + n(B) minus n(A and B)"
+            },
+            {
+              "k": "Neither",
+              "v": "Total minus n(A or B)"
+            },
+            {
+              "k": "Three groups",
+              "v": "Fill the middle first"
+            },
+            {
+              "k": "Pictures",
+              "v": "Inside, overlapping, separate, two inside one"
+            }
+          ]
+        },
+        {
+          "id": "mv-cube",
+          "name": "Cubes and dice",
+          "tag": "Counts",
+          "rows": [
+            {
+              "k": "Painted cube, three faces",
+              "v": "8 corners"
+            },
+            {
+              "k": "Two faces",
+              "v": "12 x (n - 2)"
+            },
+            {
+              "k": "One face",
+              "v": "6 x (n - 2) squared; n = 4 gives 24"
+            },
+            {
+              "k": "No face",
+              "v": "(n - 2) cubed"
+            },
+            {
+              "k": "Dice",
+              "v": "Opposite faces add to 7"
+            }
+          ]
+        },
+        {
+          "id": "mv-count",
+          "name": "Counting figures and mirrors",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Chessboard squares",
+              "v": "204 for 8 x 8"
+            },
+            {
+              "k": "Chessboard rectangles",
+              "v": "36 x 36 = 1,296"
+            },
+            {
+              "k": "Rectangles in m x n",
+              "v": "(m+1)C2 x (n+1)C2"
+            },
+            {
+              "k": "Mirror clock",
+              "v": "11:60 minus the time; 4:25 gives 7:35"
+            }
+          ]
+        },
+        {
+          "id": "mv-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Cube counts add to n cubed",
+              "v": "Use it as a check"
+            },
+            {
+              "k": "Squares in n x n",
+              "v": "1, 5, 14, 30, 55, 91, 140, 204"
+            },
+            {
+              "k": "Triangles on a base cut into n parts",
+              "v": "n(n+1)/2"
+            },
+            {
+              "k": "Water image",
+              "v": "Top to bottom flip, not left to right"
+            }
+          ],
+          "hook": "Check: counts add to n cubed"
+        }
+      ]
+    }
+  ]
+}
