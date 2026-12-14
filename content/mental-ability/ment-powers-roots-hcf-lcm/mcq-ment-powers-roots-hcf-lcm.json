@@ -2272,6 +2272,160 @@
         "powers-roots-hcf-lcm",
         "completeness"
       ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-94",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Given log 48600 = 4.6866, which of the following is the mantissa of this logarithm?",
+      "options": [
+        "4.0",
+        "0.4686",
+        "4.6866",
+        "0.6866"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-indices",
+      "explanation": "0.6866 is correct. The mantissa is the decimal part of the logarithm, and it is always positive. The characteristic is 4, one less than the 5 digits of 48600.\n\n**Why not the others**\n- 4.0 — this is the characteristic, not the mantissa\n- 0.4686 — this shuffles the digits and is not part of the given logarithm\n- 4.6866 — this is the whole logarithm\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Characteristic | 4 (5 digits - 1) |\n| Mantissa | 0.6866 |\n| Mantissa sign | Always positive |\n\n*Source: Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Mantissa"
+      ],
+      "tags": [
+        "gap-fill",
+        "logarithms"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "What is the smallest 4-digit number that is exactly divisible by 12, 16 and 24?",
+      "options": [
+        "1,000",
+        "1,056",
+        "1,020",
+        "1,008"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-indices",
+      "explanation": "1,008 is correct. The LCM of 12, 16 and 24 is 48. Since 999 / 48 leaves a quotient of 20, the next multiple is 21 x 48 = 1,008.\n\n**Why not the others**\n- 1,000 — 1,000 / 48 is not a whole number\n- 1,020 — 1,020 / 48 is not a whole number\n- 1,056 — this is divisible by 48 but is 22 x 48, not the smallest\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| LCM | 48 |\n| Largest 3-digit multiple | 20 x 48 = 960 |\n| Smallest 4-digit multiple | 21 x 48 = 1,008 |\n\n*Source: Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Smallest 4-digit multiple"
+      ],
+      "tags": [
+        "gap-fill",
+        "hcf-lcm"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Consider the following statements about surds:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The number root 11 is a pure surd.",
+        "The sum of root 7 and root 3 equals root 10.",
+        "The number 5 root 2 is a mixed surd."
+      ],
+      "noteRef": "ment-powers-roots-hcf-lcm-note-surd-log-extras",
+      "explanation": "Statements 1 and 3 are correct. Surds cannot be added or subtracted under one root. Root 7 + root 3 is about 4.38 while root 10 is about 3.16.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; surds cannot be added under one root\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Pure surd | Only a root, like root 11 |\n| Mixed surd | A number times a root, like 5 root 2 |\n| Compound surd | A sum or difference of surds |\n\n*Source: Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Types of surds and surd sums"
+      ],
+      "tags": [
+        "gap-fill",
+        "surds"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-97",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Consider the following statements about logarithms:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The logarithm of the base to the same base is 1.",
+        "The mantissa of a base-10 logarithm is always positive.",
+        "The logarithm of (x times y) equals log x times log y."
+      ],
+      "noteRef": "ment-powers-roots-hcf-lcm-note-logarithms",
+      "explanation": "Statements 1 and 2 are correct. The log of a product is the sum of the logs, not their product: log(xy) = log x + log y.\n\n**Why not the others**\n- 1 and 3 only — statement 3 is wrong; products become sums\n- 2 and 3 only — statement 3 is wrong\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Log of base | 1 |\n| Mantissa | Positive decimal part |\n| Product rule | log(xy) = log x + log y |\n\n*Source: Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Log laws"
+      ],
+      "tags": [
+        "gap-fill",
+        "logarithms"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-98",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Find the value of the square root of the decimal 0.000081.",
+      "options": [
+        "0.009",
+        "0.09",
+        "0.9",
+        "0.0009"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-indices",
+      "explanation": "0.009 is correct. Write root(0.000081) = root(81) x 10^-3 = 9 x 0.001 = 0.009. Check: 0.009 x 0.009 = 0.000081.\n\n**Why not the others**\n- 0.9 — a square of 0.9 is 0.81\n- 0.09 — a square of 0.09 is 0.0081\n- 0.0009 — a square of 0.0009 is 0.00000081\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | root(a x 10^-2k) = root(a) x 10^-k |\n| Here | root(81) x 10^-3 |\n| Check | 0.009 squared = 0.000081 |\n\n*Source: Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Square root of a decimal"
+      ],
+      "tags": [
+        "gap-fill",
+        "squares"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-99",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Using the base-100 method of squaring, what is the value of 97 squared?",
+      "options": [
+        "9,309",
+        "9,509",
+        "9,419",
+        "9,409"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-indices",
+      "explanation": "9,409 is correct. 97 is 3 below 100. Take 97 - 3 = 94 and write the square of the distance as two digits, 3 squared = 09. The result is 9409.\n\n**Why not the others**\n- 9,309 — this writes 9 as 90 or miscounts the distance\n- 9,419 — this squares the distance wrongly as 19\n- 9,509 — this adds the distance instead of subtracting it\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Distance | 3 below 100 |\n| Left part | 97 - 3 = 94 |\n| Right part | 3 squared = 09 |\n\n*Source: Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard methods for indices, surds, logarithms, squares and HCF-LCM; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Squaring below 100"
+      ],
+      "tags": [
+        "gap-fill",
+        "squares"
+      ]
     }
   ]
 }

@@ -1646,6 +1646,155 @@
         "start-here",
         "mode"
       ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-62",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "The sum of five consecutive odd numbers is 125. What is the smallest of these five numbers?",
+      "options": [
+        "23",
+        "19",
+        "21",
+        "25"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "21 is correct. Equally spaced numbers have their mean in the middle: 125 / 5 = 25 is the middle number, so the five are 21, 23, 25, 27 and 29.\n\n**Why not the others**\n- 19 — this takes the gap as 3 instead of 2\n- 23 — this is the second number, not the smallest\n- 25 — this is the middle number, not the smallest\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mean | 125 / 5 = 25 |\n| Middle number | 25 |\n| Smallest | 21 |\n\n*Source: Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes.*",
+      "source": "Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Equally spaced"
+      ],
+      "tags": [
+        "gap-fill",
+        "mean"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-63",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "The mean of five numbers is 18. The mean of the first three of them is 16. What is the mean of the last two numbers?",
+      "options": [
+        "19",
+        "20",
+        "22",
+        "21"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "21 is correct. The total is 5 x 18 = 90, the first three add to 48, so the last two add to 42, and 42 / 2 = 21.\n\n**Why not the others**\n- 19 — this subtracts the two means directly and ignores the group sizes\n- 20 — this ignores the totals of the groups\n- 22 — this does not match the remaining total of 42\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Total of five | 90 |\n| Total of first three | 48 |\n| Total of last two | 42 |\n| Mean of last two | 21 |\n\n*Source: Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes.*",
+      "source": "Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Totals"
+      ],
+      "tags": [
+        "gap-fill",
+        "mean"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-64",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "Consider the following statements about the list 3, 5, 7, 9 and 100:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "The median of the list is 7.",
+        "If 100 is replaced by 1000, the mean stays at 24.8.",
+        "If 100 is replaced by 1000, the median is still 7."
+      ],
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. The median depends on position, so it stays 7. The mean rises from 24.8 to 204.8.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; the mean jumps to 204.8\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Median | 7 before and after |\n| Mean | 24.8 before, 204.8 after |\n\n*Source: Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes.*",
+      "source": "Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Outlier"
+      ],
+      "tags": [
+        "gap-fill",
+        "median"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-65",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "A distribution has mean 30, median 33 and mode 39. Which description fits it?",
+      "options": [
+        "Bimodal in shape",
+        "Skewed to the right",
+        "Perfectly symmetric",
+        "Skewed to the left"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-central-tendency-note-variance-sd",
+      "explanation": "Skewed to the left is correct. The mean is less than the median, which is less than the mode, so the long tail is on the left. The empirical check 3 x 33 minus 2 x 30 gives 39.\n\n**Why not the others**\n- Skewed to the right — right skew has mean above median above mode\n- Perfectly symmetric — symmetry needs mean = median = mode\n- Bimodal in shape — bimodal means two modes, which the numbers do not show\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Left skew | mean < median < mode |\n| Right skew | mean > median > mode |\n| Symmetric | all three equal |\n\n*Source: Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes.*",
+      "source": "Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Skewness"
+      ],
+      "tags": [
+        "gap-fill",
+        "skew"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-66",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "The lower quartile of a distribution is 20 and the upper quartile is 50. What is the coefficient of quartile deviation?",
+      "options": [
+        "7/3",
+        "3/5",
+        "3/7",
+        "15"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "3/7 is correct. The coefficient is (Q3 minus Q1) / (Q3 plus Q1) = 30 / 70 = 3/7.\n\n**Why not the others**\n- 3/5 — this divides by Q3 alone, 30 / 50\n- 7/3 — this turns the ratio upside down\n- 15 — this is the quartile deviation itself, not its coefficient\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Quartile deviation | (Q3 - Q1) / 2 = 15 |\n| Coefficient | (Q3 - Q1) / (Q3 + Q1) = 3/7 |\n\n*Source: Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes.*",
+      "source": "Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Quartile deviation"
+      ],
+      "tags": [
+        "gap-fill",
+        "dispersion"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-67",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "Class marks 10, 20, 30, 40 and 50 have frequencies 2, 5, 10, 8 and 5. Using the step-deviation method with A = 30 and h = 10, the mean is:",
+      "options": [
+        "30",
+        "31",
+        "33",
+        "35"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "33 is correct. The step deviations u are minus 2, minus 1, 0, 1 and 2, so the sum of fu is 9, and the mean is 30 + (9 / 30) x 10 = 33.\n\n**Why not the others**\n- 30 — this is the assumed mean A, with no correction added\n- 31 — this forgets to multiply by the class width h\n- 35 — this does not match the sum of fu\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Step deviations | -2, -1, 0, 1, 2 |\n| Sum of fu | 9 |\n| Total frequency | 30 |\n| Mean | 33 |\n\n*Source: Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes.*",
+      "source": "Standard statistics references (NCERT Class 9 and 10 Statistics, Britannica on mean, median, mode and skewness); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Step deviation"
+      ],
+      "tags": [
+        "gap-fill",
+        "grouped-mean"
+      ]
     }
   ]
 }

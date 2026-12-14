@@ -1275,7 +1275,7 @@
       ],
       "answerIndex": 2,
       "noteRef": "ment-percentage-interest-profit-loss-note-interest-extras",
-      "explanation": "The first instalment earns 2 years of interest, the second 1, the third none: I(1.24) + I(1.12) + I = 3.36I = 10920 → I = ₹3,250 per instalment.\n\n**Why not the others**\n- ₹2,935.48 — treats the instalments as paid at the START of each year, giving 3, 2 and 1 years of interest (3.72I).\n- ₹3,500 — gives interest for one year to the first instalment only (3.12I); it earns 2 years and the second earns 1.\n- ₹3,640 — divides the debt by 3, ignoring the interest the instalments earn.\n\n**Key facts**\n- SI instalments: I + I(1 + R/100) + I(1 + 2R/100) = debt.\n\n*Source: APPSC Quantitative Reasoning extracted text (Percentage, Basic Percentage, Percentage of a Quantity, Percentage Increase and Decrease, Successive Percentage Change, Comparison of Percentage, Consumption and Expenditure, Population Based, Election Based, Marks Based, Income and Expenditure, Commission Based, Sales Tax, Simple Interest, Compound Interest, Simple and Compound, Installment, Depreciation, Discount & MP, Successive discount, Successive Selling, Dishonest Dealings, Mixture Problems, Partnership); NCERT Class 7-8 comparing quantities; PYQ bank .research/pyq-bank/ment-percentage-interest-profit-loss.md*",
+      "explanation": "The first instalment earns 2 years of interest, the second 1, the third none: I(1.24) + I(1.12) + I = 3.36I = 10920 → I = ₹3,250 per instalment.\n\n**Why not the others**\n- ₹2,935.48 — treats the instalments as paid at the START of each year, giving 1, 2 and 3 years of interest (3.72I).\n- ₹3,500 — gives interest for one year to the first instalment only (3.12I); it earns 2 years and the second earns 1.\n- ₹3,640 — divides the debt by 3, ignoring the interest the instalments earn.\n\n**Key facts**\n- SI instalments: I + I(1 + R/100) + I(1 + 2R/100) = debt.\n\n*Source: APPSC Quantitative Reasoning extracted text (Percentage, Basic Percentage, Percentage of a Quantity, Percentage Increase and Decrease, Successive Percentage Change, Comparison of Percentage, Consumption and Expenditure, Population Based, Election Based, Marks Based, Income and Expenditure, Commission Based, Sales Tax, Simple Interest, Compound Interest, Simple and Compound, Installment, Depreciation, Discount & MP, Successive discount, Successive Selling, Dishonest Dealings, Mixture Problems, Partnership); NCERT Class 7-8 comparing quantities; PYQ bank .research/pyq-bank/ment-percentage-interest-profit-loss.md*",
       "source": "APPSC Quantitative Reasoning extracted text (Percentage, Basic Percentage, Percentage of a Quantity, Percentage Increase and Decrease, Successive Percentage Change, Comparison of Percentage, Consumption and Expenditure, Population Based, Election Based, Marks Based, Income and Expenditure, Commission Based, Sales Tax, Simple Interest, Compound Interest, Simple and Compound, Installment, Depreciation, Discount & MP, Successive discount, Successive Selling, Dishonest Dealings, Mixture Problems, Partnership); NCERT Class 7-8 comparing quantities; PYQ bank .research/pyq-bank/ment-percentage-interest-profit-loss.md",
       "verified": true,
       "covers": [
@@ -2372,6 +2372,150 @@
       ],
       "tags": [
         "start-here",
+        "interest"
+      ]
+    },
+    {
+      "id": "ment-percentage-interest-profit-loss-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-percentage-interest-profit-loss",
+      "question": "After a 20% discount on the marked price, a bag is sold for Rs 1,260. Without any discount it would have given a 40% profit on cost. What is the cost price?",
+      "options": [
+        "Rs 1,125",
+        "Rs 1,200",
+        "Rs 1,000",
+        "Rs 1,260"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-percentage-interest-profit-loss-note-start-here",
+      "explanation": "Rs 1,125 is correct. Work the chain backwards: divide by each factor. Price with no discount = 1,260 / 0.8 = Rs 1,575. That price gives a 40% profit, so cost = 1,575 / 1.4 = Rs 1,125.\n\n**Why not the others**\n- Rs 1,000 — this does not follow from dividing by 0.8 and then by 1.4\n- Rs 1,200 — this subtracts the percentages instead of dividing by each factor\n- Rs 1,260 — this is the selling price, not the cost price\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Step 1 | 1,260 / 0.8 = 1,575 |\n| Step 2 | 1,575 / 1.4 = 1,125 |\n| Check | 1,125 x 1.4 x 0.8 = 1,260 |\n\n*Source: Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Discount and profit chain backwards"
+      ],
+      "tags": [
+        "gap-fill",
+        "profit-loss"
+      ]
+    },
+    {
+      "id": "ment-percentage-interest-profit-loss-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-percentage-interest-profit-loss",
+      "question": "A trader sells one article for Rs 1,200 at a 20% gain. He sells another article that cost him Rs 1,200 at a 20% loss. What is his overall result?",
+      "options": [
+        "Rs 40 gain",
+        "No gain, no loss",
+        "Rs 80 loss",
+        "Rs 40 loss"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-percentage-interest-profit-loss-note-start-here",
+      "explanation": "Rs 40 loss is correct. The first article cost 1,200 / 1.2 = Rs 1,000. The second sold for 1,200 x 0.8 = Rs 960. Total cost = 1,000 + 1,200 = Rs 2,200 and total selling price = 1,200 + 960 = Rs 2,160, so the loss is Rs 40.\n\n**Why not the others**\n- Rs 40 gain — the total selling price is lower than the total cost\n- No gain, no loss — plus 20% and minus 20% do not cancel because the bases differ\n- Rs 80 loss — this doubles the loss\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Article 1 | CP 1,000, SP 1,200 |\n| Article 2 | CP 1,200, SP 960 |\n| Total | CP 2,200, SP 2,160 |\n\n*Source: Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Mixed gain and loss on different bases"
+      ],
+      "tags": [
+        "gap-fill",
+        "profit-loss"
+      ]
+    },
+    {
+      "id": "ment-percentage-interest-profit-loss-mcq-97",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-percentage-interest-profit-loss",
+      "question": "A dealer marks his goods 20% above cost, gives only 800 g for each kg, and allows a 10% discount on the marked price. What is his profit percentage?",
+      "options": [
+        "35%",
+        "20%",
+        "8%",
+        "40%"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-percentage-interest-profit-loss-note-start-here",
+      "explanation": "35% is correct. Per kg charged, the price is 1.2 x 0.9 = 1.08 times the cost of a full kg. He gives only 0.8 kg, which costs him 0.8. Profit = 1.08 / 0.8 - 1 = 0.35, which is 35%.\n\n**Why not the others**\n- 8% — this ignores the false weight\n- 20% — this ignores the discount and the false weight\n- 40% — this adds the mark-up and the weight gain instead of multiplying\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Price per kg | 1.2 x 0.9 = 1.08 |\n| Cost of 800 g | 0.8 |\n| Profit | 1.08 / 0.8 = 1.35 |\n\n*Source: Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Dealer with false weight and discount"
+      ],
+      "tags": [
+        "gap-fill",
+        "dishonest-dealer"
+      ]
+    },
+    {
+      "id": "ment-percentage-interest-profit-loss-mcq-98",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-percentage-interest-profit-loss",
+      "question": "Which of the following four quantities is the largest?",
+      "options": [
+        "30% of 500",
+        "45% of 340",
+        "60% of 240",
+        "20% of 800"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-percentage-interest-profit-loss-note-start-here",
+      "explanation": "20% of 800 is correct, equal to 160. A larger percentage does not mean a larger quantity, because each percentage sits on a different base.\n\n**Why not the others**\n- 30% of 500 — this is 150\n- 45% of 340 — this is 153\n- 60% of 240 — this is 144\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 30% of 500 | 150 |\n| 45% of 340 | 153 |\n| 60% of 240 | 144 |\n| 20% of 800 | 160 |\n\n*Source: Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Percentages of different bases"
+      ],
+      "tags": [
+        "gap-fill",
+        "percentage"
+      ]
+    },
+    {
+      "id": "ment-percentage-interest-profit-loss-mcq-99",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-percentage-interest-profit-loss",
+      "question": "Rs 12,500 is invested at compound interest, at 8% for the first year and 12% for the second year. What is the amount after 2 years?",
+      "options": [
+        "Rs 15,000",
+        "Rs 15,625",
+        "Rs 15,200",
+        "Rs 15,120"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-percentage-interest-profit-loss-note-start-here",
+      "explanation": "Rs 15,120 is correct. When the rate changes each year, multiply the growth factors: 12,500 x 1.08 x 1.12 = Rs 15,120.\n\n**Why not the others**\n- Rs 15,000 — this adds 8% and 12% to get 20% of the sum, which is simple-interest thinking\n- Rs 15,200 — this is not what the two growth factors give\n- Rs 15,625 — this applies 25% in one step, which is not what the two rates give\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Year 1 | 12,500 x 1.08 = 13,500 |\n| Year 2 | 13,500 x 1.12 = 15,120 |\n\n*Source: Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Compound interest with changing rates"
+      ],
+      "tags": [
+        "gap-fill",
+        "interest"
+      ]
+    },
+    {
+      "id": "ment-percentage-interest-profit-loss-mcq-100",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-percentage-interest-profit-loss",
+      "question": "A loan is cleared by three equal annual instalments of Rs 1,331 each. Interest is 10% a year, compounded annually. What was the sum borrowed?",
+      "options": [
+        "Rs 3,310",
+        "Rs 3,993",
+        "Rs 3,000",
+        "Rs 3,641"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-percentage-interest-profit-loss-note-start-here",
+      "explanation": "Rs 3,310 is correct. Bring each instalment back to today. 1,331 / 1.1 = 1,210, 1,331 / 1.21 = 1,100 and 1,331 / 1.331 = 1,000. Their total is Rs 3,310.\n\n**Why not the others**\n- Rs 3,993 — this adds the three instalments without bringing them back to today\n- Rs 3,000 — this uses only the third instalment, 1,000, times 3\n- Rs 3,641 — this adds interest to the instalments instead of removing it\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Instalment 1 | 1,331 / 1.1 = 1,210 |\n| Instalment 2 | 1,331 / 1.21 = 1,100 |\n| Instalment 3 | 1,331 / 1.331 = 1,000 |\n\n*Source: Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard percentage, interest and profit-loss methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Compound interest instalments"
+      ],
+      "tags": [
+        "gap-fill",
         "interest"
       ]
     }

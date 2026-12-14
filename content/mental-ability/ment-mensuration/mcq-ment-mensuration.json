@@ -2089,6 +2089,150 @@
         "start-here",
         "area"
       ]
+    },
+    {
+      "id": "ment-mensuration-mcq-80",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "The diagonal of a cube is 6√3 cm. What is the volume of the cube?",
+      "options": [
+        "108 cm³",
+        "648 cm³",
+        "324 cm³",
+        "216 cm³"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "216 cm³ is correct. The cube diagonal is a√3, so a = 6 cm and the volume is 6³ = 216.\n\n**Why not the others**\n- 108 cm³ — this is 6 x 6 x 3, not a cube of the side\n- 324 cm³ — this is 6 x 54, not the volume\n- 648 cm³ — this treats 6√3 as if it were the side\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Cube diagonal | a√3 |\n| Side | 6 cm |\n| Volume | 216 cm³ |\n\n*Source: Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes.*",
+      "source": "Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Cube diagonal"
+      ],
+      "tags": [
+        "gap-fill",
+        "cube"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-81",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "Find the total surface area of a closed right circular cylinder of radius 7 cm and height 10 cm. (Take π = 22/7.)",
+      "options": [
+        "748 cm²",
+        "594 cm²",
+        "440 cm²",
+        "1540 cm²"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "748 cm² is correct. Total surface = 2πr(r + h) = 2 x 22/7 x 7 x 17 = 748.\n\n**Why not the others**\n- 440 cm² — this is only the curved surface, 2πrh\n- 594 cm² — this adds only one base to the curved surface\n- 1540 cm² — this is the volume, not an area\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Curved surface | 2πrh = 440 |\n| Two bases | 2πr² = 308 |\n| Total | 748 |\n\n*Source: Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes.*",
+      "source": "Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Cylinder TSA"
+      ],
+      "tags": [
+        "gap-fill",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "A cone has a base radius of 7 cm and a vertical height of 24 cm. Find its total surface area. (Take π = 22/7.)",
+      "options": [
+        "550 cm²",
+        "1,100 cm²",
+        "858 cm²",
+        "704 cm²"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "704 cm² is correct. The slant height is 25 cm, and total surface = πr(r + l) = 22/7 x 7 x 32 = 704.\n\n**Why not the others**\n- 550 cm² — this is only the curved surface, πrl\n- 858 cm² — this adds two base circles instead of one\n- 1,100 cm² — this doubles the curved surface\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Slant height | √(49 + 576) = 25 |\n| Curved surface | πrl = 550 |\n| Base | πr² = 154 |\n| Total | 704 |\n\n*Source: Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes.*",
+      "source": "Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Cone TSA"
+      ],
+      "tags": [
+        "gap-fill",
+        "cone"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "Three solid metal cubes of edges 3 cm, 4 cm and 5 cm are melted together and recast into one single cube. What is the edge of the new cube?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "7 cm",
+        "12 cm"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "6 cm is correct. Melting keeps the volume: 27 + 64 + 125 = 216, and the cube root of 216 is 6.\n\n**Why not the others**\n- 5 cm — this is the largest of the old edges, not the new one\n- 7 cm — this does not match the total volume of 216\n- 12 cm — this adds the edges 3 + 4 + 5, but volumes add, not edges\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Volumes | 27, 64, 125 |\n| Total | 216 |\n| New edge | 6 cm |\n\n*Source: Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes.*",
+      "source": "Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Recast"
+      ],
+      "tags": [
+        "gap-fill",
+        "melting"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "A wire 28 cm long is bent into each of the following shapes with no wire left over. Which shape encloses the largest area?",
+      "options": [
+        "A square of side 7 cm",
+        "A rectangle of 9 cm by 5 cm",
+        "A rectangle of 8 cm by 6 cm",
+        "A rectangle of 10 cm by 4 cm"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "The square of side 7 cm is correct. For a fixed perimeter, the square has the largest area, 49 cm².\n\n**Why not the others**\n- A rectangle of 10 cm by 4 cm — area 40 cm², the smallest\n- A rectangle of 9 cm by 5 cm — area 45 cm²\n- A rectangle of 8 cm by 6 cm — area 48 cm², close but below the square\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 10 by 4 | 40 |\n| 9 by 5 | 45 |\n| 8 by 6 | 48 |\n| Square 7 | 49 |\n\n*Source: Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes.*",
+      "source": "Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Fixed perimeter"
+      ],
+      "tags": [
+        "gap-fill",
+        "maximum-area"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-85",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "The side of a square is increased by 20 percent. By what percent does its area increase?",
+      "options": [
+        "40%",
+        "42%",
+        "48%",
+        "44%"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "44% is correct. The area grows by 2x + x²/100 = 40 + 4 = 44 percent, since 1.2 x 1.2 = 1.44.\n\n**Why not the others**\n- 40% — this is just 2 x 20 and forgets the x²/100 part\n- 42% — this uses only part of the x²/100 term\n- 48% — this adds 20 + 20 + 8 instead of 20 + 20 + 4\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| New side | 1.2 times |\n| New area | 1.44 times |\n| Increase | 44% |\n\n*Source: Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes.*",
+      "source": "Standard mensuration references (NCERT Class 9 and 10 Surface Areas and Volumes, Britannica); every answer recomputed in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Percent change"
+      ],
+      "tags": [
+        "gap-fill",
+        "scaling"
+      ]
     }
   ]
 }

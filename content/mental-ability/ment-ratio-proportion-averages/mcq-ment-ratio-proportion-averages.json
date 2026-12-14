@@ -2310,6 +2310,107 @@
         "start-here",
         "partnership"
       ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-92",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "Consider the following statements about derived ratios:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "The sub-duplicate ratio of 16 : 25 is 4 : 5.",
+        "The sub-duplicate ratio of 9 : 16 is 81 : 256.",
+        "The triplicate ratio of 2 : 3 is 8 : 27."
+      ],
+      "noteRef": "ment-ratio-proportion-averages-note-ratio-proportion-extras",
+      "explanation": "Statements 1 and 3 are correct. The sub-duplicate ratio uses square roots, so 9 : 16 gives 3 : 4. The ratio 81 : 256 is the duplicate ratio of 9 : 16.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; the sub-duplicate ratio takes square roots\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Duplicate of a : b | a squared : b squared |\n| Sub-duplicate | square roots |\n| Triplicate | cubes |\n\n*Source: Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sub-duplicate and triplicate ratios"
+      ],
+      "tags": [
+        "gap-fill",
+        "ratio"
+      ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-93",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "A batsman has played 39 innings. He scores 0 in his 40th innings and his average falls by 2 runs. What is his average after the 40th innings?",
+      "options": [
+        "78",
+        "76",
+        "80",
+        "82"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-ratio-proportion-averages-note-start-here",
+      "explanation": "78 is correct. Let the old average be x. The old total is 39x and the new total is the same, so 39x = 40(x - 2), which gives x = 80. The new average is 80 - 2 = 78.\n\n**Why not the others**\n- 76 — this takes off 4 runs instead of 2\n- 80 — this is the average before the innings\n- 82 — this adds 2 instead of taking it off\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Old average | 80 |\n| Total runs | 39 x 80 = 3,120 |\n| New average | 3,120 / 40 = 78 |\n\n*Source: Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Zero score in a new innings"
+      ],
+      "tags": [
+        "gap-fill",
+        "averages"
+      ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-94",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "What is the average of the cubes of the first 5 natural numbers?",
+      "options": [
+        "36",
+        "225",
+        "55",
+        "45"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-ratio-proportion-averages-note-start-here",
+      "explanation": "45 is correct. The cubes are 1, 8, 27, 64 and 125, which add up to 225. The average is 225 / 5 = 45. The shortcut n(n + 1)^2 / 4 gives 5 x 36 / 4 = 45.\n\n**Why not the others**\n- 36 — this is (n + 1)^2, missing the factor n / 4\n- 55 — this is the sum of the squares, not the average of the cubes\n- 225 — this is the total, not the average\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum of cubes | 1 + 8 + 27 + 64 + 125 = 225 |\n| Average | 225 / 5 = 45 |\n| Formula | n(n + 1) squared / 4 |\n\n*Source: Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Average of cubes"
+      ],
+      "tags": [
+        "gap-fill",
+        "averages"
+      ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "A bowler has taken 40 wickets at an average of 24 runs per wicket. In the next match he takes 10 wickets for 140 runs. What is his new bowling average?",
+      "options": [
+        "22",
+        "21",
+        "24",
+        "26"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-ratio-proportion-averages-note-start-here",
+      "explanation": "22 is correct. Bowling average = runs given / wickets taken. Earlier runs = 40 x 24 = 960. Total runs = 960 + 140 = 1,100 for 50 wickets, so the average is 1,100 / 50 = 22.\n\n**Why not the others**\n- 21 — this is below the true total of 1,100 runs for 50 wickets\n- 24 — this is the old average\n- 26 — this averages 24 and 14 wrongly, ignoring the different group sizes\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Earlier runs | 960 |\n| Total runs | 1,100 |\n| Total wickets | 50 |\n\n*Source: Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard ratio, proportion and average methods; the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Bowling average"
+      ],
+      "tags": [
+        "gap-fill",
+        "averages"
+      ]
     }
   ]
 }

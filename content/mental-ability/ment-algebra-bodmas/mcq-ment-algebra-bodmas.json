@@ -1576,14 +1576,14 @@
         "2 and 3 only",
         "1, 2 and 3"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "statements": [
-        "The value of 20 + 3 x 5 is 35.",
+        "The value of 24 / 4 x 2 is 3.",
         "The value of 8 - 2 x 3 is 2.",
-        "The value of 24 / 4 x 2 is 3."
+        "The value of 20 + 3 x 5 is 35."
       ],
       "noteRef": "ment-algebra-bodmas-note-start-here",
-      "explanation": "Statements 1 and 2 are correct. Division and multiplication have equal rank and go left to right, so 24 / 4 x 2 = 6 x 2 = 12, not 3.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; the value is 12\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 20 + 3 x 5 | 20 + 15 = 35 |\n| 8 - 2 x 3 | 8 - 6 = 2 |\n| 24 / 4 x 2 | 12 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "explanation": "Statements 2 and 3 are correct. Division and multiplication have equal rank and go left to right, so 24 / 4 x 2 = 6 x 2 = 12, not 3.\n\n**Why not the others**\n- 1 only — statement 1 is wrong\n- 1 and 2 only — statement 1 is wrong; the value is 12\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 20 + 3 x 5 | 20 + 15 = 35 |\n| 8 - 2 x 3 | 8 - 6 = 2 |\n| 24 / 4 x 2 | 12 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
       "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
       "verified": true,
       "covers": [
@@ -1663,14 +1663,14 @@
         "1, 2 and 3",
         "1 and 2 only"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "statements": [
         "The roots of x squared - 5x + 6 = 0 are 2 and 3.",
-        "The sum of the roots of x squared - 5x + 6 = 0 is 5.",
-        "The product of the roots of x squared - 7x + 10 = 0 is 7."
+        "The product of the roots of x squared - 7x + 10 = 0 is 7.",
+        "The sum of the roots of x squared - 5x + 6 = 0 is 5."
       ],
       "noteRef": "ment-algebra-bodmas-note-start-here",
-      "explanation": "Statements 1 and 2 are correct. The product of the roots is c / a = 10, not 7. The roots are 2 and 5, and 2 x 5 = 10.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 1 and 3 only — statement 3 is wrong; the product is 10\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Roots | 2 and 3 |\n| Sum | -b / a = 5 |\n| Product of the second equation | 10 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*",
+      "explanation": "Statements 1 and 3 are correct. The product of the roots is c / a = 10, not 7. The roots are 2 and 5, and 2 x 5 = 10.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 1, 2 and 3 — statement 2 is wrong; the product is 10\n- 1 and 2 only — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Roots | 2 and 3 |\n| Sum | -b / a = 5 |\n| Product of the second equation | 10 |\n\n*Source: Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation.*\n",
       "source": "Standard algebra identities and BODMAS; the Group 1 past-paper map; checked by calculation",
       "verified": true,
       "covers": [
@@ -1855,6 +1855,150 @@
       "tags": [
         "start-here",
         "identities"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-73",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "For what value of k does the quadratic equation x squared - 6x + k = 0 have two equal real roots?",
+      "options": [
+        "36",
+        "6",
+        "12",
+        "9"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "9 is correct. Equal roots need the discriminant b squared minus 4ac = 0. Here 36 minus 4k = 0, so k = 9.\n\n**Why not the others**\n- 6 — this is the value of the coefficient b, not of k\n- 12 — the discriminant would be 36 minus 48, which is negative\n- 36 — the discriminant would be 36 minus 144, which is negative\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Discriminant | 36 - 4k |\n| Equal roots | Discriminant = 0, so k = 9 |\n| Root | x = 3 twice |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Equal roots"
+      ],
+      "tags": [
+        "gap-fill",
+        "quadratic"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-74",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "If the roots of x squared - 5x + 6 = 0 are alpha and beta, what is the value of alpha squared + beta squared, without solving for the roots?",
+      "options": [
+        "13",
+        "25",
+        "19",
+        "11"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "13 is correct. The sum is 5 and the product is 6. Then alpha squared + beta squared = 5 squared minus 2 x 6 = 25 minus 12 = 13.\n\n**Why not the others**\n- 25 — this is the square of the sum, with the 2 x product left in\n- 19 — this subtracts the product once, not twice\n- 11 — this adds the product instead of subtracting twice the product\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum of roots | 5 |\n| Product of roots | 6 |\n| Sum of squares | 25 - 12 = 13 |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Sum of squares of roots"
+      ],
+      "tags": [
+        "gap-fill",
+        "quadratic"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-75",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Which value of k gives the pair 2x + 3y = 5 and 4x + 6y = k infinitely many solutions?",
+      "options": [
+        "5",
+        "10",
+        "12",
+        "20"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "10 is correct. The ratios a1/a2 = b1/b2 = 1/2 already match, so the lines coincide only when c1/c2 is also 1/2, which gives k = 10.\n\n**Why not the others**\n- 5 — this repeats the right-hand side of the first equation, which gives no matching ratio\n- 12 — this gives parallel lines and no solution\n- 20 — the ratio 5/20 is 1/4, not 1/2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Ratios | 2/4 = 3/6 = 1/2 |\n| Third ratio | 5/k = 1/2, so k = 10 |\n| k = 12 | No solution |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Infinite solutions"
+      ],
+      "tags": [
+        "gap-fill",
+        "simultaneous"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-76",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "The arithmetic mean of two positive numbers is 25 and their geometric mean is 15. What is their harmonic mean?",
+      "options": [
+        "10",
+        "20",
+        "15",
+        "9"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "9 is correct. For two numbers GM squared = AM x HM. So 225 = 25 x HM, and HM = 9.\n\n**Why not the others**\n- 20 — this does not satisfy GM squared = AM x HM\n- 10 — this does not satisfy GM squared = AM x HM\n- 15 — this is the geometric mean itself\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Link | GM squared = AM x HM |\n| HM | 225 / 25 = 9 |\n| Order | AM 25 > GM 15 > HM 9 |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "AM GM HM"
+      ],
+      "tags": [
+        "gap-fill",
+        "means"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-77",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "If a + b + c = 9 and ab + bc + ca = 26, then the value of a cubed + b cubed + c cubed - 3abc is:",
+      "options": [
+        "63",
+        "81",
+        "27",
+        "45"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "27 is correct. a squared + b squared + c squared = 81 minus 2 x 26 = 29. The factor (a squared + b squared + c squared minus ab minus bc minus ca) = 29 minus 26 = 3. The value is 9 x 3 = 27.\n\n**Why not the others**\n- 81 — this is the square of the sum alone\n- 63 — this multiplies the sum 9 by 7, which does not match the second factor 3\n- 45 — this multiplies the sum 9 by 5, which does not match the second factor 3\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum of squares | 81 - 52 = 29 |\n| Second factor | 29 - 26 = 3 |\n| Value | 9 x 3 = 27 |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Three-variable identity"
+      ],
+      "tags": [
+        "gap-fill",
+        "identities"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-78",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Simplify using BODMAS, changing mixed fractions to improper fractions first: 3 3/4 divided by (1 1/2 of 5), plus 2.",
+      "options": [
+        "3 1/2",
+        "2 3/4",
+        "2 1/2",
+        "2 1/4"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "2 1/2 is correct. 3 3/4 = 15/4 and 1 1/2 of 5 = 7 1/2 = 15/2. Then (15/4) divided by (15/2) = 1/2. Adding 2 gives 2 1/2.\n\n**Why not the others**\n- 2 3/4 — this does not follow from 15/4 divided by 15/2\n- 3 1/2 — this treats the division result as 1 1/2 instead of 1/2\n- 2 1/4 — this does not follow from 15/4 divided by 15/2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mixed fractions | 3 3/4 = 15/4, 1 1/2 = 3/2 |\n| Of | 3/2 x 5 = 15/2 |\n| Division | 15/4 / 15/2 = 1/2 |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Mixed fractions"
+      ],
+      "tags": [
+        "gap-fill",
+        "bodmas"
       ]
     }
   ]

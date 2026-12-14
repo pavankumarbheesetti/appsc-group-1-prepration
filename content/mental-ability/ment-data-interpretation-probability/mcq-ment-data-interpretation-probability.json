@@ -2153,6 +2153,155 @@
         "start-here",
         "cards"
       ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-85",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "A committee of 3 is to be formed from 4 men and 3 women so that it has AT LEAST one woman. In how many ways can this be done?",
+      "options": [
+        "18",
+        "34",
+        "35",
+        "31"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "31 is correct. All committees: 7C3 = 35. Committees with no woman: 4C3 = 4. At least one woman: 35 minus 4 = 31.\n\n**Why not the others**\n- 34 — this subtracts 1 instead of the 4 all-men committees\n- 35 — this is the count with no condition\n- 18 — this is the count with EXACTLY one woman, not at least one\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| All committees | 7C3 = 35 |\n| All men | 4C3 = 4 |\n| At least one woman | 35 - 4 = 31 |\n\n*Source: Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Constrained selection"
+      ],
+      "tags": [
+        "gap-fill",
+        "combinations"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-86",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Two fair dice are thrown together. What is the probability that the sum of the two numbers is 10 or more?",
+      "options": [
+        "1/6",
+        "1/12",
+        "5/36",
+        "5/18"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "1/6 is correct. The pairs are (4,6), (5,5), (6,4), (5,6), (6,5) and (6,6), which is 6 pairs. 6 out of 36 is 1/6.\n\n**Why not the others**\n- 1/12 — this is the chance of a sum of exactly 10, which is 3 pairs\n- 5/36 — this is the chance of a sum of exactly 8\n- 5/18 — this is the chance of a sum of 9 or more, which adds the 4 pairs of sum 9\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum 10 | 3 pairs |\n| Sum 11 | 2 pairs |\n| Sum 12 | 1 pair |\n| Total | 6 of 36 = 1/6 |\n\n*Source: Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Dice sum"
+      ],
+      "tags": [
+        "gap-fill",
+        "probability"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-87",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "In a pie chart of a family budget, Food takes 30% and Rent takes 25%. By how many degrees is the Food sector larger than the Rent sector?",
+      "options": [
+        "18 degrees",
+        "5 degrees",
+        "36 degrees",
+        "9 degrees"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "18 degrees is correct. The gap is 30 minus 25 = 5 percent, and each percent is 3.6 degrees, so 5 x 3.6 = 18 degrees.\n\n**Why not the others**\n- 5 degrees — this leaves the 5 percent unconverted to degrees\n- 36 degrees — this uses 7.2 degrees per percent\n- 9 degrees — this uses 1.8 degrees per percent\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 1 percent | 3.6 degrees |\n| Food | 30% = 108 degrees |\n| Rent | 25% = 90 degrees |\n| Gap | 18 degrees |\n\n*Source: Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Pie angles"
+      ],
+      "tags": [
+        "gap-fill",
+        "pie"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-88",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "A bag has 4 red and 3 green balls. Two balls are drawn together. What is the probability that AT LEAST one of them is red?",
+      "options": [
+        "4/7",
+        "5/7",
+        "2/7",
+        "6/7"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "6/7 is correct. P(no red) means both green: 3C2 / 7C2 = 3/21 = 1/7. At least one red = 1 minus 1/7 = 6/7.\n\n**Why not the others**\n- 5/7 — this does not follow from the complement 1 minus 1/7\n- 2/7 — this is the chance that both balls are red\n- 4/7 — this is the share of red balls, not the chance of at least one\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Both green | 3C2 / 7C2 = 1/7 |\n| At least one red | 1 - 1/7 = 6/7 |\n\n*Source: Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "At least one"
+      ],
+      "tags": [
+        "gap-fill",
+        "probability"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-89",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "At a gathering every person shakes hands once with every other person, and there are 66 handshakes in all. How many people are there?",
+      "options": [
+        "13",
+        "11",
+        "33",
+        "12"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "12 is correct. Handshakes among n people are nC2 = n(n minus 1) / 2. For n = 12 this is 12 x 11 / 2 = 66.\n\n**Why not the others**\n- 11 — 11C2 = 55, which is too few\n- 13 — 13C2 = 78, which is too many\n- 33 — this is 66 divided by 2, which does not use nC2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | Handshakes = nC2 |\n| 12 people | 12 x 11 / 2 = 66 |\n\n*Source: Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Reverse handshakes"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-90",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Consider the following statements about counting and arrangements:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "Four people can sit around a round table in 6 different ways.",
+        "Three coins tossed together have 6 equally likely outcomes.",
+        "Five different beads can be strung into a necklace in 12 different ways."
+      ],
+      "noteRef": "ment-data-interpretation-probability-note-permutation-combination",
+      "explanation": "Statements 1 and 3 are correct. Circle of 4: (4 minus 1)! = 6. Necklace of 5: (5 minus 1)! / 2 = 12. Three coins give 2 x 2 x 2 = 8 outcomes, not 6.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; three coins give 8 outcomes\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Circle of 4 | 3! = 6 |\n| Necklace of 5 | 4! / 2 = 12 |\n| Three coins | 2 cubed = 8 |\n\n*Source: Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard counting and probability rules (sum and product rules, nCr, complement, listing of dice pairs, pie-chart angles at 3.6 degrees per percent); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Circle and necklace"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
+      ]
     }
   ]
 }

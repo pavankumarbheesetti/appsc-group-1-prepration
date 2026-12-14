@@ -3818,6 +3818,155 @@
         "start-here",
         "hcflcm"
       ]
+    },
+    {
+      "id": "ment-number-system-mcq-150",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "What is the product of all the factors of 18?",
+      "options": [
+        "5,832",
+        "1,944",
+        "324",
+        "10,368"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "5,832 is correct. The number 18 = 2 x 3^2 has T = 2 x 3 = 6 factors. The product of all factors is N^(T/2) = 18^3 = 5,832.\n\n**Why not the others**\n- 324 — this is 18 squared\n- 1,944 — this is 18 x 108, not 18 cubed\n- 10,368 — this is not a power of 18\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Factors of 18 | 1, 2, 3, 6, 9, 18 |\n| Count T | 6 |\n| Product | 18 cubed = 5,832 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Product of all factors"
+      ],
+      "tags": [
+        "gap-fill",
+        "factors"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-151",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "How many of the factors of the number 1,728 are themselves perfect cubes?",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "6"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "6 is correct. Write 1,728 = 2^6 x 3^3. The count is (6/3 + 1)(3/3 + 1) = 3 x 2 = 6. They are 1, 8, 27, 64, 216 and 1,728.\n\n**Why not the others**\n- 4 — this counts only 1, 8, 27 and 216\n- 5 — this misses 1,728 or 64\n- 8 — this counts every factor of 3^3 x 2^3, not of 2^6 x 3^3\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Prime form | 2^6 x 3^3 |\n| Rule | (floor(a/3) + 1)(floor(b/3) + 1) |\n| Count | 3 x 2 = 6 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Perfect cube factors"
+      ],
+      "tags": [
+        "gap-fill",
+        "factors"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-152",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Which of the following numbers cannot be a perfect square, using the digital root even though its last digit is allowed?",
+      "options": [
+        "1,089",
+        "4,096",
+        "2,025",
+        "2,024"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "2,024 is correct. It ends in 4, which a square may end in, but its digital root is 2 + 0 + 2 + 4 = 8. The digital root of a perfect square is only 1, 4, 7 or 9. In fact 44^2 = 1,936 and 45^2 = 2,025, so 2,024 lies between two squares.\n\n**Why not the others**\n- 1,089 — digital root 9, and it is 33 squared\n- 2,025 — digital root 9, and it is 45 squared\n- 4,096 — digital root 1, and it is 64 squared\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 1,089 | root 9, 33 squared |\n| 2,024 | root 8, not a square |\n| 2,025 | root 9, 45 squared |\n| 4,096 | root 1, 64 squared |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Digital root test"
+      ],
+      "tags": [
+        "gap-fill",
+        "squares"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-153",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Consider the following statements about divisibility tests:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "A number divisible by both 4 and 6 is always divisible by 24.",
+        "A number divisible by both 3 and 6 need not be divisible by 18.",
+        "A number divisible by both 4 and 6 is always divisible by 12."
+      ],
+      "noteRef": "ment-number-system-note-divisibility",
+      "explanation": "Statements 2 and 3 are correct. Divisibility by 4 and by 6 only guarantees divisibility by the LCM, which is 12. The number 12 itself is divisible by 4 and 6 but not by 24. Likewise 12 is divisible by 3 and 6 but not by 18.\n\n**Why not the others**\n- 1 and 2 only — statement 1 is wrong; 12 is a counter-example\n- 1 and 3 only — statement 1 is wrong\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | Split into co-prime factors only |\n| LCM(4, 6) | 12 |\n| Counter-example | 12 is not divisible by 24 or by 18 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Composite divisibility trap"
+      ],
+      "tags": [
+        "gap-fill",
+        "divisibility"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-154",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Which of the following numbers is divisible by 25?",
+      "options": [
+        "7,505",
+        "5,215",
+        "6,130",
+        "4,625"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "4,625 is correct. A number is divisible by 25 when its last two digits are 00, 25, 50 or 75. The number 4,625 ends in 25.\n\n**Why not the others**\n- 5,215 — it ends in 15\n- 6,130 — it ends in 30\n- 7,505 — it ends in 05\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Test for 25 | Last two digits 00, 25, 50 or 75 |\n| 4,625 | 25 x 185 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Divisibility by 25"
+      ],
+      "tags": [
+        "gap-fill",
+        "divisibility"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-155",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "What is the remainder when 18^21 is divided by 19?",
+      "options": [
+        "18",
+        "2",
+        "17",
+        "1"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "18 is correct. Since 18 = 19 - 1, it behaves as -1 when divided by 19. So 18^21 behaves as (-1)^21 = -1. Add the divisor back: -1 + 19 = 18.\n\n**Why not the others**\n- 1 — this would be the answer for an even power\n- 2 — this has no basis in the remainder rule\n- 17 — this subtracts the divisor instead of adding it back\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Trick | Use the negative remainder -1 |\n| Power | (-1) to an odd power is -1 |\n| Remainder | -1 + 19 = 18 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Negative remainder"
+      ],
+      "tags": [
+        "gap-fill",
+        "remainders"
+      ]
     }
   ]
 }

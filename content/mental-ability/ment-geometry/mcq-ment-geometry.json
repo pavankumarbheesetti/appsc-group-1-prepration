@@ -2299,6 +2299,155 @@
         "start-here",
         "circle"
       ]
+    },
+    {
+      "id": "ment-geometry-mcq-91",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "The interior angles of a polygon add up to 1440 degrees. How many sides does the polygon have?",
+      "options": [
+        "12",
+        "8",
+        "9",
+        "10"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "10 is correct. The sum is (n minus 2) x 180 = 1440, so n minus 2 = 8 and n = 10.\n\n**Why not the others**\n- 8 — an octagon has a sum of 1080 degrees\n- 9 — a 9-sided polygon has a sum of 1260 degrees\n- 12 — a 12-sided polygon has a sum of 1800 degrees\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | (n - 2) x 180 |\n| 1440 / 180 | 8 |\n| n | 10 |\n\n*Source: Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Sides from angle sum"
+      ],
+      "tags": [
+        "gap-fill",
+        "polygons"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-92",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "A polygon has 54 diagonals. How many sides does it have?",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "9"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "12 is correct. Diagonals = n(n minus 3) / 2. For n = 12 this is 12 x 9 / 2 = 54.\n\n**Why not the others**\n- 10 — a decagon has 35 diagonals\n- 11 — an 11-sided polygon has 44 diagonals\n- 9 — a 9-sided polygon has 27 diagonals\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | n(n - 3) / 2 |\n| n = 12 | 12 x 9 / 2 = 54 |\n\n*Source: Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Sides from diagonals"
+      ],
+      "tags": [
+        "gap-fill",
+        "polygons"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-93",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "The midpoint of the segment AB is (3, 4) and the point A is (1, 2). What are the coordinates of B?",
+      "options": [
+        "(6, 8)",
+        "(2, 3)",
+        "(4, 5)",
+        "(5, 6)"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "(5, 6) is correct. The midpoint is the average of the ends, so 3 = (1 + x) / 2 gives x = 5 and 4 = (2 + y) / 2 gives y = 6.\n\n**Why not the others**\n- (2, 3) — this is the midpoint of A and the origin, not the other end\n- (4, 5) — this adds only 1 to each coordinate of the midpoint\n- (6, 8) — this doubles the midpoint and forgets to subtract A\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Midpoint rule | Average of the two ends |\n| x | 2 x 3 - 1 = 5 |\n| y | 2 x 4 - 2 = 6 |\n\n*Source: Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Missing endpoint"
+      ],
+      "tags": [
+        "gap-fill",
+        "coordinates"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-94",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "The three points (0, 1), (2, 5) and (4, k) lie on one straight line. What is the value of k?",
+      "options": [
+        "10",
+        "7",
+        "9",
+        "11"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "9 is correct. The slope from (0, 1) to (2, 5) is 4 / 2 = 2. The slope from (2, 5) to (4, k) must also be 2, so k minus 5 = 4 and k = 9.\n\n**Why not the others**\n- 7 — this adds only 2 to the y value\n- 10 — this adds 5 to the y value\n- 11 — this adds 6 to the y value\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| First slope | 4 / 2 = 2 |\n| Second slope | (k - 5) / 2 = 2 |\n| k | 9 |\n\n*Source: Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Collinear points"
+      ],
+      "tags": [
+        "gap-fill",
+        "coordinates"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "In a right-angled triangle the hypotenuse is 25 cm and one of the other sides is 7 cm. What is the length of the third side?",
+      "options": [
+        "20 cm",
+        "18 cm",
+        "24 cm",
+        "32 cm"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "24 cm is correct. The square of the third side = 25 squared minus 7 squared = 625 minus 49 = 576, and the square root is 24. This is the 7-24-25 triple.\n\n**Why not the others**\n- 18 cm — this is 25 minus 7, which is not how a leg is found\n- 20 cm — 20 squared plus 7 squared is 449, not 625\n- 32 cm — this is 25 plus 7, which cannot be a leg shorter than the hypotenuse\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | hypotenuse squared = a squared + b squared |\n| Third side | root of 576 = 24 |\n| Triple | 7-24-25 |\n\n*Source: Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Leg from hypotenuse"
+      ],
+      "tags": [
+        "gap-fill",
+        "pythagoras"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Consider the following statements about triangle centres and polygons:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "The centroid of a triangle divides each median in the ratio 2 to 1, measured from the vertex.",
+        "The perpendicular from the centre of a circle to a chord does not bisect the chord.",
+        "The exterior angles of any polygon, taken one at each corner, add up to 360 degrees."
+      ],
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. The perpendicular from the centre does bisect the chord, which gives r squared = (half-chord) squared + (distance) squared.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; the perpendicular bisects the chord\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Centroid | Median split 2 : 1 |\n| Exterior angles | 360 degrees |\n| Chord | Perpendicular from the centre bisects it |\n\n*Source: Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard geometry rules (polygon angle sum and diagonals, midpoint and area-zero tests in coordinates, Pythagoras, centroid and chord rules); every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Mixed rules"
+      ],
+      "tags": [
+        "gap-fill",
+        "statements"
+      ]
     }
   ]
 }

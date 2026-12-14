@@ -1561,6 +1561,160 @@
         "start-here",
         "exports"
       ]
+    },
+    {
+      "id": "econ-national-income-mcq-55",
+      "subjectCode": "ECON",
+      "subtopicId": "econ-national-income",
+      "question": "In an economy (₹ crore), consumption is 450, investment 120, government spending 180, exports 90 and imports 60. What is GDP at market price by the expenditure method?",
+      "options": [
+        "₹840 crore",
+        "₹900 crore",
+        "₹750 crore",
+        "₹780 crore"
+      ],
+      "answerIndex": 3,
+      "noteRef": "econ-national-income-note-aggregates",
+      "explanation": "₹780 crore is correct. GDP = C + I + G + (X − M) = 450 + 120 + 180 + (90 − 60) = 780.\n\n**Why not the others**\n- ₹840 crore — this leaves out imports; they must be subtracted\n- ₹900 crore — this adds imports instead of subtracting them\n- ₹750 crore — this leaves out net exports\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| C + I + G | 750 |\n| Net exports (X − M) | 30 |\n| GDP at market price | 780 |\n\n*Source: MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes.*",
+      "source": "MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes",
+      "verified": true,
+      "covers": [
+        "Expenditure method sum"
+      ],
+      "tags": [
+        "gap-fill",
+        "numerical"
+      ]
+    },
+    {
+      "id": "econ-national-income-mcq-56",
+      "subjectCode": "ECON",
+      "subtopicId": "econ-national-income",
+      "question": "Nominal GDP rises from ₹800 crore in the base year to ₹990 crore, and the GDP deflator is now 110. What is the real GDP growth rate?",
+      "options": [
+        "23.75%",
+        "37.5%",
+        "12.5%",
+        "10%"
+      ],
+      "answerIndex": 2,
+      "noteRef": "econ-national-income-note-start-here",
+      "explanation": "12.5% is correct. Real GDP = 990 ÷ 1.10 = 900, and 900 against the base-year 800 is a rise of 12.5%.\n\n**Why not the others**\n- 10% — this is the price rise given by the deflator, not real growth\n- 23.75% — this is nominal growth, which includes inflation\n- 37.5% — this does not match any step of the method\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Deflator | 110, so prices up 10% |\n| Real GDP | 900 |\n| Nominal growth | 23.75% |\n| Real growth | 12.5% |\n\n*Source: MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes.*",
+      "source": "MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes",
+      "verified": true,
+      "covers": [
+        "Real growth from deflator"
+      ],
+      "tags": [
+        "gap-fill",
+        "numerical"
+      ]
+    },
+    {
+      "id": "econ-national-income-mcq-57",
+      "subjectCode": "ECON",
+      "subtopicId": "econ-national-income",
+      "question": "Consider the following statements about the GDP deflator and consumer price indices:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "The CPI and the WPI use a fixed basket of goods.",
+        "The GDP deflator uses a fixed basket in the same way as the CPI.",
+        "The GDP deflator covers all goods and services produced within the economy."
+      ],
+      "noteRef": "econ-national-income-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. The deflator reflects every item in GDP and updates its weights automatically, so statement 2 is wrong.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; the deflator does not use a fixed basket\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| CPI and WPI | Fixed basket |\n| GDP deflator | Whole economy, weights update automatically |\n| Base year | Deflator is 100 |\n\n*Source: MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes.*",
+      "source": "MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes",
+      "verified": true,
+      "covers": [
+        "Deflator vs CPI"
+      ],
+      "tags": [
+        "gap-fill",
+        "deflator"
+      ]
+    },
+    {
+      "id": "econ-national-income-mcq-58",
+      "subjectCode": "ECON",
+      "subtopicId": "econ-national-income",
+      "question": "In an economy with no government and no foreign sector, which identity follows from setting C + I + G + (X − M) equal to C + S + T?",
+      "options": [
+        "Consumption equals investment",
+        "Imports equal exports",
+        "Investment equals saving",
+        "Saving equals taxes"
+      ],
+      "answerIndex": 2,
+      "noteRef": "econ-national-income-note-methods-extras",
+      "explanation": "Investment equals saving is correct. With G, T, X and M all zero, only I and S are left.\n\n**Why not the others**\n- Imports equal exports — both are zero here, but that is not the result of the identity\n- Saving equals taxes — taxes are zero when there is no government\n- Consumption equals investment — consumption cancels from both sides\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| GDP as spending | C + I + G + (X − M) |\n| GDP as use of income | C + S + T |\n| Closed, no government | I = S |\n\n*Source: MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes.*",
+      "source": "MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes",
+      "verified": true,
+      "covers": [
+        "I = S identity"
+      ],
+      "tags": [
+        "gap-fill",
+        "identities"
+      ]
+    },
+    {
+      "id": "econ-national-income-mcq-59",
+      "subjectCode": "ECON",
+      "subtopicId": "econ-national-income",
+      "question": "Arrange these base years of India's national accounts series from the oldest to the latest.",
+      "options": [
+        "2011-12, 2004-05, 1999-2000, 2022-23",
+        "2004-05, 1999-2000, 2011-12, 2022-23",
+        "1999-2000, 2011-12, 2004-05, 2022-23",
+        "1999-2000, 2004-05, 2011-12, 2022-23"
+      ],
+      "answerIndex": 3,
+      "noteRef": "econ-national-income-note-start-here",
+      "explanation": "1999-2000, 2004-05, 2011-12, 2022-23 is correct. The 2011-12 base was adopted in January 2015 and 2022-23 came with the series released on 27 February 2026.\n\n**Why not the others**\n- 2004-05, 1999-2000, 2011-12, 2022-23 — the first two years are swapped\n- 1999-2000, 2011-12, 2004-05, 2022-23 — 2004-05 came before 2011-12\n- 2011-12, 2004-05, 1999-2000, 2022-23 — the first three years are in reverse order\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 1999-2000 | Earlier series |\n| 2004-05 | Earlier series |\n| 2011-12 | Adopted January 2015 |\n| 2022-23 | Released 27 February 2026 |\n\n*Source: MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes.*",
+      "source": "MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes",
+      "verified": true,
+      "covers": [
+        "Base year order"
+      ],
+      "tags": [
+        "gap-fill",
+        "base-year"
+      ]
+    },
+    {
+      "id": "econ-national-income-mcq-60",
+      "subjectCode": "ECON",
+      "subtopicId": "econ-national-income",
+      "question": "Consider the following statements about the National Income Committee set up in 1949:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "Its first report was brought out in April 1951.",
+        "D.R. Gadgil chaired the Committee.",
+        "Its final report was brought out in February 1954."
+      ],
+      "noteRef": "econ-national-income-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. P.C. Mahalanobis chaired the Committee. D.R. Gadgil and V.K.R.V. Rao were members.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; Mahalanobis was the chair\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Set up | 1949 |\n| First report | April 1951 |\n| Final report | February 1954 |\n| Chair | P.C. Mahalanobis |\n\n*Source: MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes.*",
+      "source": "MoSPI and CSO national accounts publications (First and Final Reports of the National Income Committee, April 1951 and February 1954; Notes on Methodology); NCERT Class 12 Macroeconomics ch. 2; the topic notes",
+      "verified": true,
+      "covers": [
+        "National Income Committee reports"
+      ],
+      "tags": [
+        "gap-fill",
+        "firsts"
+      ]
     }
   ]
 }

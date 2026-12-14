@@ -2042,14 +2042,14 @@
         "2 and 3 only",
         "1 and 3 only"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "statements": [
-        "It contains 204 squares of all sizes.",
         "It contains 1,000 rectangles of all sizes.",
+        "It contains 204 squares of all sizes.",
         "It contains 64 smallest squares."
       ],
       "noteRef": "ment-venn-nonverbal-note-start-here",
-      "explanation": "Statements 1 and 3 are correct. Rectangles of all sizes, squares included, number 9C2 x 9C2 = 36 x 36 = 1,296, not 1,000.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 1 and 2 only — statement 2 is wrong; the count is 1,296\n- 2 and 3 only — statement 2 is wrong and statement 1 is also correct\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Squares | 1 squared + ... + 8 squared = 204 |\n| Rectangles | 36 x 36 = 1,296 |\n| Smallest squares | 64 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
+      "explanation": "Statements 2 and 3 are correct. Rectangles of all sizes, squares included, number 9C2 x 9C2 = 36 x 36 = 1,296, not 1,000.\n\n**Why not the others**\n- 1 only — statement 1 is wrong\n- 1 and 2 only — statement 1 is wrong; the count is 1,296\n- 1 and 3 only — statement 1 is wrong and statement 2 is also correct\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Squares | 1 squared + ... + 8 squared = 204 |\n| Rectangles | 36 x 36 = 1,296 |\n| Smallest squares | 64 |\n\n*Source: Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation.*",
       "source": "Standard Venn, cube, dice, mirror and counting-figure rules; the Group 1 past-paper map; checked by calculation",
       "verified": true,
       "covers": [
@@ -2234,6 +2234,155 @@
       "tags": [
         "start-here",
         "mirror"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-89",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "When the word CODE is seen in its WATER image (a top-to-bottom flip), which statement is correct?",
+      "options": [
+        "The letters stay in the same order, each unchanged",
+        "The letters appear in reverse order, each unchanged",
+        "The letters appear in reverse order, each turned upside down",
+        "The letters stay in the same order, each turned upside down"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-venn-nonverbal-note-nonverbal-extras",
+      "explanation": "The first option is correct. A water image flips up and down only, so the order stays C-O-D-E and each letter is turned over. Only a mirror image reverses the order.\n\n**Why not the others**\n- Reverse order, each unchanged — this is not a flip of either kind\n- Reverse order, each turned upside down — this mixes a mirror and a water image\n- Same order, each unchanged — this would be the original word, not a reflection\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mirror | Order reverses, CODE becomes EDOC |\n| Water | Order stays, letters turn over |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Water image of a word"
+      ],
+      "tags": [
+        "gap-fill",
+        "water-image"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-90",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "A cube of edge 12 cm is painted on all faces and cut into small cubes of edge 3 cm. How many small cubes have NO face painted?",
+      "options": [
+        "32",
+        "16",
+        "24",
+        "8"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "8 is correct. The cubes along one edge are 12 / 3 = 4, so n = 4. No face painted = (n minus 2) cubed = 2 cubed = 8.\n\n**Why not the others**\n- 16 — this does not follow from (n minus 2) cubed\n- 24 — this is the count with exactly two faces painted, or exactly one\n- 32 — this does not follow from n = 4\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| n | 12 / 3 = 4 |\n| No face painted | (4 - 2) cubed = 8 |\n| Check | 8 + 24 + 24 + 8 = 64 |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Edge ratio"
+      ],
+      "tags": [
+        "gap-fill",
+        "cube"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-91",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Which digits look the same in a vertical (side) mirror, according to the standard lists?",
+      "options": [
+        "3 and 8",
+        "0, 3 and 8",
+        "0 and 8",
+        "2 and 5"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "0 and 8 is correct. The digits 0, 3 and 8 are the ones unchanged in a water image, which is a different flip.\n\n**Why not the others**\n- 0, 3 and 8 — this is the list for a water image, not a mirror\n- 3 and 8 — a 3 turns into a reversed 3 in a side mirror\n- 2 and 5 — a mirror turns these into reversed shapes\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mirror | Digits 0 and 8 |\n| Water image | Digits 0, 3 and 8 |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Mirror digits"
+      ],
+      "tags": [
+        "gap-fill",
+        "mirror"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-92",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "How many rectangles of all sizes (squares included) are there in a grid of 4 rows and 4 columns of unit squares?",
+      "options": [
+        "30",
+        "100",
+        "80",
+        "120"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "100 is correct. The grid has 5 horizontal and 5 vertical lines. Choose 2 of each: 5C2 x 5C2 = 10 x 10 = 100.\n\n**Why not the others**\n- 30 — this is the count of squares only\n- 80 — this does not follow from 5C2 x 5C2\n- 120 — this does not follow from 5C2 x 5C2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Lines | 5 horizontal and 5 vertical |\n| Rectangles | 10 x 10 = 100 |\n| Squares | 16 + 9 + 4 + 1 = 30 |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Rectangles in a square grid"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-93",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "In a survey of 150 people, 50 read A, 40 read B and 30 read C. Also 15 read A and B, 10 read B and C, 12 read A and C, and 5 read all three. How many read EXACTLY ONE of the three papers?",
+      "options": [
+        "88",
+        "61",
+        "22",
+        "66"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "61 is correct. At least one = 50 + 40 + 30 minus (15 + 10 + 12) plus 5 = 88. Exactly two = 37 minus 3 x 5 = 22. Exactly one = 88 minus 22 minus 5 = 61.\n\n**Why not the others**\n- 88 — this is the count who read at least one paper\n- 22 — this is the count who read exactly two papers\n- 66 — this does not follow from the region counts\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| At least one | 88 |\n| Exactly two | 22 |\n| All three | 5 |\n| Exactly one | 88 - 22 - 5 = 61 |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Exactly one of three"
+      ],
+      "tags": [
+        "gap-fill",
+        "venn"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-94",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "Consider the following statements about mirror images, dice and paper folding:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "In a mirror image the order of the letters in a word is reversed.",
+        "On a standard die the faces 2 and 5 are opposite each other.",
+        "A sheet folded three times and punched once away from the creases gives 6 holes."
+      ],
+      "noteRef": "ment-venn-nonverbal-note-nonverbal-extras",
+      "explanation": "Statements 1 and 2 are correct. Three folds give 2 cubed = 8 layers, so 8 holes, not 6.\n\n**Why not the others**\n- 1 and 3 only — statement 3 is wrong; the count is 8\n- 2 and 3 only — statement 3 is wrong\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mirror | Order reverses |\n| Standard die | 2 and 5 add to 7 |\n| Three folds | 8 holes |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
+      "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Mixed non-verbal"
+      ],
+      "tags": [
+        "gap-fill",
+        "statements"
       ]
     }
   ]
