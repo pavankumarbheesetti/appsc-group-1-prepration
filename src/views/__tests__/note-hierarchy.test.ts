@@ -181,8 +181,10 @@ describe('Learn Notes — numbered sections and nested contents', () => {
       expect(a.querySelector('.note-head > .note-title')?.tagName).toBe('H2');
     });
     // The gold format's ### sections are h4 level-2 headings; its labels are level 3.
-    expect(arts[0]!.querySelectorAll('.note-body > h4.note-section-heading').length).toBeGreaterThan(1);
-    expect(arts[0]!.querySelector('.note-body > p.md-label')?.textContent).toBe('The idea in one sentence');
+    // The topic opens with a plain-language "Start Here" note, so check the first gold-format note after it.
+    const gold = arts.find((a) => !a.querySelector('.note-head > .note-title')?.textContent?.startsWith('Start Here'))!;
+    expect(gold.querySelectorAll('.note-body > h4.note-section-heading').length).toBeGreaterThan(1);
+    expect(gold.querySelector('.note-body > p.md-label')?.textContent).toBe('The idea in one sentence');
   });
 
   it('nests each note’s sections under its title in the side list and the sheet', () => {

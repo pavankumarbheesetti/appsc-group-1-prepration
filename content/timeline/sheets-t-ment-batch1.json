@@ -122,6 +122,38 @@
             }
           ],
           "hook": "Gap stays, sum grows"
+        },
+        {
+          "id": "mc-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Overlap gap",
+              "v": "Every 65 5/11 minutes"
+            },
+            {
+              "k": "Angle A after H",
+              "v": "M = 2 x (30H plus or minus A) / 11; at 4 o'clock 90 degrees at 5 5/11 and 38 2/11"
+            },
+            {
+              "k": "Day moves",
+              "v": "1 step a year; 2 steps after 29 February"
+            },
+            {
+              "k": "Same weekday, ordinary year",
+              "v": "Jan-Oct; Feb-Mar-Nov; Apr-Jul; Sep-Dec"
+            },
+            {
+              "k": "Same weekday, leap year",
+              "v": "Jan-Apr-Jul; Feb-Aug; Mar-Nov; Sep-Dec"
+            },
+            {
+              "k": "Calendar repeats",
+              "v": "Every 28 years between 1901 and 2099"
+            }
+          ],
+          "hook": "65 5/11; 28-year calendar"
         }
       ]
     },
@@ -251,6 +283,30 @@
           "traps": [
             "Dropping the plus 1 when changing ends"
           ]
+        },
+        {
+          "id": "mr-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Right-angle triples",
+              "v": "3-4-5; 5-12-13; 8-15-17; 7-24-25; 20-21-29"
+            },
+            {
+              "k": "Arrangements",
+              "v": "n in a line: n!; n in a circle: (n - 1)!"
+            },
+            {
+              "k": "Opposite in a circle",
+              "v": "n / 2 places away"
+            },
+            {
+              "k": "Between p-th and q-th",
+              "v": "q - p - 1"
+            }
+          ],
+          "hook": "Triples; q - p - 1"
         }
       ]
     },
@@ -377,6 +433,34 @@
               "v": "A beats B by 20 m in 100 m, so speeds are 5 : 4"
             }
           ]
+        },
+        {
+          "id": "mt-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Three workers",
+              "v": "1 / (1/a + 1/b + 1/c); 10, 15, 30 give 5 days"
+            },
+            {
+              "k": "Equal distances",
+              "v": "Average speed 2xy / (x + y); 40 and 60 give 48"
+            },
+            {
+              "k": "Equal times",
+              "v": "Average speed (x + y) / 2"
+            },
+            {
+              "k": "Anchors",
+              "v": "36 km/h = 10 m/s; 72 km/h = 20 m/s"
+            },
+            {
+              "k": "Speed ratio a : b",
+              "v": "Time ratio b : a"
+            }
+          ],
+          "hook": "2xy / (x + y); 36 = 10; 72 = 20"
         }
       ]
     }

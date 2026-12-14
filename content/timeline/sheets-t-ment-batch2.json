@@ -1,0 +1,347 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ment-series",
+      "part": "Mental Ability",
+      "title": "Number series and coding",
+      "order": 4,
+      "intro": "A ladder of seven rungs: climb from the simplest rule.",
+      "keys": [
+        {
+          "id": "bp-ment-series",
+          "name": "Big picture: a ladder of seven rungs",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A ladder: same gap, changing gap, same multiplier, squares and cubes, two series, add then multiply, sum of last two"
+            },
+            {
+              "k": "The one idea",
+              "v": "Stop at the first rung that fits every number"
+            },
+            {
+              "k": "Letters",
+              "v": "A = 1 to Z = 26; opposite letter = 27 minus position"
+            },
+            {
+              "k": "Story",
+              "v": "Ramanujan and 1729: two cubes in two ways"
+            }
+          ],
+          "hook": "Gaps, gaps of gaps, ratios, squares; EJOTY = 5, 10, 15, 20, 25",
+          "traps": [
+            "A simple rule that breaks later in the series is a wrong answer",
+            "Opposite of M is N, not O"
+          ]
+        },
+        {
+          "id": "ms-series",
+          "name": "Series rules",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "2, 6, 12, 20, 30",
+              "v": "Gaps 4, 6, 8, 10; next 42; rule n squared plus n"
+            },
+            {
+              "k": "3, 8, 15, 24, 35",
+              "v": "n squared minus 1; next 48"
+            },
+            {
+              "k": "1, 3, 7, 15, 31",
+              "v": "Double and add 1"
+            },
+            {
+              "k": "1, 1, 2, 3, 5, 8",
+              "v": "Add the last two"
+            },
+            {
+              "k": "Wrong term",
+              "v": "In 2, 5, 10, 17, 26, 37, 49 the rule is n squared plus 1, so 49 should be 50"
+            }
+          ]
+        },
+        {
+          "id": "ms-coding",
+          "name": "Coding",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Shift code +1",
+              "v": "CAT is DBU; DOG is EPH"
+            },
+            {
+              "k": "Shift code +2",
+              "v": "BOMBAY is DQODCA; DELHI is FGNJK"
+            },
+            {
+              "k": "Number code",
+              "v": "BAD is 2 + 1 + 4 = 7"
+            },
+            {
+              "k": "Anchors",
+              "v": "E 5, J 10, O 15, T 20, Y 25"
+            }
+          ]
+        },
+        {
+          "id": "ms-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Gap of the gaps",
+              "v": "Solves most slow series"
+            },
+            {
+              "k": "Neighbour products",
+              "v": "1x2, 2x3, 3x4, 4x5 give 2, 6, 12, 20"
+            },
+            {
+              "k": "Powers of 2 minus 1",
+              "v": "1, 3, 7, 15, 31"
+            },
+            {
+              "k": "One shift pair",
+              "v": "Compare one letter pair first to get the shift"
+            },
+            {
+              "k": "Wrong term",
+              "v": "Check the biggest jump first"
+            }
+          ],
+          "hook": "Gap of the gaps"
+        }
+      ]
+    },
+    {
+      "id": "ment-percent",
+      "part": "Mental Ability",
+      "title": "Percentage, interest, profit and loss",
+      "order": 5,
+      "intro": "The base is the floor you stand on; name it first.",
+      "keys": [
+        {
+          "id": "bp-ment-percent",
+          "name": "Big picture: the base is the floor",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Each percentage stands on a base; compound steps stand on a new floor each year"
+            },
+            {
+              "k": "The one idea",
+              "v": "Name the base first"
+            },
+            {
+              "k": "Story",
+              "v": "Rs 1,000 shirt, 20% then 10% off, Rs 720, a 28% discount"
+            },
+            {
+              "k": "Interest",
+              "v": "SI on 1,000 at 10% for 3 years is 300; CI for 2 years is 210; CI minus SI is 10"
+            }
+          ],
+          "hook": "Base first; 20 and 10 make 28, not 30",
+          "traps": [
+            "Successive percentages do not simply add",
+            "Discount is taken on the marked price, profit on the cost price"
+          ]
+        },
+        {
+          "id": "mp-rules",
+          "name": "Rules",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Swap",
+              "v": "x% of y = y% of x"
+            },
+            {
+              "k": "Up then down",
+              "v": "+20% then -20% leaves 96%"
+            },
+            {
+              "k": "SI",
+              "v": "P x R x T / 100"
+            },
+            {
+              "k": "CI minus SI",
+              "v": "Two years: P x (R/100) squared"
+            },
+            {
+              "k": "Profit %",
+              "v": "(SP minus CP) / CP x 100"
+            },
+            {
+              "k": "Same price, x% gain and x% loss",
+              "v": "Loss of x squared / 100 %"
+            }
+          ]
+        },
+        {
+          "id": "mp-fractions",
+          "name": "Fractions as percentages",
+          "tag": "Table",
+          "rows": [
+            {
+              "k": "1/2, 1/3, 1/4",
+              "v": "50%, 33 1/3%, 25%"
+            },
+            {
+              "k": "1/5, 1/6, 1/7",
+              "v": "20%, 16 2/3%, 14 2/7%"
+            },
+            {
+              "k": "1/8, 1/9, 1/10",
+              "v": "12.5%, 11 1/9%, 10%"
+            }
+          ]
+        },
+        {
+          "id": "mp-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "Cost price 100",
+              "v": "Read profit and loss straight off"
+            },
+            {
+              "k": "Successive change",
+              "v": "a + b + ab/100; -20 and -10 give -28"
+            },
+            {
+              "k": "CI, 2 years",
+              "v": "2r + r squared / 100 percent; 10% gives 21%"
+            },
+            {
+              "k": "Doubling at SI",
+              "v": "100 / r years; 20% takes 5 years"
+            },
+            {
+              "k": "Multiplier",
+              "v": "+15% is x 1.15; -15% is x 0.85"
+            }
+          ],
+          "hook": "Cost price 100; 100 / r"
+        }
+      ]
+    },
+    {
+      "id": "ment-ratio",
+      "part": "Mental Ability",
+      "title": "Ratio, partnership, averages and mixtures",
+      "order": 6,
+      "intro": "A pie shared in parts: add the parts, find one part, multiply.",
+      "keys": [
+        {
+          "id": "bp-ment-ratio",
+          "name": "Big picture: a pie shared in parts",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Total cut into slices; each person gets a number of slices"
+            },
+            {
+              "k": "The one idea",
+              "v": "Add the parts, find one part, then multiply"
+            },
+            {
+              "k": "Story",
+              "v": "Rs 6,000 and Rs 9,000 in a tea stall, profit Rs 5,000, shares Rs 2,000 and Rs 3,000"
+            },
+            {
+              "k": "Averages",
+              "v": "Sum divided by the number of items"
+            }
+          ],
+          "hook": "Add parts, one part, multiply; capital x time",
+          "traps": [
+            "The shares can end up swapped between the two people",
+            "Ignoring time in partnership"
+          ]
+        },
+        {
+          "id": "mq-rules",
+          "name": "Rules",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Join ratios",
+              "v": "Make the shared term equal: 2 : 3 and 4 : 5 give 8 : 12 : 15"
+            },
+            {
+              "k": "Average of 1 to n",
+              "v": "(n + 1) / 2; 1 to 10 is 5.5"
+            },
+            {
+              "k": "First n odd numbers",
+              "v": "Sum n squared; average n"
+            },
+            {
+              "k": "One item removed",
+              "v": "(old sum minus item) / (n minus 1)"
+            },
+            {
+              "k": "Partnership",
+              "v": "Profit ratio = capital x time"
+            }
+          ]
+        },
+        {
+          "id": "mq-mix",
+          "name": "Mixtures",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Equal mix of Rs 20 and Rs 30",
+              "v": "Rs 25"
+            },
+            {
+              "k": "Alligation cross",
+              "v": "Cheaper : dearer = (dearer minus mean) : (mean minus cheaper)"
+            },
+            {
+              "k": "Replacement",
+              "v": "Left = start x (1 minus removed / total) to the power n"
+            },
+            {
+              "k": "8 in 40, twice",
+              "v": "25.6 litres"
+            }
+          ]
+        },
+        {
+          "id": "mq-short",
+          "name": "Shortcuts",
+          "tag": "Tricks",
+          "rows": [
+            {
+              "k": "One part first",
+              "v": "Total / sum of parts"
+            },
+            {
+              "k": "Weighted average",
+              "v": "Total of value x weight over total weight"
+            },
+            {
+              "k": "Equal capital",
+              "v": "Profit ratio = time ratio"
+            },
+            {
+              "k": "Equal time",
+              "v": "Profit ratio = capital ratio"
+            }
+          ],
+          "hook": "One part first"
+        }
+      ]
+    }
+  ]
+}
