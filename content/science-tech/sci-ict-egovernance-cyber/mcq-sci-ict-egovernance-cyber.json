@@ -2699,6 +2699,293 @@
         "completeness"
       ],
       "noteRef": "sci-ict-egovernance-cyber-note-frontier-tech-terms"
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-67",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "Consider the following statements about the UPI payment system:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "It was launched in 2016.",
+        "It is run by the National Payments Corporation of India.",
+        "It is regulated by SEBI."
+      ],
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. The RBI, not SEBI, regulates payment systems.\n\n**Why not the others**\n- 1 only — statement 2 is also correct\n- 2 and 3 only — statement 3 is wrong; SEBI regulates securities markets\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Launched | 11 April 2016 |\n| Run by | NPCI |\n| November 2026 | 24.72 billion transactions, Rs 31.13 lakh crore |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "UPI"
+      ],
+      "tags": [
+        "start-here",
+        "upi"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-68",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "Consider the following statements about India Stack:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 only",
+        "2 and 3 only"
+      ],
+      "answerIndex": 3,
+      "statements": [
+        "Aadhaar is a payments network.",
+        "The Account Aggregator lets people share financial data with their consent.",
+        "ONDC is an open network for buying and selling."
+      ],
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. Aadhaar is an identity system; UPI is the payments network.\n\n**Why not the others**\n- 1 only — statement 1 is wrong; Aadhaar is identity\n- 1 and 3 only — statement 1 is wrong\n- 2 only — statement 3 is also correct\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Aadhaar | Identity |\n| UPI | Payments |\n| Account Aggregator | Consent-based data sharing |\n| ONDC | Open commerce network |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "India Stack"
+      ],
+      "tags": [
+        "start-here",
+        "stack"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-69",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "Consider the following statements about the Digital Personal Data Protection Act, 2023:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "It is India's first dedicated data-protection law.",
+        "The Data Principal is the organisation that processes the data.",
+        "Data of a child under 18 needs verifiable parental consent."
+      ],
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. The Data Principal is the person whose data it is; the organisation is the Data Fiduciary.\n\n**Why not the others**\n- 1 only — statement 3 is also correct\n- 3 only — statement 1 is also correct\n- 1, 2 and 3 — statement 2 is wrong; the organisation is the Data Fiduciary\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Data Principal | The person |\n| Data Fiduciary | The organisation |\n| Child | Under 18 |\n| Rules | Notified 14 November 2025 |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "DPDP Act"
+      ],
+      "tags": [
+        "start-here",
+        "law"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-70",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-2, B-1, C-3, D-4",
+        "A-1, B-2, C-3, D-4",
+        "A-1, B-3, C-2, D-4",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "answerIndex": 1,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "IndiaAI Mission"
+          },
+          {
+            "key": "B",
+            "text": "National Quantum Mission"
+          },
+          {
+            "key": "C",
+            "text": "India Semiconductor Mission"
+          },
+          {
+            "key": "D",
+            "text": "5G launch"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "About Rs 10,372 crore"
+          },
+          {
+            "key": "2",
+            "text": "About Rs 6,003 crore"
+          },
+          {
+            "key": "3",
+            "text": "Rs 76,000 crore"
+          },
+          {
+            "key": "4",
+            "text": "October 2022"
+          }
+        ]
+      },
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "A-1, B-2, C-3, D-4 is correct.\n\n**Why not the others**\n- A-2, B-1, C-3, D-4 — IndiaAI and quantum are swapped\n- A-1, B-3, C-2, D-4 — quantum and chips are swapped\n- A-4, B-2, C-3, D-1 — IndiaAI and 5G are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| IndiaAI | Rs 10,372 crore |\n| Quantum | Rs 6,003 crore |\n| Semiconductors | Rs 76,000 crore |\n| 5G | October 2022 |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "Emerging-tech missions"
+      ],
+      "tags": [
+        "start-here",
+        "missions"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-71",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-1, B-4, C-2, D-3",
+        "A-4, B-1, C-3, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-1, C-2, D-3"
+      ],
+      "answerIndex": 3,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "IT Act 2000"
+          },
+          {
+            "key": "B",
+            "text": "Section 66A"
+          },
+          {
+            "key": "C",
+            "text": "Puttaswamy judgment 2017"
+          },
+          {
+            "key": "D",
+            "text": "DPDP Act 2023"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "Struck down in Shreya Singhal, 2015"
+          },
+          {
+            "key": "2",
+            "text": "Privacy is a fundamental right"
+          },
+          {
+            "key": "3",
+            "text": "First dedicated data-protection law"
+          },
+          {
+            "key": "4",
+            "text": "India's primary cyber law"
+          }
+        ]
+      },
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "A-4, B-1, C-2, D-3 is correct.\n\n**Why not the others**\n- A-1, B-4, C-2, D-3 — the IT Act and Section 66A are swapped\n- A-4, B-1, C-3, D-2 — Puttaswamy and the DPDP Act are swapped\n- A-2, B-1, C-4, D-3 — the IT Act and Puttaswamy are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| IT Act 2000 | Primary cyber law |\n| Section 66A | Struck down 2015 |\n| Puttaswamy | Privacy a fundamental right, 2017 |\n| DPDP Act | First data-protection law, 2023 |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "Digital laws and judgments"
+      ],
+      "tags": [
+        "start-here",
+        "law"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-72",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "The Unified Payments Interface (UPI) was launched in which year?",
+      "options": [
+        "2014",
+        "2016",
+        "2018",
+        "2020"
+      ],
+      "answerIndex": 1,
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "2016 is correct. It went live on 11 April 2016.\n\n**Why not the others**\n- 2014 — too early\n- 2018 — too late\n- 2020 — too late\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Launch | 11 April 2016 |\n| Run by | NPCI |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "UPI"
+      ],
+      "tags": [
+        "start-here",
+        "upi"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-73",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "According to NPCI data, UPI processed about how many transactions in November 2026?",
+      "options": [
+        "About 14.7 billion",
+        "About 19.2 billion",
+        "About 24.7 billion",
+        "About 31.1 billion"
+      ],
+      "answerIndex": 2,
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "About 24.7 billion is correct (24.72 billion). The value was Rs 31.13 lakh crore.\n\n**Why not the others**\n- About 14.7 billion — too low\n- About 19.2 billion — too low\n- About 31.1 billion — this is the value in lakh crore, not the count\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Transactions | 24.72 billion |\n| Value | Rs 31.13 lakh crore |\n| October 2026 | 25.47 billion |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "UPI"
+      ],
+      "tags": [
+        "start-here",
+        "upi"
+      ]
+    },
+    {
+      "id": "sci-ict-egovernance-cyber-mcq-74",
+      "subjectCode": "SCI",
+      "subtopicId": "sci-ict-egovernance-cyber",
+      "question": "Which body runs the UPI payment system in India?",
+      "options": [
+        "NPCI",
+        "SEBI",
+        "UIDAI",
+        "MeitY"
+      ],
+      "answerIndex": 0,
+      "noteRef": "sci-ict-egovernance-cyber-note-start-here",
+      "explanation": "NPCI, the National Payments Corporation of India, is correct.\n\n**Why not the others**\n- SEBI — regulates securities markets\n- UIDAI — issues Aadhaar\n- MeitY — the IT ministry, which does not run UPI\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| UPI | NPCI |\n| Aadhaar | UIDAI |\n\n*Source: NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017.*",
+      "source": "NPCI monthly UPI data (November 2026); MeitY; Digital Personal Data Protection Act 2023 and Rules 2025; Supreme Court judgments of 2015 and 2017",
+      "verified": true,
+      "covers": [
+        "UPI"
+      ],
+      "tags": [
+        "start-here",
+        "upi"
+      ]
     }
   ]
 }
