@@ -9,7 +9,7 @@
  * first (pre-training), then one event per slide at your own pace
  * (segmenting), then a recap table and a match-the-following check.
  */
-import { getChapters, getGlossary, getNoteById } from '../content/loader';
+import { getChapters, getGlossary, getNoteById, getSheetsForChapter } from '../content/loader';
 import type { NoteItem } from '../content/types';
 import { buildNoteArticle } from './notes';
 import { HISTORY_PARTS, type Chapter, type GlossaryTerm, type HistoryPart, type Person } from '../content/chronicle-types';
@@ -195,6 +195,13 @@ function renderOverview(root: HTMLElement, c: Chapter, data: ChronicleData): voi
                 el('span', { class: 'hl-chain-next', text: p.hook }),
               ]),
             ]))),
+          ])
+        : null,
+      getSheetsForChapter(c.id).length
+        ? el('div', { class: 'hl-sheets' }, [
+            el('p', { class: 'hl-sheets-title' }, [icon('revise', 16), el('strong', { text: 'Revise this chapter' })]),
+            el('div', { class: 'hl-sheets-links' }, getSheetsForChapter(c.id).map((sh) =>
+              el('a', { class: 'hl-sheets-link', attrs: { href: `#/revise/sheets/${sh.id}` }, text: sh.title }))),
           ])
         : null,
       el('ol', { class: 'hl-frags' }, frags.map((f, i) => {

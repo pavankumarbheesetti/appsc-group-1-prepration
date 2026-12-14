@@ -14,6 +14,7 @@
  * It never throws for content problems — every issue is collected into a
  * per-file result so callers can print a full report and decide the exit code.
  */
+import { SheetBankSchema, type Sheet } from './sheet-types';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -240,6 +241,7 @@ export function validateAllContent(): FileValidationResult[] {
   const peopleFiles: { file: string; people: Person[] }[] = [];
   const officeFiles: { file: string; offices: Office[] }[] = [];
   const chapterFiles: { file: string; chapters: Chapter[] }[] = [];
+  const sheetFiles: { file: string; sheets: Sheet[] }[] = [];
   const glossaryIds = new Set<string>();
   const glossaryForms = new Map<string, string>();
   /** The parsed pyq-weights doc (for cross-checks after the taxonomy is parsed). */
@@ -371,6 +373,11 @@ export function validateAllContent(): FileValidationResult[] {
         if (parsed.success) chapterFiles.push({ file, chapters: parsed.data.chapters });
         else resultFor(file).errors.push(...formatIssues(parsed.error));
         resultFor(file);
+      } else if (name.startsWith('sheets-')) {
+        const parsed = SheetBankSchema.safeParse(raw);
+        const r = resultFor(file);
+        if (!parsed.success) r.errors.push(...formatIssues(parsed.error));
+        else sheetFiles.push({ file, sheets: parsed.data.sheets });
       } else if (name.startsWith('offices-')) {
         const parsed = OfficesBankSchema.safeParse(raw);
         if (parsed.success) officeFiles.push({ file, offices: parsed.data.offices });
@@ -736,6 +743,22 @@ export function validateAllContent(): FileValidationResult[] {
           ...(ev.treaties ?? []).flatMap((t) => t.terms ?? [])].join('\n');
         for (const id of named(text)) {
           if (!inEvent.has(id)) r.errors.push(`event ${ev.id}: person '${id}' is named in the text but missing from participants`);
+        }
+      }
+    }
+
+    const knownChapters = new Set(allChapters.map((c) => c.id));
+    const sheetIds = new Set<string>();
+    const keyIds = new Set<string>();
+    for (const { file, sheets } of sheetFiles) {
+      const r = resultFor(file);
+      for (const sh of sheets) {
+        if (sheetIds.has(sh.id)) r.errors.push(`duplicate sheet id '${sh.id}'`);
+        sheetIds.add(sh.id);
+        for (const ch of sh.chapters ?? []) if (!knownChapters.has(ch)) r.errors.push(`sheet '${sh.id}': unknown chapter '${ch}'`);
+        for (const k of sh.keys) {
+          if (keyIds.has(k.id)) r.errors.push(`duplicate sheet key id '${k.id}'`);
+          keyIds.add(k.id);
         }
       }
     }
