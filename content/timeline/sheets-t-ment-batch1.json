@@ -1,0 +1,384 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ment-clocks",
+      "part": "Mental Ability",
+      "title": "Clocks, calendars and ages",
+      "order": 1,
+      "intro": "A race track, a staircase and two walkers: three fixed rules that repeat.",
+      "keys": [
+        {
+          "id": "bp-ment-clocks",
+          "name": "Big picture: a race track, a staircase and two walkers",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Clock = two runners; calendar = a 7-step staircase; ages = two walkers side by side"
+            },
+            {
+              "k": "The one idea",
+              "v": "Each topic is one fixed rule: hand speeds, odd days, a constant age gap"
+            },
+            {
+              "k": "Hand speeds",
+              "v": "Minute hand 6 degrees a minute; hour hand 0.5 degrees a minute; gap grows 5.5"
+            },
+            {
+              "k": "Odd days",
+              "v": "100 years = 5; 200 = 3; 300 = 1; 400 = 0"
+            },
+            {
+              "k": "Practice dates",
+              "v": "15 Aug 1947 Friday; 26 Jan 1950 Thursday"
+            }
+          ],
+          "hook": "6 and a half; 5, 3, 1, 0; Sun 0 to Sat 6",
+          "traps": [
+            "A clock angle above 180 is not the answer; take 360 minus it",
+            "A century year is a leap year only if it divides by 400"
+          ]
+        },
+        {
+          "id": "mc-clock",
+          "name": "Clocks",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Angle",
+              "v": "30 x H minus 5.5 x M, ignore the sign; if above 180 take 360 minus it"
+            },
+            {
+              "k": "Examples",
+              "v": "3:40 = 130 degrees; 4:20 = 10 degrees; 7:30 = 45 degrees"
+            },
+            {
+              "k": "Overlap",
+              "v": "11 times in 12 hours; 22 times a day"
+            },
+            {
+              "k": "Overlap time",
+              "v": "60 x H / 11 minutes past H; at 4 it is 21 9/11 past 4"
+            },
+            {
+              "k": "Mirror image",
+              "v": "11:60 minus the time; 3:40 becomes 8:20"
+            }
+          ],
+          "hook": "Mirror is 11:60 minus the time"
+        },
+        {
+          "id": "mc-cal",
+          "name": "Calendars",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Odd days",
+              "v": "Ordinary year 1; leap year 2"
+            },
+            {
+              "k": "Days numbered",
+              "v": "Sunday 0, Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5, Saturday 6"
+            },
+            {
+              "k": "Month odd days",
+              "v": "Jan 3, Feb 0, Mar 3, Apr 2, May 3, Jun 2, Jul 3, Aug 3, Sep 2, Oct 3, Nov 2, Dec 3"
+            },
+            {
+              "k": "Practice dates",
+              "v": "15 Aug 1947 Friday; 26 Jan 1950 Thursday; 1 Nov 1956 Thursday; 2 Jun 2014 Monday"
+            },
+            {
+              "k": "Repeat",
+              "v": "The 2026 calendar comes back in 2037"
+            }
+          ],
+          "traps": [
+            "31 Dec 1900 was a Monday; 31 Dec 2000 was a Sunday"
+          ]
+        },
+        {
+          "id": "mc-ages",
+          "name": "Ages",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Gap",
+              "v": "The difference of two ages never changes"
+            },
+            {
+              "k": "Sum",
+              "v": "The sum of two ages grows by 2 each year"
+            },
+            {
+              "k": "Ratio",
+              "v": "The ratio changes each year; write it as a multiple such as 4x and x"
+            },
+            {
+              "k": "Example",
+              "v": "Sum 50 and father 4 times son gives son 10, father 40"
+            }
+          ],
+          "hook": "Gap stays, sum grows"
+        }
+      ]
+    },
+    {
+      "id": "ment-relations",
+      "part": "Mental Ability",
+      "title": "Relationships, direction and ranking",
+      "order": 2,
+      "intro": "A block of flats: floors for generations, a street map for turns, a queue for ranks.",
+      "keys": [
+        {
+          "id": "bp-ment-relations",
+          "name": "Big picture: a block of flats",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Floors are generations; rooms are siblings; a street map shows turns; a queue shows ranks"
+            },
+            {
+              "k": "The one idea",
+              "v": "Fix the gender first, then draw it"
+            },
+            {
+              "k": "Direction",
+              "v": "Right turn is clockwise: north, east, south, west"
+            },
+            {
+              "k": "Ranking",
+              "v": "Total = left + right - 1"
+            },
+            {
+              "k": "Story",
+              "v": "My father's only son is the speaker if a man, a brother if a woman"
+            }
+          ],
+          "hook": "Gender first, then draw; left plus right minus one",
+          "traps": [
+            "A sibling's child is a nephew or niece, not a cousin",
+            "Facing south flips left and right"
+          ]
+        },
+        {
+          "id": "mr-family",
+          "name": "Family words",
+          "tag": "Words",
+          "rows": [
+            {
+              "k": "Father's father",
+              "v": "Grandfather (paternal)"
+            },
+            {
+              "k": "Mother's brother",
+              "v": "Maternal uncle"
+            },
+            {
+              "k": "Father's sister",
+              "v": "Paternal aunt"
+            },
+            {
+              "k": "Brother's son",
+              "v": "Nephew"
+            },
+            {
+              "k": "Sister's husband",
+              "v": "Brother-in-law"
+            },
+            {
+              "k": "Uncle's or aunt's child",
+              "v": "Cousin"
+            }
+          ]
+        },
+        {
+          "id": "mr-direction",
+          "name": "Direction and displacement",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Right turn from north",
+              "v": "East"
+            },
+            {
+              "k": "Left turn from north",
+              "v": "West"
+            },
+            {
+              "k": "Half turn from north",
+              "v": "South"
+            },
+            {
+              "k": "Displacement",
+              "v": "Straight line from start to end, by Pythagoras"
+            },
+            {
+              "k": "Example",
+              "v": "5 km north then 12 km right gives 13 km"
+            },
+            {
+              "k": "Shadow",
+              "v": "Morning shadows fall to the west"
+            }
+          ]
+        },
+        {
+          "id": "mr-rank",
+          "name": "Ranking and seating",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Total in a line",
+              "v": "Left position + right position - 1"
+            },
+            {
+              "k": "Other end",
+              "v": "Total - position + 1"
+            },
+            {
+              "k": "Between two people",
+              "v": "q - p - 1"
+            },
+            {
+              "k": "Example",
+              "v": "9th from the top in a class of 35 is 27th from the bottom"
+            }
+          ],
+          "traps": [
+            "Dropping the plus 1 when changing ends"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ment-time-work",
+      "part": "Mental Ability",
+      "title": "Time, work and distance",
+      "order": 3,
+      "intro": "One tap, one drain and a road: amount equals rate times time.",
+      "keys": [
+        {
+          "id": "bp-ment-twd",
+          "name": "Big picture: a wall, a tank and a road",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Painters share a wall; a tap and a drain share a tank; a train covers a road"
+            },
+            {
+              "k": "The one idea",
+              "v": "Amount = rate x time, and the job size can be chosen to make rates whole"
+            },
+            {
+              "k": "Together time",
+              "v": "a x b / (a + b); for 12 and 6 days it is 4 days"
+            },
+            {
+              "k": "Unit change",
+              "v": "km/h to m/s x 5/18; m/s to km/h x 18/5"
+            },
+            {
+              "k": "Trains",
+              "v": "Opposite adds speeds; same direction subtracts"
+            }
+          ],
+          "hook": "Pick the LCM; opposite adds, same subtracts",
+          "traps": [
+            "The together-time is not the average of the two times",
+            "A train passing a platform covers its length plus the platform"
+          ]
+        },
+        {
+          "id": "mt-work",
+          "name": "Work and pipes",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Job size",
+              "v": "LCM of the days given"
+            },
+            {
+              "k": "Rate",
+              "v": "Job size / days"
+            },
+            {
+              "k": "Man-days",
+              "v": "Men x days is constant; 20 men for 15 days = 300 man-days"
+            },
+            {
+              "k": "Wages",
+              "v": "Shared in the ratio of work done; 900 splits 300 and 600 for 12 and 6 days"
+            },
+            {
+              "k": "Pipes",
+              "v": "Fill is plus, drain is minus; 6 hours in and 8 hours out gives 24 hours"
+            }
+          ]
+        },
+        {
+          "id": "mt-speed",
+          "name": "Speed and trains",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Pole or person",
+              "v": "Train covers its own length"
+            },
+            {
+              "k": "Platform or bridge",
+              "v": "Train length + platform length"
+            },
+            {
+              "k": "Example",
+              "v": "150 m train at 54 km/h (15 m/s) crosses 300 m in 30 s"
+            },
+            {
+              "k": "Opposite directions",
+              "v": "Relative speed is the sum"
+            },
+            {
+              "k": "Same direction",
+              "v": "Relative speed is the difference"
+            },
+            {
+              "k": "Two trains",
+              "v": "120 m and 130 m at 36 and 54 km/h towards each other cross in 10 s"
+            }
+          ]
+        },
+        {
+          "id": "mt-boats",
+          "name": "Boats and races",
+          "tag": "Method",
+          "rows": [
+            {
+              "k": "Downstream",
+              "v": "Boat + stream"
+            },
+            {
+              "k": "Upstream",
+              "v": "Boat - stream"
+            },
+            {
+              "k": "Boat",
+              "v": "(downstream + upstream) / 2"
+            },
+            {
+              "k": "Stream",
+              "v": "(downstream - upstream) / 2"
+            },
+            {
+              "k": "Race",
+              "v": "A beats B by 20 m in 100 m, so speeds are 5 : 4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
