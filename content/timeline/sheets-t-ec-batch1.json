@@ -1,0 +1,561 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "ec-characteristics",
+      "part": "Economy",
+      "title": "Growth, development and the Indian economy",
+      "order": 1,
+      "intro": "Growth is a bigger harvest; development is a better life. The starting line in 1947, today's shape, HDI and the features of the economy.",
+      "keys": [
+        {
+          "id": "bp-ec-char",
+          "name": "Big picture: grew or developed?",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Two villages double their rice; only the one that builds a school and clinic develops"
+            },
+            {
+              "k": "The one idea",
+              "v": "Growth is necessary but not sufficient for development"
+            },
+            {
+              "k": "Starting line",
+              "v": "Literacy under 16%, life expectancy about 32, 70-75% of workers on farms"
+            },
+            {
+              "k": "Today",
+              "v": "About 55% of output from services, about 46% of jobs in agriculture"
+            }
+          ],
+          "hook": "Two villages, one harvest",
+          "traps": [
+            "Rising GNP with rising poverty is growth without development",
+            "46.1% of workers in agriculture (PLFS 2023-24) is up from 42.5% in 2018-19"
+          ]
+        },
+        {
+          "id": "ec-gd",
+          "name": "Growth versus development",
+          "tag": "Basics",
+          "rows": [
+            {
+              "k": "Growth",
+              "v": "Rise in real per-capita income; narrow, quantitative"
+            },
+            {
+              "k": "Development",
+              "v": "Growth plus less poverty, inequality, unemployment"
+            },
+            {
+              "k": "Jobless growth",
+              "v": "GDP rises, employment lags"
+            },
+            {
+              "k": "Inclusive growth",
+              "v": "Benefits reach all regions and groups"
+            }
+          ]
+        },
+        {
+          "id": "ec-1947",
+          "name": "The 1947 starting line (NCERT)",
+          "tag": "History",
+          "rows": [
+            {
+              "k": "Colonial growth",
+              "v": "Under 2% a year; about 0.5% per head"
+            },
+            {
+              "k": "Literacy",
+              "v": "Under 16%; female about 7%"
+            },
+            {
+              "k": "Life expectancy",
+              "v": "About 32 years"
+            },
+            {
+              "k": "Agriculture",
+              "v": "70-75% of the workforce"
+            },
+            {
+              "k": "Manufacturing and services",
+              "v": "About 10% and 15-20%"
+            }
+          ]
+        },
+        {
+          "id": "ec-sectors",
+          "name": "Sectors and today's shares",
+          "tag": "Structure",
+          "rows": [
+            {
+              "k": "Primary",
+              "v": "Farming, dairy, mining"
+            },
+            {
+              "k": "Secondary",
+              "v": "Weaving cloth, construction"
+            },
+            {
+              "k": "Tertiary",
+              "v": "Storage, banking, teaching"
+            },
+            {
+              "k": "GVA shares",
+              "v": "Services about 55%, industry about 28%, agriculture about 18%"
+            },
+            {
+              "k": "Jobs in agriculture",
+              "v": "About 46% (PLFS 2023-24)"
+            }
+          ]
+        },
+        {
+          "id": "ec-hdi",
+          "name": "HDI",
+          "tag": "Measures",
+          "rows": [
+            {
+              "k": "Publisher",
+              "v": "UNDP, since 1990"
+            },
+            {
+              "k": "Creators",
+              "v": "Mahbub-ul-Haq with Amartya Sen"
+            },
+            {
+              "k": "Three parts",
+              "v": "Long healthy life, knowledge, standard of living"
+            },
+            {
+              "k": "India 2025",
+              "v": "0.685; rank 130 of 193; Medium band"
+            },
+            {
+              "k": "Related",
+              "v": "IHDI, GDI, GII, MPI"
+            },
+            {
+              "k": "SDGs",
+              "v": "17 goals, adopted 2015, target 2030"
+            }
+          ],
+          "hook": "UNDP 1990"
+        },
+        {
+          "id": "ec-features",
+          "name": "Features of a developing mixed economy",
+          "tag": "Features",
+          "rows": [
+            {
+              "k": "Mixed economy",
+              "v": "Public and private together; Industrial Policy Resolutions 1948, 1956"
+            },
+            {
+              "k": "Dualism",
+              "v": "Modern sector beside traditional sector"
+            },
+            {
+              "k": "Disguised unemployment",
+              "v": "Extra workers whose removal does not cut output"
+            },
+            {
+              "k": "Informal sector",
+              "v": "Large majority of workers"
+            },
+            {
+              "k": "Income group",
+              "v": "Lower-middle income (World Bank)"
+            }
+          ]
+        },
+        {
+          "id": "ec-thinkers",
+          "name": "Thinkers and ideas",
+          "tag": "Ideas",
+          "rows": [
+            {
+              "k": "Fisher and Colin Clark",
+              "v": "Three-sector hypothesis"
+            },
+            {
+              "k": "W. Arthur Lewis",
+              "v": "Dual-sector model"
+            },
+            {
+              "k": "Rostow",
+              "v": "Stages of growth; take-off"
+            },
+            {
+              "k": "ICOR",
+              "v": "Extra investment ÷ extra output; high means poor use"
+            },
+            {
+              "k": "Amartya Sen",
+              "v": "Capabilities approach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec-national-income",
+      "part": "Economy",
+      "title": "National income: GDP, GNP, NI and the new base year",
+      "order": 2,
+      "intro": "Count the bread, not the flour. The conversion ladder, the three methods, the deflator and the 2022-23 series.",
+      "keys": [
+        {
+          "id": "bp-ec-ni",
+          "name": "Big picture: the money ladder",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A town counting bread, not the flour inside it"
+            },
+            {
+              "k": "The one idea",
+              "v": "Count only final goods or value added to avoid double counting"
+            },
+            {
+              "k": "Ladder",
+              "v": "GDP + NFIA = GNP; less depreciation = NNP; at factor cost = National Income"
+            },
+            {
+              "k": "Newest",
+              "v": "Base year 2022-23, released 27 February 2026"
+            }
+          ],
+          "hook": "GDP +NFIA = GNP; -dep = NNP; at FC = NI",
+          "traps": [
+            "GDP is about location; GNP is about ownership",
+            "India's NFIA is usually negative, so GNP is below GDP"
+          ]
+        },
+        {
+          "id": "ni-conv",
+          "name": "Conversion formulas",
+          "tag": "Formulas",
+          "rows": [
+            {
+              "k": "GNP",
+              "v": "GDP + NFIA"
+            },
+            {
+              "k": "NDP",
+              "v": "GDP − depreciation"
+            },
+            {
+              "k": "NNP",
+              "v": "GNP − depreciation"
+            },
+            {
+              "k": "Factor cost",
+              "v": "Market price − indirect taxes + subsidies"
+            },
+            {
+              "k": "National Income",
+              "v": "NNP at factor cost"
+            }
+          ]
+        },
+        {
+          "id": "ni-sum",
+          "name": "Worked sum",
+          "tag": "Formulas",
+          "rows": [
+            {
+              "k": "Given",
+              "v": "GDP(MP) 100, NFIA +5, dep 8, IT 10, subsidy 3"
+            },
+            {
+              "k": "GNP",
+              "v": "100 + 5 = 105"
+            },
+            {
+              "k": "NNP at MP",
+              "v": "105 − 8 = 97"
+            },
+            {
+              "k": "National Income",
+              "v": "97 − 10 + 3 = 90"
+            }
+          ]
+        },
+        {
+          "id": "ni-methods",
+          "name": "Three methods",
+          "tag": "Methods",
+          "rows": [
+            {
+              "k": "Production",
+              "v": "Σ (output − intermediate consumption)"
+            },
+            {
+              "k": "Income",
+              "v": "Wages + rent + interest + profit + mixed income; no transfers"
+            },
+            {
+              "k": "Expenditure",
+              "v": "C + I + G + (X − M)"
+            },
+            {
+              "k": "Result",
+              "v": "All three give the same figure"
+            }
+          ]
+        },
+        {
+          "id": "ni-deflator",
+          "name": "Real, nominal and the deflator",
+          "tag": "Prices",
+          "rows": [
+            {
+              "k": "Nominal GDP",
+              "v": "Current prices"
+            },
+            {
+              "k": "Real GDP",
+              "v": "Constant base-year prices"
+            },
+            {
+              "k": "Deflator",
+              "v": "(Nominal ÷ Real) × 100; 100 in base year"
+            },
+            {
+              "k": "Example",
+              "v": "1,320 and 1,100 give 120"
+            }
+          ]
+        },
+        {
+          "id": "ni-gva",
+          "name": "GVA and GDP",
+          "tag": "Concepts",
+          "rows": [
+            {
+              "k": "GVA",
+              "v": "Output − intermediate consumption, at basic prices"
+            },
+            {
+              "k": "GDP at MP",
+              "v": "GVA + product taxes − product subsidies"
+            },
+            {
+              "k": "Use",
+              "v": "Sector growth is read in GVA"
+            }
+          ]
+        },
+        {
+          "id": "ni-history",
+          "name": "Who counted and which base year",
+          "tag": "History",
+          "rows": [
+            {
+              "k": "1867-68",
+              "v": "Dadabhai Naoroji, first estimate"
+            },
+            {
+              "k": "1931-32",
+              "v": "V.K.R.V. Rao, first scientific estimate"
+            },
+            {
+              "k": "1949",
+              "v": "National Income Committee, P.C. Mahalanobis"
+            },
+            {
+              "k": "1951",
+              "v": "CSO; first report April 1951; final February 1954"
+            },
+            {
+              "k": "Base years",
+              "v": "1948-49, 1999-2000, 2004-05, 2011-12, 2022-23"
+            },
+            {
+              "k": "2019",
+              "v": "CSO and NSSO merge into NSO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec-planning",
+      "part": "Economy",
+      "title": "Planning, Five-Year Plans and NITI Aayog",
+      "order": 3,
+      "intro": "A family plans its year; a young country planned its five. From the Bombay Plan to NITI Aayog.",
+      "keys": [
+        {
+          "id": "bp-ec-plan",
+          "name": "Big picture: from plans to a think-tank",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A family's year plan, scaled up to a country"
+            },
+            {
+              "k": "The one idea",
+              "v": "Plan with money until 2017; advise without money from 2015"
+            },
+            {
+              "k": "Dates",
+              "v": "Commission 15 March 1950; First Plan 1951; NDC 6 August 1952; Second Plan 1956"
+            },
+            {
+              "k": "Switch",
+              "v": "NITI Aayog on 1 January 2015; no power to allocate funds"
+            }
+          ],
+          "hook": "50-51-52-56; 2015",
+          "traps": [
+            "The Planning Commission was neither constitutional nor statutory",
+            "The Finance Commission, not NITI Aayog, shares the money"
+          ]
+        },
+        {
+          "id": "pl-pre",
+          "name": "Plans before 1950",
+          "tag": "Early",
+          "rows": [
+            {
+              "k": "1934",
+              "v": "Visvesvaraya Plan"
+            },
+            {
+              "k": "1938",
+              "v": "National Planning Committee; chair Nehru"
+            },
+            {
+              "k": "1944",
+              "v": "Bombay Plan (Tata, Birla); Gandhian Plan (S.N. Agarwal)"
+            },
+            {
+              "k": "1945",
+              "v": "People's Plan (M.N. Roy)"
+            },
+            {
+              "k": "1950",
+              "v": "Sarvodaya Plan (Jayaprakash Narayan)"
+            }
+          ]
+        },
+        {
+          "id": "pl-early",
+          "name": "Plans I to IV",
+          "tag": "Plans",
+          "rows": [
+            {
+              "k": "First 1951-56",
+              "v": "Harrod-Domar; target 2.1%, achieved 3.6%"
+            },
+            {
+              "k": "Second 1956-61",
+              "v": "Mahalanobis; Bhilai, Rourkela, Durgapur"
+            },
+            {
+              "k": "Third 1961-66",
+              "v": "Hit by 1962 and 1965 wars and drought"
+            },
+            {
+              "k": "Plan holiday",
+              "v": "1966-69; three annual plans"
+            },
+            {
+              "k": "Fourth 1969-74",
+              "v": "Growth with stability; Gadgil formula"
+            }
+          ]
+        },
+        {
+          "id": "pl-late",
+          "name": "Plans V to XII",
+          "tag": "Plans",
+          "rows": [
+            {
+              "k": "Fifth 1974-78",
+              "v": "Garibi Hatao; Minimum Needs Programme"
+            },
+            {
+              "k": "Rolling Plan 1978-80",
+              "v": "Gunnar Myrdal"
+            },
+            {
+              "k": "Sixth 1980-85",
+              "v": "IRDP and NREP"
+            },
+            {
+              "k": "Seventh 1985-90",
+              "v": "Food, Work and Productivity"
+            },
+            {
+              "k": "Eighth 1992-97",
+              "v": "After the 1991 reforms; indicative planning"
+            },
+            {
+              "k": "Twelfth 2012-17",
+              "v": "The last Five-Year Plan"
+            }
+          ]
+        },
+        {
+          "id": "pl-bodies",
+          "name": "Planning Commission versus NITI Aayog",
+          "tag": "Bodies",
+          "rows": [
+            {
+              "k": "Planning Commission",
+              "v": "15 March 1950; Cabinet resolution; allocated funds"
+            },
+            {
+              "k": "NDC",
+              "v": "6 August 1952; PM and all Chief Ministers"
+            },
+            {
+              "k": "NITI Aayog",
+              "v": "1 January 2015; Cabinet resolution; no funds"
+            },
+            {
+              "k": "First leaders",
+              "v": "Nanda (PC deputy chair); Panagariya (NITI VC); Khullar (NITI CEO)"
+            },
+            {
+              "k": "Governing Council",
+              "v": "First met 8 February 2015"
+            }
+          ]
+        },
+        {
+          "id": "pl-niti",
+          "name": "NITI Aayog programmes",
+          "tag": "NITI",
+          "rows": [
+            {
+              "k": "Aspirational Districts",
+              "v": "January 2018; 112 districts"
+            },
+            {
+              "k": "AP districts",
+              "v": "Vizianagaram, Visakhapatnam, YSR Kadapa"
+            },
+            {
+              "k": "Atal Innovation Mission",
+              "v": "2016; Atal Tinkering Labs"
+            },
+            {
+              "k": "Vision",
+              "v": "Viksit Bharat @2047"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

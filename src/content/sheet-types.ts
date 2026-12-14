@@ -22,7 +22,7 @@ export const SheetKeySchema = z.object({
 });
 export type SheetKey = z.infer<typeof SheetKeySchema>;
 
-export const SHEET_PARTS = ['Ancient India', 'Medieval India', 'Modern India', 'Andhra Pradesh', 'Art & Culture', 'Polity'] as const;
+export const SHEET_PARTS = ['Ancient India', 'Medieval India', 'Modern India', 'Andhra Pradesh', 'Art & Culture', 'Polity', 'Economy'] as const;
 
 export const SheetSchema = z
   .object({
