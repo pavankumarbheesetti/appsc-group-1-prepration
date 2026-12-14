@@ -1,0 +1,404 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "geo-india",
+      "part": "Geography",
+      "title": "Physical India",
+      "order": 5,
+      "intro": "A house: a young roof (Himalayas), a lawn (plains), an old foundation (plateau), two porches (Ghats), and a coast.",
+      "keys": [
+        {
+          "id": "bp-geo-india",
+          "name": "Big picture: the house with a roof and a lawn",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Young roof, flat lawn, old foundation, two porches"
+            },
+            {
+              "k": "The one idea",
+              "v": "Mountains decide rivers, rivers decide soil, monsoon decides rain"
+            },
+            {
+              "k": "Highest",
+              "v": "Kanchenjunga 8,586 m; Nanda Devi 7,816 m is wholly in India"
+            },
+            {
+              "k": "Coast",
+              "v": "7,516.6 km old; 11,098.81 km after the 2024 re-measurement"
+            }
+          ],
+          "hook": "West = submergent = ports; East = emergent = deltas",
+          "traps": [
+            "Kanchenjunga is not wholly in India; Nanda Devi is",
+            "Narmada and Tapi flow west and have estuaries, not deltas"
+          ]
+        },
+        {
+          "id": "gi-location",
+          "name": "Location and extent",
+          "tag": "Where",
+          "rows": [
+            {
+              "k": "Latitude",
+              "v": "8 deg 4 min N to 37 deg 6 min N"
+            },
+            {
+              "k": "Longitude",
+              "v": "68 deg 7 min E to 97 deg 25 min E"
+            },
+            {
+              "k": "Tropic of Cancer",
+              "v": "23.5 deg N through 8 states"
+            },
+            {
+              "k": "IST",
+              "v": "82 deg 30 min E; 5 h 30 min ahead of GMT"
+            },
+            {
+              "k": "Area",
+              "v": "7th largest; about 3.287 million sq km"
+            },
+            {
+              "k": "Longest border",
+              "v": "Bangladesh 4,096 km; shortest Afghanistan 106 km"
+            }
+          ]
+        },
+        {
+          "id": "gi-himalaya",
+          "name": "Himalayas",
+          "tag": "Mountains",
+          "rows": [
+            {
+              "k": "Trans Himalaya",
+              "v": "Karakoram, Ladakh, Zanskar; K2 8,611 m"
+            },
+            {
+              "k": "Himadri",
+              "v": "Highest; Kanchenjunga 8,586 m"
+            },
+            {
+              "k": "Himachal",
+              "v": "Pir Panjal, Dhauladhar"
+            },
+            {
+              "k": "Shiwalik",
+              "v": "Outermost; Duns such as Dehra Dun"
+            },
+            {
+              "k": "Purvanchal",
+              "v": "Patkai, Naga, Manipur, Mizo hills"
+            }
+          ]
+        },
+        {
+          "id": "gi-plains-plateau",
+          "name": "Plains, plateau and Ghats",
+          "tag": "Land",
+          "rows": [
+            {
+              "k": "Plain belts",
+              "v": "Bhabar, Terai, Bhangar (old), Khadar (new)"
+            },
+            {
+              "k": "Plateau",
+              "v": "Oldest; Gondwana; Deccan Trap gives black soil"
+            },
+            {
+              "k": "Western Ghats",
+              "v": "High, continuous; Anaimudi 2,695 m"
+            },
+            {
+              "k": "Eastern Ghats",
+              "v": "Low, broken; Arma Konda about 1,680 m"
+            },
+            {
+              "k": "Meeting point",
+              "v": "Nilgiri Hills"
+            }
+          ]
+        },
+        {
+          "id": "gi-rivers",
+          "name": "Rivers",
+          "tag": "Water",
+          "rows": [
+            {
+              "k": "Himalayan",
+              "v": "Indus, Ganga, Brahmaputra; perennial; antecedent"
+            },
+            {
+              "k": "East-flowing",
+              "v": "Godavari (largest), Krishna, Kaveri, Mahanadi; deltas"
+            },
+            {
+              "k": "West-flowing",
+              "v": "Narmada, Tapi; estuaries"
+            },
+            {
+              "k": "Record lakes",
+              "v": "Wular (freshwater), Chilika (lagoon), Sambhar (salt)"
+            }
+          ]
+        },
+        {
+          "id": "gi-monsoon-soil",
+          "name": "Monsoon, soils and plants",
+          "tag": "Climate",
+          "rows": [
+            {
+              "k": "SW monsoon",
+              "v": "June to September; Kerala about 1 June"
+            },
+            {
+              "k": "NE monsoon",
+              "v": "October to December; Tamil Nadu and coastal AP"
+            },
+            {
+              "k": "El Nino",
+              "v": "Weakens the monsoon; La Nina strengthens"
+            },
+            {
+              "k": "Soils",
+              "v": "Alluvial about 43%; black = cotton; laterite = heavy rain"
+            },
+            {
+              "k": "Forests",
+              "v": "Evergreen over 200 cm; deciduous 100 to 200 cm; thorn under 50 cm"
+            }
+          ]
+        },
+        {
+          "id": "gi-islands",
+          "name": "Coasts and islands",
+          "tag": "Sea",
+          "rows": [
+            {
+              "k": "West coast",
+              "v": "Submergent, narrow, ports"
+            },
+            {
+              "k": "East coast",
+              "v": "Emergent, broad, deltas"
+            },
+            {
+              "k": "Andaman and Nicobar",
+              "v": "Volcanic or tectonic; Barren Island is the only active volcano"
+            },
+            {
+              "k": "Lakshadweep",
+              "v": "Coral atolls"
+            },
+            {
+              "k": "Southern tip",
+              "v": "Indira Point, Great Nicobar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-ap",
+      "part": "Geography",
+      "title": "Physical Andhra Pradesh",
+      "order": 6,
+      "intro": "A slope toward the sea: dry plateau, broken hills, wet coast.",
+      "keys": [
+        {
+          "id": "bp-geo-ap",
+          "name": "Big picture: the slope toward the sea",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A slope: dry top, rough middle, wet foot"
+            },
+            {
+              "k": "The one idea",
+              "v": "Rivers flow east; deltas feed rice; the coast takes cyclones; the west takes drought"
+            },
+            {
+              "k": "Formed",
+              "v": "2 June 2014; 28 districts since 31 December 2025"
+            },
+            {
+              "k": "Highest",
+              "v": "Arma Konda (Jindhagada), about 1,680 m"
+            }
+          ],
+          "hook": "Rivers East, Rice bowl; Anantapuramu = Arid",
+          "traps": [
+            "Somasila is on the Pennar, not the Krishna",
+            "Coast: 974 km old count, 1,053 km new count; Tamil Nadu now longer"
+          ]
+        },
+        {
+          "id": "ga-rivers",
+          "name": "Rivers and projects",
+          "tag": "Water",
+          "rows": [
+            {
+              "k": "Godavari",
+              "v": "Polavaram (National Project); Konaseema delta"
+            },
+            {
+              "k": "Krishna",
+              "v": "Nagarjuna Sagar, Srisailam; Handri-Neeva lift"
+            },
+            {
+              "k": "Pennar",
+              "v": "Somasila"
+            },
+            {
+              "k": "North",
+              "v": "Vamsadhara, Nagavali (shared with Odisha)"
+            },
+            {
+              "k": "Count",
+              "v": "About 40 rivers; 15 inter-state"
+            }
+          ]
+        },
+        {
+          "id": "ga-climate",
+          "name": "Climate and soils",
+          "tag": "Weather",
+          "rows": [
+            {
+              "k": "Driest",
+              "v": "Anantapuramu, about 550 mm; Scarce Rainfall Zone"
+            },
+            {
+              "k": "Zones",
+              "v": "Six agro-climatic zones"
+            },
+            {
+              "k": "NE monsoon",
+              "v": "Main rain for the south coast"
+            },
+            {
+              "k": "Soils",
+              "v": "Delta alluvial, black cotton (regur), red loamy and sandy"
+            },
+            {
+              "k": "Forest ISFR 2023",
+              "v": "Cover 30,084.96 sq km (18.46%); recorded 37,221.11 sq km (22.84%)"
+            }
+          ]
+        },
+        {
+          "id": "ga-cyclones",
+          "name": "Cyclones in order",
+          "tag": "Hazards",
+          "rows": [
+            {
+              "k": "1977",
+              "v": "Diviseema, Krishna delta, storm surge"
+            },
+            {
+              "k": "1996",
+              "v": "Konaseema, near Kakinada"
+            },
+            {
+              "k": "12 Oct 2014",
+              "v": "Hudhud, Visakhapatnam"
+            },
+            {
+              "k": "Oct 2018",
+              "v": "Titli, Srikakulam and Odisha border"
+            },
+            {
+              "k": "5 Dec 2023",
+              "v": "Michaung, near Bapatla"
+            },
+            {
+              "k": "28 Oct 2025",
+              "v": "Montha, near Narsapur"
+            }
+          ]
+        },
+        {
+          "id": "ga-minerals",
+          "name": "Minerals and mangroves",
+          "tag": "Resources",
+          "rows": [
+            {
+              "k": "Nickname",
+              "v": "Ratna Garbha"
+            },
+            {
+              "k": "Mangampeta",
+              "v": "Barytes"
+            },
+            {
+              "k": "Thummalapalli",
+              "v": "Uranium"
+            },
+            {
+              "k": "Chimakurthy",
+              "v": "Black granite"
+            },
+            {
+              "k": "Mangroves",
+              "v": "Second largest in India; Coringa"
+            }
+          ]
+        },
+        {
+          "id": "ga-protected",
+          "name": "Protected areas and wetlands",
+          "tag": "Wildlife",
+          "rows": [
+            {
+              "k": "Tiger Reserve",
+              "v": "Nagarjunasagar-Srisailam; Chenchu"
+            },
+            {
+              "k": "Biosphere Reserve",
+              "v": "Seshachalam; Red Sanders"
+            },
+            {
+              "k": "Elephant Reserve",
+              "v": "Rayala (Koundinya), Chittoor"
+            },
+            {
+              "k": "Ramsar",
+              "v": "Kolleru, freshwater"
+            },
+            {
+              "k": "Pulicat",
+              "v": "Brackish lagoon shared with Tamil Nadu"
+            }
+          ]
+        },
+        {
+          "id": "ga-coast",
+          "name": "Coast and ports",
+          "tag": "Sea",
+          "rows": [
+            {
+              "k": "Coast",
+              "v": "About 974 km old count; about 1,053 km new count"
+            },
+            {
+              "k": "Major port",
+              "v": "Visakhapatnam only"
+            },
+            {
+              "k": "Non-major",
+              "v": "Krishnapatnam, Gangavaram, Kakinada, Machilipatnam"
+            },
+            {
+              "k": "Fish",
+              "v": "National leader in fisheries and shrimp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
