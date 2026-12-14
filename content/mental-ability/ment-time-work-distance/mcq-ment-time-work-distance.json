@@ -1942,6 +1942,161 @@
         "start-here",
         "boats"
       ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-77",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "Two runners start together from the same point of a 900 m circular track and run in opposite directions at 3 m/s and 6 m/s. After how many seconds do they first meet?",
+      "options": [
+        "50 seconds",
+        "300 seconds",
+        "150 seconds",
+        "100 seconds"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-time-work-distance-note-start-here",
+      "explanation": "100 seconds is correct. In opposite directions the speeds add, so they close the 900 m track at 9 m/s and 900 / 9 = 100.\n\n**Why not the others**\n- 300 seconds — this uses the difference of speeds, which is for the same direction\n- 150 seconds — this uses a speed of 6 m/s only\n- 50 seconds — this halves the correct time\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Opposite direction | Track / sum of speeds |\n| Same direction | Track / difference of speeds |\n| Here | 900 / 9 = 100 s |\n\n*Source: Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes.*",
+      "source": "Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Circular track"
+      ],
+      "tags": [
+        "gap-fill",
+        "circular-track",
+        "relative-speed"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-78",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "Two runners start together from the same point of a circular track and run the same way. One takes 40 seconds for a lap and the other takes 60 seconds. After how many seconds will both be at the starting point together again?",
+      "options": [
+        "120 seconds",
+        "20 seconds",
+        "50 seconds",
+        "240 seconds"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-time-work-distance-note-start-here",
+      "explanation": "120 seconds is correct. They are together at the start after the LCM of the lap times, and the LCM of 40 and 60 is 120.\n\n**Why not the others**\n- 20 seconds — this is the HCF, not the LCM\n- 50 seconds — this is the average of the lap times\n- 240 seconds — this is a later meeting, not the first\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | LCM of the lap times |\n| LCM of 40 and 60 | 120 |\n| Laps | 3 and 2 |\n\n*Source: Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes.*",
+      "source": "Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "LCM of lap times"
+      ],
+      "tags": [
+        "gap-fill",
+        "circular-track",
+        "lcm"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-79",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "Pipes A and B can fill a tank in 20 minutes and 30 minutes respectively. Both are opened together, and after 6 minutes pipe A is closed. How long does the tank take to fill in all?",
+      "options": [
+        "21 minutes",
+        "18 minutes",
+        "24 minutes",
+        "27 minutes"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-time-work-distance-note-pipes-cistern",
+      "explanation": "21 minutes is correct. Together they fill 1/20 + 1/30 = 1/12 a minute, so 6 minutes fill half the tank. Pipe B fills the other half in 15 minutes, and 6 + 15 = 21.\n\n**Why not the others**\n- 18 minutes — this gives B only 12 minutes for the second half\n- 24 minutes — this gives B 18 minutes for the second half\n- 27 minutes — this gives B 21 minutes for the second half\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Together | 1/12 of the tank a minute |\n| After 6 minutes | Half full |\n| B alone for the rest | 15 minutes |\n\n*Source: Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes.*",
+      "source": "Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Pipe closed early"
+      ],
+      "tags": [
+        "gap-fill",
+        "pipes",
+        "rates"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-80",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "12 men can finish 1/4 of a piece of work in 10 days. All the men work at the same rate. How many more men must join so that the remaining work is finished in the next 15 days?",
+      "options": [
+        "24 men",
+        "8 men",
+        "36 men",
+        "12 men"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-time-work-distance-note-start-here",
+      "explanation": "12 men is correct. 12 men x 10 days = 120 man-days for 1/4 of the job, so the other 3/4 needs 360 man-days. In 15 days that needs 24 men, which is 12 more.\n\n**Why not the others**\n- 24 men — this is the total needed, not the extra men\n- 36 men — this adds the 24 men to the 12 already there\n- 8 men — this is not the result of the man-days sum\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| First part | 120 man-days for 1/4 |\n| Rest | 360 man-days |\n| Men needed | 24, so 12 more |\n\n*Source: Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes.*",
+      "source": "Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Men added midway"
+      ],
+      "tags": [
+        "gap-fill",
+        "man-days",
+        "part-work"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-81",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "A and B together can finish a work in 12 days. A alone can finish it in 20 days. In how many days can B alone finish it?",
+      "options": [
+        "30 days",
+        "8 days",
+        "32 days",
+        "15 days"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-time-work-distance-note-start-here",
+      "explanation": "30 days is correct. B's rate is the joint rate minus A's rate: 1/12 minus 1/20 = 1/30 of the work a day.\n\n**Why not the others**\n- 8 days — this subtracts the days, but rates subtract, not days\n- 32 days — this adds the days\n- 15 days — this is not the result of the rate subtraction\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Joint rate | 1/12 |\n| A rate | 1/20 |\n| B rate | 1/30 |\n\n*Source: Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes.*",
+      "source": "Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Missing worker rate"
+      ],
+      "tags": [
+        "gap-fill",
+        "work",
+        "rates"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "Consider the following statements about methods for work problems:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "If A leaves 5 days before the work ends, A works for 5 days more than the total time.",
+        "When two persons work together, the days they need is the sum of their separate days.",
+        "Adding the rates of A and B, B and C, and C and A and halving the sum gives the combined rate of A, B and C."
+      ],
+      "noteRef": "ment-time-work-distance-note-work-pipes-extras",
+      "explanation": "Only statement 3 is correct. If A leaves 5 days early, A works 5 days fewer than the total, not more. Rates add, not days: together two persons take 1 / (1/a + 1/b) days, which is less than either alone.\n\n**Why not the others**\n- 1 only — statement 1 is wrong; A works 5 days fewer\n- 2 and 3 only — statement 2 is wrong; rates add, not days\n- 1 and 3 only — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Leaves d days early | Works (total minus d) days |\n| Pair sums | Half the total of the three pair rates |\n| Together | Rates add, days do not |\n\n*Source: Standard time-work-distance methods; the topic notes.*\n",
+      "source": "Standard time-work-distance methods (relative speed on a circular track, LCM of lap times, rate equations for pipes and workers); every answer checked with exact fractions in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Work equations"
+      ],
+      "tags": [
+        "gap-fill",
+        "work",
+        "pair-sums"
+      ]
     }
   ]
 }

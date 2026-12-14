@@ -2072,6 +2072,160 @@
         "start-here",
         "calendar"
       ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "The state of Andhra Pradesh was formed on 1 November 1956. Which day of the week was that?",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Thursday"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "Thursday is correct. Counting odd days from a known date gives Thursday for 1 November 1956.\n\n**Why not the others**\n- Tuesday — this is two days early\n- Wednesday — this is one day early\n- Friday — this is one day late\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Event | Andhra Pradesh formed |\n| Date | 1 November 1956 |\n| Day | Thursday |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
+      "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
+      "verified": true,
+      "covers": [
+        "Andhra Pradesh date"
+      ],
+      "tags": [
+        "gap-fill",
+        "odd-days",
+        "ap-link"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "Consider the following statements about the days of the week of important dates:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "2 June 2014, the day Telangana was formed, was a Monday.",
+        "26 January 1950, the first Republic Day, was a Friday.",
+        "15 August 1948, the first anniversary of Independence, was a Sunday."
+      ],
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. 26 January 1950 was a Thursday, not a Friday.\n\n**Why not the others**\n- 1 and 2 only — statement 3 is correct and statement 2 is wrong\n- 2 and 3 only — statement 1 is correct and statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 2 June 2014 | Monday |\n| 15 August 1948 | Sunday, one leap day after Friday 1947 |\n| 26 January 1950 | Thursday |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
+      "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
+      "verified": true,
+      "covers": [
+        "Dates and days"
+      ],
+      "tags": [
+        "gap-fill",
+        "odd-days",
+        "dates"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "In a leap year, which pair of months begins on the same day of the week as January?",
+      "options": [
+        "March and November",
+        "February and August",
+        "April and July",
+        "September and December"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-clocks-calendars-ages-note-calendar-extras",
+      "explanation": "April and July is correct. In a leap year January, April and July start on the same weekday.\n\n**Why not the others**\n- February and August — these two match each other, not January\n- March and November — these two match each other, not January\n- September and December — these two match each other, not January\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Leap year | Jan, Apr, Jul |\n| Leap year | Feb and Aug |\n| Leap year | Mar and Nov |\n| Leap year | Sep and Dec |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
+      "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
+      "verified": true,
+      "covers": [
+        "Same-calendar months"
+      ],
+      "tags": [
+        "gap-fill",
+        "calendar",
+        "leap-year"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-85",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "At what time between 5 and 6 o'clock do the two hands of a clock first make an angle of 60 degrees?",
+      "options": [
+        "5:16 4/11",
+        "5:38 2/11",
+        "5:21 9/11",
+        "5:27 3/11"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "5:16 4/11 is correct. M = 2 x (30 x 5 minus 60) / 11 = 180 / 11 = 16 4/11 minutes past 5.\n\n**Why not the others**\n- 5:38 2/11 — this is the second time the angle is 60 degrees\n- 5:21 9/11 — this is not a time when the angle is 60 degrees\n- 5:27 3/11 — this is not a time when the angle is 60 degrees\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Formula | M = 2 x (30H minus A) / 11 for the first time |\n| First time | 5:16 4/11 |\n| Second time | 5:38 2/11 |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
+      "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
+      "verified": true,
+      "covers": [
+        "Hands at a given angle"
+      ],
+      "tags": [
+        "gap-fill",
+        "clock",
+        "angle"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-86",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "Through how many degrees does the second hand of a clock turn in 2 minutes 10 seconds?",
+      "options": [
+        "720 degrees",
+        "130 degrees",
+        "390 degrees",
+        "780 degrees"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "780 degrees is correct. The second hand turns 6 degrees every second, and 2 minutes 10 seconds is 130 seconds, so 130 x 6 = 780.\n\n**Why not the others**\n- 130 degrees — this is the number of seconds, not the angle\n- 390 degrees — this uses 3 degrees a second\n- 720 degrees — this is only the first 2 minutes\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Second hand | 6 degrees a second |\n| Time | 130 seconds |\n| Angle | 780 degrees |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
+      "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
+      "verified": true,
+      "covers": [
+        "Second hand"
+      ],
+      "tags": [
+        "gap-fill",
+        "clock",
+        "speeds"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-87",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "The sum of the present ages of a father and his son is 56 years. After how many years will the sum of their ages be 80 years?",
+      "options": [
+        "12 years",
+        "24 years",
+        "6 years",
+        "8 years"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "12 years is correct. Both get one year older each year, so the sum grows by 2 every year. The sum must rise by 24, so it takes 12 years.\n\n**Why not the others**\n- 24 years — this forgets that two people are ageing\n- 6 years — this divides by 4 instead of 2\n- 8 years — this divides by 3 instead of 2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum now | 56 |\n| Sum later | 80 |\n| Growth | 2 a year, so 24 / 2 = 12 years |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
+      "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
+      "verified": true,
+      "covers": [
+        "Sum of ages grows"
+      ],
+      "tags": [
+        "gap-fill",
+        "ages"
+      ]
     }
   ]
 }

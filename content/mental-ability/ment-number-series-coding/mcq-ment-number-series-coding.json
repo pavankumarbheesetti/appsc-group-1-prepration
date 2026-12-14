@@ -1933,6 +1933,156 @@
         "start-here",
         "coding"
       ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-76",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "In a certain code language MANGO is written as 4 and PINEAPPLE is written as 8. How is WATERMELON written in that code?",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "11"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "9 is correct. The code is the number of letters minus 1. MANGO has 5 letters and PINEAPPLE has 9, which give 4 and 8. WATERMELON has 10 letters, so the code is 9.\n\n**Why not the others**\n- 10 — this is the number of letters, without the minus 1\n- 8 — this is the code of PINEAPPLE\n- 11 — this adds 1 instead of subtracting\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| MANGO | 5 letters, code 4 |\n| PINEAPPLE | 9 letters, code 8 |\n| WATERMELON | 10 letters, code 9 |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
+      "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Count coding"
+      ],
+      "tags": [
+        "gap-fill",
+        "coding",
+        "count"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-77",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "In a certain code language MONKEY is written as YEKNOM. How is ELEPHANT written in that language?",
+      "options": [
+        "TNAPHELE",
+        "TNAHPEEL",
+        "ELEPHANT",
+        "TNAHPELE"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "TNAHPELE is correct. MONKEY becomes YEKNOM, which is the word written backwards, so ELEPHANT backwards is TNAHPELE.\n\n**Why not the others**\n- TNAHPEEL — the last two letters are in the wrong order\n- ELEPHANT — this leaves the word unchanged\n- TNAPHELE — the middle letters are in the wrong order\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| MONKEY | YEKNOM |\n| Rule | Write the word backwards |\n| ELEPHANT | TNAHPELE |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
+      "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Reverse coding"
+      ],
+      "tags": [
+        "gap-fill",
+        "coding",
+        "reverse"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-78",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "In a certain code language FIXED is written as XIFED. How is GAMBIT written in that language?",
+      "options": [
+        "TMGIBA",
+        "ABGIMT",
+        "TIMGBA",
+        "TMIGBA"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-series-coding-note-series-coding-extras",
+      "explanation": "TMIGBA is correct. The letters are arranged from Z towards A. FIXED gives X, I, F, E, D. GAMBIT gives T, M, I, G, B, A.\n\n**Why not the others**\n- ABGIMT — this arranges the letters from A towards Z\n- TIMGBA — M and I are in the wrong order\n- TMGIBA — I and G are in the wrong order\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| FIXED | X I F E D |\n| Rule | Letters in reverse alphabetical order |\n| GAMBIT | T M I G B A |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
+      "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Descending rearrangement"
+      ],
+      "tags": [
+        "gap-fill",
+        "coding",
+        "rearrangement"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-79",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "In a certain code, 2*4*9 is written as 41681. In the same code, how is 9*7*3 written?",
+      "options": [
+        "84199",
+        "81949",
+        "18499",
+        "81499"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "81499 is correct. Each digit is replaced by its square: 2 gives 4, 4 gives 16 and 9 gives 81. So 9 gives 81, 7 gives 49 and 3 gives 9, which join as 81499.\n\n**Why not the others**\n- 81949 — the squares of 7 and 3 are swapped\n- 18499 — the digits of 81 are reversed\n- 84199 — the squares are in the wrong order\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 2, 4, 9 | 4, 16, 81 |\n| 9, 7, 3 | 81, 49, 9 |\n| Joined | 81499 |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
+      "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Digit-square coding"
+      ],
+      "tags": [
+        "gap-fill",
+        "coding",
+        "squares"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-80",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "What is the unit digit of 2 raised to the power 23 (that is, 2^23)?",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "6"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "8 is correct. The unit digits of the powers of 2 repeat as 2, 4, 8, 6 every four powers. 23 leaves a remainder of 3 on division by 4, so the unit digit is the 3rd one, which is 8.\n\n**Why not the others**\n- 2 — this is the 1st in the cycle, for a remainder of 1\n- 4 — this is the 2nd in the cycle, for a remainder of 2\n- 6 — this is the 4th in the cycle, for a remainder of 0\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Cycle of 2 | 2, 4, 8, 6 |\n| 23 divided by 4 | Remainder 3 |\n| Unit digit | 8 |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
+      "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Unit-digit cycle"
+      ],
+      "tags": [
+        "gap-fill",
+        "unit-digit",
+        "cycle"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-81",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "The Hardy-Ramanujan taxi number is the smallest number that can be written as the sum of two positive cubes in two different ways. What is this number?",
+      "options": [
+        "1729",
+        "4104",
+        "1092",
+        "2197"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "1729 is correct. It equals 1 cubed + 12 cubed and also 9 cubed + 10 cubed.\n\n**Why not the others**\n- 4104 — this is the next such number, 2 cubed + 16 cubed and 9 cubed + 15 cubed\n- 1092 — this is not a sum of two cubes in two ways\n- 2197 — this is 13 cubed, a single cube\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 1729 | 1 cubed + 12 cubed |\n| 1729 | 9 cubed + 10 cubed |\n| Next | 4104 |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
+      "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "1729"
+      ],
+      "tags": [
+        "gap-fill",
+        "ramanujan",
+        "cubes"
+      ]
     }
   ]
 }

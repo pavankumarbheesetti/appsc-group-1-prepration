@@ -1477,6 +1477,160 @@
         "start-here",
         "ranking"
       ]
+    },
+    {
+      "id": "ment-relationships-mcq-56",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "Early in the morning Ravi stands facing his own shadow. If he then turns to his right, which direction does he face?",
+      "options": [
+        "East",
+        "South",
+        "North",
+        "West"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "North is correct. The morning sun is in the east, so the shadow falls west and Ravi faces west. A right turn is clockwise, and from west the next direction is north.\n\n**Why not the others**\n- South — this is a left turn from west\n- East — this is the direction of the sun, behind him\n- West — this is the direction he faced before turning\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Morning shadow | West |\n| Right turn | Clockwise |\n| West then right | North |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
+      "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Shadow direction"
+      ],
+      "tags": [
+        "gap-fill",
+        "direction",
+        "shadow"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-57",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "Facing north, Rani turns right, then turns right again, and then turns left. Which direction is she facing now?",
+      "options": [
+        "South",
+        "West",
+        "East",
+        "North"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "East is correct. Two right turns from north give south. A left turn from south gives east.\n\n**Why not the others**\n- West — this would need a right turn from south\n- South — this is the direction after two right turns only\n- North — this is the starting direction\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Right turns | North, East, South |\n| Left turn | South to East |\n| Final | East |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
+      "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Turn sequences"
+      ],
+      "tags": [
+        "gap-fill",
+        "direction"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-58",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "A man walks 8 km east, turns left and walks 15 km. How far is he from his starting point?",
+      "options": [
+        "17 km",
+        "23 km",
+        "7 km",
+        "12 km"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "17 km is correct. East then left is north, a right angle, so the distance is the hypotenuse. 8 squared plus 15 squared is 289, and its root is 17.\n\n**Why not the others**\n- 23 km — this adds the two legs, which is the length of the walk\n- 7 km — this subtracts the two legs\n- 12 km — this is not a distance in the 8-15-17 triple\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Legs | 8 km and 15 km at a right angle |\n| Triple | 8, 15, 17 |\n| Walk length | 23 km |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
+      "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Displacement"
+      ],
+      "tags": [
+        "gap-fill",
+        "direction",
+        "pythagoras"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-59",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "Consider the following statements about arrangements and seating:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "Five people can be seated in a line in 120 different ways.",
+        "In a circle of 12 people facing the centre, the person opposite No. 3 is No. 6.",
+        "Five people can be seated around a circle in 24 different ways when rotations are counted as the same."
+      ],
+      "noteRef": "ment-relationships-note-seating-ranking",
+      "explanation": "Statements 1 and 3 are correct. In a circle of 12 the opposite person is 12 / 2 = 6 places away, so the person opposite No. 3 is No. 9.\n\n**Why not the others**\n- 1 and 2 only — statement 3 is correct and statement 2 is wrong\n- 2 and 3 only — statement 1 is correct and statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Line of n | n! ways, so 5! = 120 |\n| Circle of n | (n - 1)! ways, so 4! = 24 |\n| Opposite in 12 | No. 3 faces No. 9 |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
+      "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Arrangement counts"
+      ],
+      "tags": [
+        "gap-fill",
+        "seating",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-60",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "Ravi's father has only one brother. How is the wife of that brother related to Ravi?",
+      "options": [
+        "A grandmother",
+        "An aunt",
+        "A sister-in-law",
+        "A cousin"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "An aunt is correct. An aunt is a parent's sister or the wife of a parent's brother.\n\n**Why not the others**\n- A cousin — a cousin is the child of an uncle or aunt\n- A sister-in-law — a sister-in-law is a spouse's sister or a brother's wife\n- A grandmother — a grandmother is a parent's mother\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Father's brother | Paternal uncle |\n| His wife | Aunt |\n| Their child | Cousin |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
+      "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "Aunt by marriage"
+      ],
+      "tags": [
+        "gap-fill",
+        "relations",
+        "family"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-61",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "A is the brother of B's mother. How is A related to B's father?",
+      "options": [
+        "Son-in-law",
+        "Maternal uncle",
+        "Father-in-law",
+        "Brother-in-law"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "Brother-in-law is correct. B's mother is the wife of B's father, so A is the brother of his wife, which is a brother-in-law.\n\n**Why not the others**\n- Maternal uncle — this is how A is related to B, not to B's father\n- Father-in-law — a father-in-law is a spouse's father\n- Son-in-law — a son-in-law is a daughter's husband\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| A to B | Maternal uncle |\n| A to B's father | Brother-in-law |\n| Rule | Spouse's brother is a brother-in-law |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
+      "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
+      "verified": true,
+      "covers": [
+        "In-law direction"
+      ],
+      "tags": [
+        "gap-fill",
+        "relations",
+        "in-laws"
+      ]
     }
   ]
 }
