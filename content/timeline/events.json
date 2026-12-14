@@ -19905,7 +19905,9 @@
         "sci-space-defence-mcq-1",
         "sci-space-defence-mcq-4",
         "sci-space-defence-mcq-5",
-        "sci-space-defence-mcq-13"
+        "sci-space-defence-mcq-13",
+        "geo-earth-solar-system-mcq-75",
+        "geo-earth-solar-system-mcq-78"
       ],
       "apSpecific": false,
       "importance": 3,
@@ -19913,7 +19915,10 @@
       "yearHook": "Landed 23 August 2023, 6:04 pm — now \"National Space Day\".",
       "before": "Chandrayaan-2's lander **Vikram** crashed (September 2019).",
       "after": "India became the fourth country to land on the Moon and the first near its south pole; the landing site is \"**Shiv Shakti Point**\". The rover **Pragyan** found sulphur.",
-      "today": "Chandrayaan-4 (sample return) and a joint mission with Japan are planned."
+      "today": "Chandrayaan-4 (sample return) and a joint mission with Japan are planned.",
+      "noteIds": [
+        "geo-earth-solar-system-note-start-here"
+      ]
     },
     {
       "id": "tl-g20-delhi",
@@ -21121,6 +21126,51 @@
       ],
       "noteIds": [
         "econ-human-sustainable-development-note-start-here"
+      ]
+    },
+    {
+      "id": "tl-geo-wegener-1912",
+      "title": "Wegener presents Continental Drift",
+      "date": {
+        "year": 1912,
+        "month": 1,
+        "day": 6
+      },
+      "era": "freedom-struggle",
+      "lane": "world",
+      "kind": "discovery",
+      "summary": "On 6 January 1912 the German scientist Alfred Wegener told the Geological Association in Frankfurt that the continents had once been joined and had drifted apart.",
+      "detail": "Wegener pointed to matching coastlines, the same fossils (Glossopteris, Mesosaurus) on far-apart continents and matching rocks. He named the single supercontinent Pangaea. Other scientists rejected the idea because he could not explain what force moved the continents. In the 1960s Harry Hess's sea-floor spreading and paleomagnetic stripes supplied the missing proof, and the idea returned as plate tectonics.",
+      "subtopicIds": [
+        "geo-landforms-structure"
+      ],
+      "apSpecific": false,
+      "importance": 2,
+      "source": "Scientific American and APS News (6 January 1912); NCERT Class 11 Fundamentals of Physical Geography",
+      "causes": [
+        "Coastlines and fossils on different continents matched."
+      ],
+      "outcomes": [
+        "Plate tectonics (1960s) explains earthquakes, volcanoes and mountains."
+      ],
+      "facts": [
+        "Presented 6 January 1912 at Frankfurt.",
+        "Single land mass: Pangaea, split into Laurasia and Gondwanaland.",
+        "Revived by Harry Hess's sea-floor spreading in the 1960s."
+      ],
+      "yearHook": "1912: Wegener's drift; the 1960s: Hess's spreading makes it plate tectonics.",
+      "before": "Mountains and oceans were thought to be fixed, with continents sinking or rising in place.",
+      "after": "The Himalaya is explained as India's plate pushing into Eurasia, and the Deccan Traps as a hot-spot flood of lava.",
+      "today": "India lies on a plate moving north by a few centimetres a year, so the Himalaya keep rising and earthquakes continue.",
+      "relatedMcqIds": [
+        "geo-landforms-structure-mcq-76",
+        "geo-landforms-structure-mcq-77",
+        "geo-landforms-structure-mcq-78",
+        "geo-landforms-structure-mcq-79",
+        "geo-landforms-structure-mcq-80"
+      ],
+      "noteIds": [
+        "geo-landforms-structure-note-start-here"
       ]
     }
   ],

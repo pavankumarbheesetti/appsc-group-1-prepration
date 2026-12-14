@@ -1,0 +1,493 @@
+{
+  "kind": "sheets",
+  "version": "1",
+  "sheets": [
+    {
+      "id": "geo-earth",
+      "part": "Geography",
+      "title": "Earth and the solar system",
+      "order": 1,
+      "intro": "A lamp and a ball: spin, tilt, seasons, longitude and eclipses.",
+      "keys": [
+        {
+          "id": "bp-geo-earth",
+          "name": "Big picture: the lamp and the ball",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A tilted ball spinning while circling a lamp"
+            },
+            {
+              "k": "The one idea",
+              "v": "Seasons come from the 23½° tilt, not from distance"
+            },
+            {
+              "k": "Clock",
+              "v": "15° of longitude is 1 hour; IST is 82½°E"
+            },
+            {
+              "k": "Latest",
+              "v": "Chandrayaan-3 landed on 23 August 2023"
+            }
+          ],
+          "hook": "Spin = day; circle + tilt = season; 15° = 1 hour",
+          "traps": [
+            "Aphelion is in July, so distance cannot cause summer",
+            "Solar eclipse needs a new moon; lunar eclipse needs a full moon"
+          ]
+        },
+        {
+          "id": "ge-origin",
+          "name": "Origin and planets",
+          "tag": "Solar system",
+          "rows": [
+            {
+              "k": "Nebular Hypothesis",
+              "v": "Kant; revised by Laplace, 1796"
+            },
+            {
+              "k": "Planetesimal",
+              "v": "Chamberlin and Moulton, 1900"
+            },
+            {
+              "k": "Age",
+              "v": "About 4.6 billion years"
+            },
+            {
+              "k": "Terrestrial",
+              "v": "Mercury, Venus, Earth, Mars"
+            },
+            {
+              "k": "Jovian",
+              "v": "Jupiter, Saturn, Uranus, Neptune"
+            },
+            {
+              "k": "IAU 2006",
+              "v": "Pluto is a dwarf planet"
+            }
+          ]
+        },
+        {
+          "id": "ge-motion",
+          "name": "Motions and seasons",
+          "tag": "Earth",
+          "rows": [
+            {
+              "k": "Rotation",
+              "v": "West to east; 23 h 56 min 4 s"
+            },
+            {
+              "k": "Revolution",
+              "v": "365¼ days"
+            },
+            {
+              "k": "Tilt",
+              "v": "23½° from vertical"
+            },
+            {
+              "k": "Perihelion",
+              "v": "Early January, about 147 million km"
+            },
+            {
+              "k": "Aphelion",
+              "v": "Early July, about 152 million km"
+            },
+            {
+              "k": "Solstices",
+              "v": "21 June and 22 December"
+            },
+            {
+              "k": "Equinoxes",
+              "v": "21 March and 23 September"
+            }
+          ]
+        },
+        {
+          "id": "ge-grid",
+          "name": "Grid and time",
+          "tag": "Time",
+          "rows": [
+            {
+              "k": "1 hour",
+              "v": "15° of longitude"
+            },
+            {
+              "k": "1 degree",
+              "v": "4 minutes"
+            },
+            {
+              "k": "Prime Meridian",
+              "v": "Greenwich, fixed 1884"
+            },
+            {
+              "k": "Date Line",
+              "v": "Near 180°"
+            },
+            {
+              "k": "IST",
+              "v": "82½°E; GMT + 5:30"
+            },
+            {
+              "k": "Tropic of Cancer",
+              "v": "23½°N"
+            }
+          ]
+        },
+        {
+          "id": "ge-moon",
+          "name": "Moon and eclipses",
+          "tag": "Moon",
+          "rows": [
+            {
+              "k": "Distance",
+              "v": "About 384,400 km"
+            },
+            {
+              "k": "Solar eclipse",
+              "v": "New moon"
+            },
+            {
+              "k": "Lunar eclipse",
+              "v": "Full moon"
+            },
+            {
+              "k": "Why not monthly",
+              "v": "Moon's orbit tilted about 5°"
+            },
+            {
+              "k": "Chandrayaan-2",
+              "v": "Launched 22 July 2019"
+            },
+            {
+              "k": "Chandrayaan-3",
+              "v": "Launched 14 July 2023; landed 23 August 2023"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-landforms",
+      "part": "Geography",
+      "title": "Earth's structure, plates and landforms",
+      "order": 2,
+      "intro": "A boiled egg with a cracked shell: layers, waves, plates, volcanoes, rocks and the forces that carve land.",
+      "keys": [
+        {
+          "id": "bp-geo-land",
+          "name": "Big picture: the cracked egg",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "A boiled egg: shell, white, yolk, with the shell cracked into drifting plates"
+            },
+            {
+              "k": "The one idea",
+              "v": "Plate edges make quakes, volcanoes and mountains"
+            },
+            {
+              "k": "How we know",
+              "v": "Earthquake waves, like an X-ray"
+            },
+            {
+              "k": "Wearing down",
+              "v": "River, ice, wind and sea"
+            }
+          ],
+          "hook": "1912; Moho and Gutenberg; 32 times",
+          "traps": [
+            "S waves stop in liquid; P waves do not",
+            "Barren Island is active; Narcondam is dormant"
+          ]
+        },
+        {
+          "id": "gl-layers",
+          "name": "Layers",
+          "tag": "Interior",
+          "rows": [
+            {
+              "k": "Crust",
+              "v": "Oceanic about 5 km (basalt); continental about 30 km (granite)"
+            },
+            {
+              "k": "Mantle",
+              "v": "To about 2,900 km"
+            },
+            {
+              "k": "Core",
+              "v": "NiFe; outer liquid, inner solid"
+            },
+            {
+              "k": "Moho",
+              "v": "Crust and mantle"
+            },
+            {
+              "k": "Gutenberg",
+              "v": "Mantle and core"
+            },
+            {
+              "k": "Lehmann",
+              "v": "Outer and inner core"
+            }
+          ]
+        },
+        {
+          "id": "gl-quake",
+          "name": "Earthquakes",
+          "tag": "Quakes",
+          "rows": [
+            {
+              "k": "Focus",
+              "v": "Where the quake starts"
+            },
+            {
+              "k": "Epicentre",
+              "v": "Surface point above the focus"
+            },
+            {
+              "k": "P waves",
+              "v": "Fastest; pass through all media"
+            },
+            {
+              "k": "S waves",
+              "v": "Stop in liquids"
+            },
+            {
+              "k": "Richter",
+              "v": "One step is about 32 times energy"
+            },
+            {
+              "k": "Mercalli",
+              "v": "Measures effects"
+            },
+            {
+              "k": "India",
+              "v": "Zone V: Himalaya, North-East, Kutch, Andaman"
+            }
+          ]
+        },
+        {
+          "id": "gl-plates",
+          "name": "Drift and plates",
+          "tag": "Plates",
+          "rows": [
+            {
+              "k": "Wegener",
+              "v": "6 January 1912; Pangaea"
+            },
+            {
+              "k": "Parts",
+              "v": "Laurasia and Gondwanaland"
+            },
+            {
+              "k": "Evidence",
+              "v": "Coastlines; Glossopteris; Mesosaurus"
+            },
+            {
+              "k": "Hess",
+              "v": "Sea-floor spreading, 1960s"
+            },
+            {
+              "k": "Proof",
+              "v": "Paleomagnetic stripes"
+            },
+            {
+              "k": "Major plates",
+              "v": "Seven"
+            }
+          ]
+        },
+        {
+          "id": "gl-rocks",
+          "name": "Volcanoes and rocks",
+          "tag": "Rocks",
+          "rows": [
+            {
+              "k": "Shield",
+              "v": "Fluid basalt; Mauna Loa"
+            },
+            {
+              "k": "Composite",
+              "v": "Thick lava; Fuji, Vesuvius"
+            },
+            {
+              "k": "Caldera",
+              "v": "Most explosive; Yellowstone"
+            },
+            {
+              "k": "Barren Island",
+              "v": "India's only active volcano"
+            },
+            {
+              "k": "Deccan Traps",
+              "v": "Flood basalt"
+            },
+            {
+              "k": "Gondwana rocks",
+              "v": "About 98% of India's coal"
+            },
+            {
+              "k": "Dharwar",
+              "v": "Oldest rocks; iron, manganese, gold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-atmosphere",
+      "part": "Geography",
+      "title": "Atmosphere, winds, monsoon and cyclones",
+      "order": 3,
+      "intro": "A stove under a pot: uneven heating makes pressure, wind, monsoon and cyclones.",
+      "keys": [
+        {
+          "id": "bp-geo-atmo",
+          "name": "Big picture: the stove and the pot",
+          "tag": "Start here",
+          "rows": [
+            {
+              "k": "Think of it as",
+              "v": "Warm air rises, cool air sinks, wind fills the gap"
+            },
+            {
+              "k": "The one idea",
+              "v": "Uneven heating makes every weather event"
+            },
+            {
+              "k": "India",
+              "v": "SW monsoon June to September; NE monsoon October to December"
+            },
+            {
+              "k": "AP",
+              "v": "Diviseema 1977; Hudhud 2014"
+            }
+          ],
+          "hook": "78-21-0.93; 35 out, 65 in; 27°C",
+          "traps": [
+            "Ozone is in the stratosphere, weather in the troposphere",
+            "NE monsoon, not SW, rains coastal AP"
+          ]
+        },
+        {
+          "id": "ga-air",
+          "name": "Air and layers",
+          "tag": "Atmosphere",
+          "rows": [
+            {
+              "k": "Nitrogen",
+              "v": "About 78%"
+            },
+            {
+              "k": "Oxygen",
+              "v": "About 21%"
+            },
+            {
+              "k": "Argon",
+              "v": "0.93%"
+            },
+            {
+              "k": "Troposphere",
+              "v": "All weather; 6.5°C per 1,000 m"
+            },
+            {
+              "k": "Stratosphere",
+              "v": "Ozone layer, about 15 to 30 km"
+            }
+          ]
+        },
+        {
+          "id": "ga-heat",
+          "name": "Heat budget",
+          "tag": "Heat",
+          "rows": [
+            {
+              "k": "Incoming",
+              "v": "100 units"
+            },
+            {
+              "k": "Reflected (albedo)",
+              "v": "35"
+            },
+            {
+              "k": "Absorbed",
+              "v": "65: 14 air, 51 ground"
+            },
+            {
+              "k": "Heated from",
+              "v": "Below, by the ground"
+            }
+          ]
+        },
+        {
+          "id": "ga-wind",
+          "name": "Pressure and winds",
+          "tag": "Winds",
+          "rows": [
+            {
+              "k": "Thermal belts",
+              "v": "Equatorial low; polar high"
+            },
+            {
+              "k": "Dynamic belts",
+              "v": "Subtropical high; subpolar low"
+            },
+            {
+              "k": "Coriolis effect",
+              "v": "Bends wind"
+            },
+            {
+              "k": "Sea breeze",
+              "v": "By day"
+            },
+            {
+              "k": "Loo",
+              "v": "Hot wind, May to June"
+            },
+            {
+              "k": "Foehn and Chinook",
+              "v": "Warm snow-melting winds"
+            }
+          ]
+        },
+        {
+          "id": "ga-monsoon",
+          "name": "Monsoon and cyclones",
+          "tag": "Monsoon",
+          "rows": [
+            {
+              "k": "SW monsoon",
+              "v": "June to September; Kerala about 1 June"
+            },
+            {
+              "k": "NE monsoon",
+              "v": "October to December; coastal AP and Tamil Nadu"
+            },
+            {
+              "k": "Cyclone needs",
+              "v": "Sea above 27°C and the Coriolis effect"
+            },
+            {
+              "k": "Eye",
+              "v": "Calm; eye wall is violent"
+            },
+            {
+              "k": "Naming",
+              "v": "IMD, 13-country list, since 2004"
+            },
+            {
+              "k": "Diviseema",
+              "v": "19 November 1977; Krishna district"
+            },
+            {
+              "k": "Köppen",
+              "v": "1918; India is Am"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
