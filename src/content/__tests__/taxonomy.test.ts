@@ -87,7 +87,7 @@ describe('taxonomy loader', () => {
     // incl. an added chronology item from the review pipeline).
     // +13 MCQs closing the Stone Age fact universe (content/facts, 2026-10-17).
     // +8 Start Here and +6 gap-fill MCQs (2026-12-15).
-    expect(stone?.mcqs).toHaveLength(74);
+    expect(stone?.mcqs).toHaveLength(75);
     expect(stone?.notes).toHaveLength(17);
     expect(stone?.mains).toHaveLength(3);
     // Batch-1 rollout: the subtopic now declares an examPoints checklist that its
