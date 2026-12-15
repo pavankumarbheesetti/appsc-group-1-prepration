@@ -2411,6 +2411,78 @@
         "gap-fill",
         "averages"
       ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "A bus in Andhra Pradesh runs from Vijayawada to Visakhapatnam at 60 km/h and returns by the same road at 40 km/h. What is its average speed for the whole round trip?",
+      "options": [
+        "48 km/h",
+        "50 km/h",
+        "52 km/h",
+        "45 km/h"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-ratio-proportion-averages-note-start-here",
+      "explanation": "48 km/h is correct. The distance is the same each way, so the average speed is 2xy / (x + y) = 2 x 60 x 40 / 100 = 48 km/h. The plain average of 60 and 40 would be wrong because the bus spends more time at the slower speed.\n\n**Why not the others**\n- 50 km/h — this is the plain average of 60 and 40\n- 52 km/h — this is not what total distance over total time gives\n- 45 km/h — this is not what total distance over total time gives\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Same distance each way | Average speed = 2xy / (x + y) |\n| Same time at each speed | Average speed = (x + y) / 2 |\n| Here | 2 x 60 x 40 / 100 = 48 km/h |\n\n*Source: Standard average-speed, ratio and mixture methods; every answer checked by calculation.*",
+      "source": "Standard average-speed, ratio and mixture methods; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Average speed for equal distances"
+      ],
+      "tags": [
+        "gap-fill",
+        "average"
+      ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-97",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "Two numbers are in the ratio 7 : 4 and they differ by 27. What is the larger number?",
+      "options": [
+        "54",
+        "72",
+        "84",
+        "63"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-ratio-proportion-averages-note-start-here",
+      "explanation": "63 is correct. The difference of the ratio parts is 7 - 4 = 3 parts, and 3 parts are worth 27, so one part is 9. The larger number is 7 x 9 = 63 and the smaller is 4 x 9 = 36.\n\n**Why not the others**\n- 54 — this is 6 parts, not 7\n- 72 — this is 8 parts, not 7\n- 84 — this does not match 3 parts worth 27\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Numbers in ratio a : b | One part = difference / (difference of the ratio parts), and each number is its ratio part times one part |\n| Here | One part = 27 / 3 = 9 |\n| Numbers | 63 and 36 |\n\n*Source: Standard average-speed, ratio and mixture methods; every answer checked by calculation.*",
+      "source": "Standard average-speed, ratio and mixture methods; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Numbers from ratio and difference"
+      ],
+      "tags": [
+        "gap-fill",
+        "ratio"
+      ]
+    },
+    {
+      "id": "ment-ratio-proportion-averages-mcq-98",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-ratio-proportion-averages",
+      "question": "A milk seller in Andhra Pradesh has 64 litres of pure milk. He takes out 16 litres, adds 16 litres of water, and then repeats this step once more. How much pure milk is left in the vessel?",
+      "options": [
+        "40 litres",
+        "32 litres",
+        "48 litres",
+        "36 litres"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-ratio-proportion-averages-note-start-here",
+      "explanation": "36 litres is correct. Each step keeps 1 - 16 / 64 = 3/4 of the milk. After two steps the milk left is 64 x (3/4) x (3/4) = 36 litres.\n\n**Why not the others**\n- 40 litres — this does not follow from keeping 3/4 of the milk twice\n- 48 litres — this is the milk left after only one step\n- 32 litres — this removes 16 litres of pure milk twice, but the second draw contains some water\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Fraction kept each step | 1 - removed / total = 3/4 |\n| After n steps | Milk left = V x (1 - r / V) to the power n |\n| Here | 64 x 3/4 x 3/4 = 36 litres |\n\n*Source: Standard average-speed, ratio and mixture methods; every answer checked by calculation.*",
+      "source": "Standard average-speed, ratio and mixture methods; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Repeated replacement with water"
+      ],
+      "tags": [
+        "gap-fill",
+        "mixture"
+      ]
     }
   ]
 }

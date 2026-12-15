@@ -784,7 +784,7 @@
       ],
       "answerIndex": 3,
       "covers": [
-        "Scientific (standard) notation — a × 10^n form & products"
+        "Scientific (standard) notation — a × 10^{n} form & products"
       ],
       "explanation": "Multiply the front numbers and add the powers: 3.0 × 4.0 = 12 and 10^{8} × 10^{-3} = 10^{5}, giving 12 × 10^{5}. Renormalise so the front number is below 10: 12 = 1.2 × 10^{1}, so 12 × 10^{5} = 1.2 × 10^{6}. Check by ordinary numbers: 300,000,000 × 0.004 = 1,200,000 = 1.2 × 10^{6}.\n\n**Why not the others**\n- 12 × 10^{5} — the same value but not standard form, since the front number must be between 1 and 10.\n- 1.2 × 10^{5} — drops the extra power of ten gained when 12 is renormalised to 1.2 × 10^{1}.\n- 1.2 × 10^{-6} — subtracts the powers (and mishandles the sign) instead of adding them.\n\n**Key facts**\n- To multiply, multiply the front numbers and add the powers, then renormalise so the front number is between 1 and 10.\n- 3.0 × 4.0 = 12; 10^{8} × 10^{-3} = 10^{5}; 12 × 10^{5} = 1.2 × 10^{6}.\n\n*Source: NCERT mathematics — exponents & scientific notation (concept).*",
       "source": "NCERT mathematics — exponents & scientific notation (concept)",
@@ -2230,7 +2230,7 @@
       "source": "local APPSC Quantitative Reasoning PDF — Scientific Notation",
       "verified": true,
       "covers": [
-        "Scientific (standard) notation — a × 10^n form & products"
+        "Scientific (standard) notation — a × 10^{n} form & products"
       ],
       "tags": [
         "number-system",
@@ -2254,7 +2254,7 @@
       "source": "local APPSC Quantitative Reasoning PDF — Scientific Notation",
       "verified": true,
       "covers": [
-        "Scientific (standard) notation — a × 10^n form & products"
+        "Scientific (standard) notation — a × 10^{n} form & products"
       ],
       "tags": [
         "number-system",
@@ -3832,7 +3832,7 @@
       ],
       "answerIndex": 0,
       "noteRef": "ment-number-system-note-start-here",
-      "explanation": "5,832 is correct. The number 18 = 2 x 3^2 has T = 2 x 3 = 6 factors. The product of all factors is N^(T/2) = 18^3 = 5,832.\n\n**Why not the others**\n- 324 — this is 18 squared\n- 1,944 — this is 18 x 108, not 18 cubed\n- 10,368 — this is not a power of 18\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Factors of 18 | 1, 2, 3, 6, 9, 18 |\n| Count T | 6 |\n| Product | 18 cubed = 5,832 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "explanation": "5,832 is correct. The number 18 = 2 x 3^{2} has T = 2 x 3 = 6 factors. The product of all factors is N^{(T/2)} = 18^{3} = 5,832.\n\n**Why not the others**\n- 324 — this is 18 squared\n- 1,944 — this is 18 x 108, not 18 cubed\n- 10,368 — this is not a power of 18\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Factors of 18 | 1, 2, 3, 6, 9, 18 |\n| Count T | 6 |\n| Product | 18 cubed = 5,832 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
       "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
       "verified": true,
       "covers": [
@@ -3856,7 +3856,7 @@
       ],
       "answerIndex": 3,
       "noteRef": "ment-number-system-note-start-here",
-      "explanation": "6 is correct. Write 1,728 = 2^6 x 3^3. The count is (6/3 + 1)(3/3 + 1) = 3 x 2 = 6. They are 1, 8, 27, 64, 216 and 1,728.\n\n**Why not the others**\n- 4 — this counts only 1, 8, 27 and 216\n- 5 — this misses 1,728 or 64\n- 8 — this counts every factor of 3^3 x 2^3, not of 2^6 x 3^3\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Prime form | 2^6 x 3^3 |\n| Rule | (floor(a/3) + 1)(floor(b/3) + 1) |\n| Count | 3 x 2 = 6 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "explanation": "6 is correct. Write 1,728 = 2^{6} x 3^{3}. The count is (6/3 + 1)(3/3 + 1) = 3 x 2 = 6. They are 1, 8, 27, 64, 216 and 1,728.\n\n**Why not the others**\n- 4 — this counts only 1, 8, 27 and 216\n- 5 — this misses 1,728 or 64\n- 8 — this counts every factor of 3^{3} x 2^{3}, not of 2^{6} x 3^{3}\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Prime form | 2^{6} x 3^{3} |\n| Rule | (floor(a/3) + 1)(floor(b/3) + 1) |\n| Count | 3 x 2 = 6 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
       "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
       "verified": true,
       "covers": [
@@ -3880,7 +3880,7 @@
       ],
       "answerIndex": 3,
       "noteRef": "ment-number-system-note-start-here",
-      "explanation": "2,024 is correct. It ends in 4, which a square may end in, but its digital root is 2 + 0 + 2 + 4 = 8. The digital root of a perfect square is only 1, 4, 7 or 9. In fact 44^2 = 1,936 and 45^2 = 2,025, so 2,024 lies between two squares.\n\n**Why not the others**\n- 1,089 — digital root 9, and it is 33 squared\n- 2,025 — digital root 9, and it is 45 squared\n- 4,096 — digital root 1, and it is 64 squared\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 1,089 | root 9, 33 squared |\n| 2,024 | root 8, not a square |\n| 2,025 | root 9, 45 squared |\n| 4,096 | root 1, 64 squared |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "explanation": "2,024 is correct. It ends in 4, which a square may end in, but its digital root is 2 + 0 + 2 + 4 = 8. The digital root of a perfect square is only 1, 4, 7 or 9. In fact 44^{2} = 1,936 and 45^{2} = 2,025, so 2,024 lies between two squares.\n\n**Why not the others**\n- 1,089 — digital root 9, and it is 33 squared\n- 2,025 — digital root 9, and it is 45 squared\n- 4,096 — digital root 1, and it is 64 squared\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 1,089 | root 9, 33 squared |\n| 2,024 | root 8, not a square |\n| 2,025 | root 9, 45 squared |\n| 4,096 | root 1, 64 squared |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
       "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
       "verified": true,
       "covers": [
@@ -3948,7 +3948,7 @@
       "id": "ment-number-system-mcq-155",
       "subjectCode": "MENT",
       "subtopicId": "ment-number-system",
-      "question": "What is the remainder when 18^21 is divided by 19?",
+      "question": "What is the remainder when 18^{21} is divided by 19?",
       "options": [
         "18",
         "2",
@@ -3957,7 +3957,7 @@
       ],
       "answerIndex": 0,
       "noteRef": "ment-number-system-note-start-here",
-      "explanation": "18 is correct. Since 18 = 19 - 1, it behaves as -1 when divided by 19. So 18^21 behaves as (-1)^21 = -1. Add the divisor back: -1 + 19 = 18.\n\n**Why not the others**\n- 1 — this would be the answer for an even power\n- 2 — this has no basis in the remainder rule\n- 17 — this subtracts the divisor instead of adding it back\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Trick | Use the negative remainder -1 |\n| Power | (-1) to an odd power is -1 |\n| Remainder | -1 + 19 = 18 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
+      "explanation": "18 is correct. Since 18 = 19 - 1, it behaves as -1 when divided by 19. So 18^{21} behaves as (-1)^21 = -1. Add the divisor back: -1 + 19 = 18.\n\n**Why not the others**\n- 1 — this would be the answer for an even power\n- 2 — this has no basis in the remainder rule\n- 17 — this subtracts the divisor instead of adding it back\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Trick | Use the negative remainder -1 |\n| Power | (-1) to an odd power is -1 |\n| Remainder | -1 + 19 = 18 |\n\n*Source: Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation.*",
       "source": "Standard number-system methods (factors, divisibility, remainders, digital root); the Group 1 past-paper map; every answer checked by calculation",
       "verified": true,
       "covers": [
@@ -3966,6 +3966,131 @@
       "tags": [
         "gap-fill",
         "remainders"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-156",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Which of the following numbers is a perfect number, meaning it equals the sum of all its factors other than itself?",
+      "options": [
+        "28",
+        "24",
+        "30",
+        "12"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "28 is correct. The factors of 28 other than 28 itself are 1, 2, 4, 7 and 14, and their sum is 28. The smallest perfect numbers are 6 and 28.\n\n**Why not the others**\n- 12 — its other factors add up to 16, which is more than 12\n- 24 — its other factors add up to 36, which is more than 24\n- 30 — its other factors add up to 42, which is more than 30\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Perfect number | A number equal to the sum of its factors other than itself |\n| 6 | 1 + 2 + 3 = 6 |\n| 28 | 1 + 2 + 4 + 7 + 14 = 28 |\n\n*Source: Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation.*",
+      "source": "Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Perfect number"
+      ],
+      "tags": [
+        "gap-fill",
+        "factors"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-157",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "The Andhra Pradesh Legislative Assembly has 175 seats. In how many different ways can 175 be written as a product of two factors, ignoring the order of the two factors?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "3 is correct. Write 175 = 5^{2} x 7. It has T = (2 + 1)(1 + 1) = 6 factors. Because 175 is not a perfect square, the number of ways to write it as a product of two factors is T / 2 = 3. They are 1 x 175, 5 x 35 and 7 x 25.\n\n**Why not the others**\n- 2 — this misses one of the three pairs\n- 4 — this is not T / 2 for 6 factors\n- 6 — this counts every factor, which counts each pair twice\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Prime form of 175 | 5 squared times 7 |\n| Number of factors T | 6 |\n| Ways as a product of two factors | T / 2 for a number that is not a perfect square, and (T + 1) / 2 for a perfect square |\n| The three pairs | 1 x 175, 5 x 35, 7 x 25 |\n\n*Source: Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation.*",
+      "source": "Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Factor pairs"
+      ],
+      "tags": [
+        "gap-fill",
+        "factors"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-158",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Andhra Pradesh sends 25 members to the Lok Sabha. What is the sum of the first 25 odd natural numbers?",
+      "options": [
+        "625",
+        "325",
+        "650",
+        "600"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "625 is correct. The sum of the first n odd numbers is n squared, so for n = 25 it is 25 x 25 = 625.\n\n**Why not the others**\n- 325 — this is the sum of the first 25 natural numbers, 1 to 25\n- 600 — this is not a standard sum for 25 terms\n- 650 — this is the sum of the first 25 even numbers, which is 25 x 26\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| First n odd numbers | Sum is n squared |\n| First n even numbers | Sum is n(n + 1) |\n| First n natural numbers | Sum is n(n + 1) / 2 |\n| For n = 25 | Odd 625, even 650, natural 325 |\n\n*Source: Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation.*",
+      "source": "Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sum of odd numbers"
+      ],
+      "tags": [
+        "gap-fill",
+        "series"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-159",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "Consider the following statements about sums of the first n natural numbers:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 2,
+      "statements": [
+        "The sum of the cubes 1 cubed to n cubed is n(n + 1) / 2.",
+        "The sum of the first n odd numbers is n squared.",
+        "The sum of the first n even numbers is n(n + 1)."
+      ],
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. The sum of the cubes is the square of n(n + 1) / 2, not n(n + 1) / 2 itself. For n = 3 the cubes add to 1 + 8 + 27 = 36, while 3 x 4 / 2 is only 6.\n\n**Why not the others**\n- 1 and 2 only — statement 1 is wrong; the sum of cubes is the square of n(n + 1) / 2\n- 1 and 3 only — statement 1 is wrong\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Odd numbers | n squared |\n| Even numbers | n(n + 1) |\n| Squares 1 squared to n squared | n(n + 1)(2n + 1) / 6 |\n| Cubes 1 cubed to n cubed | (n(n + 1) / 2) squared |\n| Check for n = 3 | Cubes 36, which is 6 squared |\n\n*Source: Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation.*",
+      "source": "Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sums of series"
+      ],
+      "tags": [
+        "gap-fill",
+        "series"
+      ]
+    },
+    {
+      "id": "ment-number-system-mcq-160",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-system",
+      "question": "What is the value of 1 cubed + 2 cubed + 3 cubed + ... + 10 cubed?",
+      "options": [
+        "385",
+        "2,025",
+        "4,050",
+        "3,025"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-system-note-start-here",
+      "explanation": "3,025 is correct. The sum of the cubes of the first n numbers is (n(n + 1) / 2) squared. For n = 10 the sum 1 + 2 + ... + 10 is 55, and 55 squared is 3,025.\n\n**Why not the others**\n- 385 — this is the sum of the squares 1 squared to 10 squared\n- 2,025 — this is 45 squared, which comes from stopping at n = 9\n- 4,050 — this is twice 2,025 and has no basis in the formula\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum of cubes | (n(n + 1) / 2) squared |\n| n = 10 | 55 squared = 3,025 |\n| Sum of squares for n = 10 | 10 x 11 x 21 / 6 = 385 |\n\n*Source: Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation.*",
+      "source": "Standard number-system results (perfect numbers, number of factors, sums of series); Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research) and the state has 25 Lok Sabha seats; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sum of cubes"
+      ],
+      "tags": [
+        "gap-fill",
+        "series"
       ]
     }
   ]

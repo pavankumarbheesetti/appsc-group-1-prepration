@@ -1533,12 +1533,12 @@
       "subtopicId": "ment-relationships",
       "question": "A man walks 8 km east, turns left and walks 15 km. How far is he from his starting point?",
       "options": [
-        "17 km",
         "23 km",
+        "17 km",
         "7 km",
         "12 km"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "noteRef": "ment-relationships-note-start-here",
       "explanation": "17 km is correct. East then left is north, a right angle, so the distance is the hypotenuse. 8 squared plus 15 squared is 289, and its root is 17.\n\n**Why not the others**\n- 23 km — this adds the two legs, which is the length of the walk\n- 7 km — this subtracts the two legs\n- 12 km — this is not a distance in the 8-15-17 triple\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Legs | 8 km and 15 km at a right angle |\n| Triple | 8, 15, 17 |\n| Walk length | 23 km |\n\n*Source: Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes.*",
       "source": "Standard blood-relation, direction-sense and arrangement rules; Pythagoras 8-15-17; shadow rule (morning shadow falls west); counts checked in Python; the topic notes",
@@ -1630,6 +1630,78 @@
         "gap-fill",
         "relations",
         "in-laws"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-62",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "Facing north-east, Rani turns 90 degrees clockwise and then 45 degrees anticlockwise. Which direction is she facing now?",
+      "options": [
+        "Due south",
+        "South-east",
+        "Due east",
+        "North-east"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "East is correct. North-east lies 45 degrees clockwise from north. Turning 90 degrees clockwise gives 135 degrees, which is south-east. Turning 45 degrees back gives 90 degrees, which is east.\n\n**Why not the others**\n- Due south — this is 180 degrees from north, which needs a 135 degree clockwise turn from north-east\n- South-east — this is where she faces after the first turn only\n- North-east — this is where she started\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| North | 0 degrees |\n| North-east | 45 degrees, halfway between north and east |\n| East | 90 degrees |\n| South-east | 135 degrees |\n| Here | 45 + 90 - 45 = 90 degrees, which is east |\n\n*Source: Standard direction-sense rules (sun position and shadow, 45-degree turns, counting in a row); every answer checked by calculation.*",
+      "source": "Standard direction-sense rules (sun position and shadow, 45-degree turns, counting in a row); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Diagonal directions"
+      ],
+      "tags": [
+        "gap-fill",
+        "direction"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-63",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "In the evening, a boy standing in a field in Andhra Pradesh faces his own shadow. In which direction is he facing?",
+      "options": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "East is correct. In the evening the sun is in the west, so a shadow falls to the east. Facing his own shadow, the boy faces east. In the early morning the sun is in the east, the shadow falls to the west, and a person facing the shadow faces west.\n\n**Why not the others**\n- West — this is the answer for the early morning, not the evening\n- North — the sun is in the west at evening, so shadows fall east, not north\n- South — the sun is in the west at evening, so shadows fall east, not south\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Morning | Sun in the east, shadow falls to the west |\n| Evening | Sun in the west, shadow falls to the east |\n| Facing the shadow | You face the direction the shadow falls |\n\n*Source: Standard direction-sense rules (sun position and shadow, 45-degree turns, counting in a row); every answer checked by calculation.*",
+      "source": "Standard direction-sense rules (sun position and shadow, 45-degree turns, counting in a row); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Evening shadow"
+      ],
+      "tags": [
+        "gap-fill",
+        "direction"
+      ]
+    },
+    {
+      "id": "ment-relationships-mcq-64",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-relationships",
+      "question": "In a queue of 30 devotees waiting at Tirumala in Andhra Pradesh, Ravi is 11th from the front. How many devotees are behind him?",
+      "options": [
+        "19",
+        "20",
+        "18",
+        "21"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-relationships-note-start-here",
+      "explanation": "19 is correct. Persons behind = total - position from the front = 30 - 11 = 19. His position from the back is 19 + 1 = 20th.\n\n**Why not the others**\n- 18 — this subtracts one too many\n- 20 — this is his position from the back, not the number behind him\n- 21 — this is not 30 minus 11\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Behind a person | Total - position from the front |\n| Position from the back | Total - position from the front + 1 |\n| Here | Behind 19, and 20th from the back |\n\n*Source: Standard direction-sense rules (sun position and shadow, 45-degree turns, counting in a row); every answer checked by calculation.*",
+      "source": "Standard direction-sense rules (sun position and shadow, 45-degree turns, counting in a row); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Persons behind"
+      ],
+      "tags": [
+        "gap-fill",
+        "ranking"
       ]
     }
   ]

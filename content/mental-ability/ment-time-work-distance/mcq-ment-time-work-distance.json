@@ -2076,10 +2076,10 @@
       "options": [
         "1 only",
         "2 and 3 only",
-        "3 only",
-        "1 and 3 only"
+        "1 and 3 only",
+        "3 only"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "statements": [
         "If A leaves 5 days before the work ends, A works for 5 days more than the total time.",
         "When two persons work together, the days they need is the sum of their separate days.",
@@ -2096,6 +2096,78 @@
         "gap-fill",
         "work",
         "pair-sums"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "A boat goes the same distance between two ghats on the Godavari in Andhra Pradesh, once upstream and once downstream. Its speed in still water is 6 km/h and the stream flows at 2 km/h. What is the ratio of the time upstream to the time downstream?",
+      "options": [
+        "1 : 2",
+        "3 : 2",
+        "4 : 3",
+        "2 : 1"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-time-work-distance-note-start-here",
+      "explanation": "2 : 1 is correct. The speed upstream is 6 - 2 = 4 km/h and the speed downstream is 6 + 2 = 8 km/h. For the same distance, time is inversely proportional to speed, so the times are in the ratio 8 : 4 = 2 : 1.\n\n**Why not the others**\n- 1 : 2 — this inverts the ratio; the slower upstream trip takes longer\n- 3 : 2 — this is not (6 + 2) : (6 - 2)\n- 4 : 3 — this is not (6 + 2) : (6 - 2)\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Speed upstream | Boat speed minus stream speed |\n| Speed downstream | Boat speed plus stream speed |\n| Time upstream : time downstream | (B + S) : (B - S) for the same distance |\n| Here | 8 : 4 = 2 : 1 |\n\n*Source: Standard boat, train-meeting and alternating-pipe methods; every answer checked by calculation.*",
+      "source": "Standard boat, train-meeting and alternating-pipe methods; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Boat time ratio"
+      ],
+      "tags": [
+        "gap-fill",
+        "boats"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "Two trains start at the same time from stations P and Q towards each other. After they meet, the train from P takes 9 hours to reach Q and the train from Q takes 4 hours to reach P. What is the ratio of the speed of the train from P to the speed of the train from Q?",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "4 : 9",
+        "9 : 4"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-time-work-distance-note-start-here",
+      "explanation": "2 : 3 is correct. When two trains meet and then take a hours and b hours to finish, the ratio of their speeds is the square root of b to the square root of a. Here the train from P took a = 9 hours and the train from Q took b = 4 hours, so the ratio is root 4 : root 9 = 2 : 3.\n\n**Why not the others**\n- 3 : 2 — this inverts the ratio\n- 4 : 9 — this forgets the square root\n- 9 : 4 — this forgets the square root and inverts the ratio\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | Speed of first : speed of second = square root of b : square root of a, where a is the time the first takes after meeting and b the time the second takes |\n| Here | root 4 : root 9 = 2 : 3 |\n| Check | The faster train needs less time after meeting |\n\n*Source: Standard boat, train-meeting and alternating-pipe methods; every answer checked by calculation.*",
+      "source": "Standard boat, train-meeting and alternating-pipe methods; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Trains after meeting"
+      ],
+      "tags": [
+        "gap-fill",
+        "trains"
+      ]
+    },
+    {
+      "id": "ment-time-work-distance-mcq-85",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-time-work-distance",
+      "question": "A water tank at a pumping station in Andhra Pradesh can be filled by pipe A in 12 minutes and by pipe B in 18 minutes. The pipes are opened one minute at a time, A first, then B, then A again, and so on. How long does the empty tank take to fill?",
+      "options": [
+        "14 minutes 20 seconds",
+        "14 minutes 40 seconds",
+        "15 minutes",
+        "14 minutes"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-time-work-distance-note-speed-races-extras",
+      "explanation": "14 minutes 20 seconds is correct. In each 2-minute cycle the tank fills 1/12 + 1/18 = 5/36. After 7 cycles, which take 14 minutes, 35/36 is full. The last 1/36 is filled by pipe A, which fills 1/12 a minute, in 1/3 of a minute, which is 20 seconds.\n\n**Why not the others**\n- 14 minutes — at 14 minutes only 35/36 of the tank is full\n- 14 minutes 40 seconds — pipe A finishes the last 1/36 in 20 seconds, not 40\n- 15 minutes — pipe A finishes the tank 20 seconds into the 15th minute, so it does not need the whole minute\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Cycle of A then B | 1/12 + 1/18 = 5/36 in 2 minutes |\n| 7 cycles | 14 minutes, 35/36 full |\n| Remaining 1/36 by A | 1/36 divided by 1/12 = 1/3 minute = 20 seconds |\n| Method | Pipes opened in turn work like alternate-day work: add one turn of each as a cycle, fit whole cycles, then finish the leftover |\n\n*Source: Standard boat, train-meeting and alternating-pipe methods; every answer checked by calculation.*",
+      "source": "Standard boat, train-meeting and alternating-pipe methods; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Pipes opened in turn"
+      ],
+      "tags": [
+        "gap-fill",
+        "pipes"
       ]
     }
   ]

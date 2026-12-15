@@ -2290,12 +2290,12 @@
       "subtopicId": "ment-venn-nonverbal",
       "question": "Which digits look the same in a vertical (side) mirror, according to the standard lists?",
       "options": [
-        "3 and 8",
-        "0, 3 and 8",
         "0 and 8",
+        "0, 3 and 8",
+        "3 and 8",
         "2 and 5"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "noteRef": "ment-venn-nonverbal-note-start-here",
       "explanation": "0 and 8 is correct. The digits 0, 3 and 8 are the ones unchanged in a water image, which is a different flip.\n\n**Why not the others**\n- 0, 3 and 8 — this is the list for a water image, not a mirror\n- 3 and 8 — a 3 turns into a reversed 3 in a side mirror\n- 2 and 5 — a mirror turns these into reversed shapes\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mirror | Digits 0 and 8 |\n| Water image | Digits 0, 3 and 8 |\n\n*Source: Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes.*",
       "source": "Standard rules for painted cubes, mirror and water images, three-set Venn regions and grid counting; every answer checked by calculation in python; the topic notes",
@@ -2383,6 +2383,78 @@
       "tags": [
         "gap-fill",
         "statements"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "A solid block 5 cm x 4 cm x 3 cm is painted on all its faces and then cut into 1 cm cubes. How many of the small cubes have exactly one face painted?",
+      "options": [
+        "18",
+        "24",
+        "12",
+        "22"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "22 is correct. For a block a x b x c, the cubes with exactly one painted face number 2[(a-2)(b-2) + (b-2)(c-2) + (c-2)(a-2)]. Here that is 2[3 x 2 + 2 x 1 + 1 x 3] = 2 x 11 = 22.\n\n**Why not the others**\n- 18 — this is not what the formula gives for 5, 4 and 3\n- 24 — this is the number with exactly two faces painted\n- 12 — this is not what the formula gives for 5, 4 and 3\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Three faces painted | Always 8, the corner cubes |\n| Two faces painted | 4(a-2) + 4(b-2) + 4(c-2) = 24 here |\n| One face painted | 2[(a-2)(b-2) + (b-2)(c-2) + (c-2)(a-2)] = 22 here |\n| No face painted | (a-2)(b-2)(c-2) = 6 here |\n| Check | 8 + 24 + 22 + 6 = 60 = 5 x 4 x 3 |\n\n*Source: Standard painted-cube, paper-folding and triangle-counting results; every answer checked by calculation.*",
+      "source": "Standard painted-cube, paper-folding and triangle-counting results; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Painted cuboid"
+      ],
+      "tags": [
+        "gap-fill",
+        "cubes"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "A square sheet of paper is folded in half 3 times, with the layers stacked each time. Two punches are then made through all the layers, away from the folds and not on top of each other. How many holes appear when the sheet is unfolded?",
+      "options": [
+        "8",
+        "12",
+        "6",
+        "16"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "16 is correct. Each fold doubles the number of layers, so 3 folds give 2 x 2 x 2 = 8 layers. Each punch goes through all 8 layers, so 2 punches make 2 x 8 = 16 holes.\n\n**Why not the others**\n- 8 — this counts one punch only\n- 12 — this adds the layers and punches instead of multiplying\n- 6 — this treats each fold as adding one layer\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Layers after f folds in half | 2 to the power f |\n| Holes | Number of punches x 2 to the power f |\n| Here | 2 x 8 = 16 holes |\n\n*Source: Standard painted-cube, paper-folding and triangle-counting results; every answer checked by calculation.*",
+      "source": "Standard painted-cube, paper-folding and triangle-counting results; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Paper folding with two punches"
+      ],
+      "tags": [
+        "gap-fill",
+        "folding"
+      ]
+    },
+    {
+      "id": "ment-venn-nonverbal-mcq-97",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-venn-nonverbal",
+      "question": "A large triangle is divided by lines parallel to its sides into 16 small equal triangles, arranged in 4 rows. How many triangles of all sizes can be counted in the figure?",
+      "options": [
+        "24",
+        "30",
+        "27",
+        "32"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-venn-nonverbal-note-start-here",
+      "explanation": "27 is correct. For a triangle divided into n rows of small triangles, the count is n(n + 2)(2n + 1) / 8, rounded down. For n = 4 it is 4 x 6 x 9 / 8 = 27.\n\n**Why not the others**\n- 24 — this misses some of the larger triangles\n- 30 — this counts too many\n- 32 — this counts too many\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rule | n(n + 2)(2n + 1) / 8, rounded down, for n rows |\n| n = 3 | 13 triangles |\n| n = 4 | 27 triangles |\n\n*Source: Standard painted-cube, paper-folding and triangle-counting results; every answer checked by calculation.*",
+      "source": "Standard painted-cube, paper-folding and triangle-counting results; every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Triangles in a divided triangle"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
       ]
     }
   ]
