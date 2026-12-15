@@ -2426,6 +2426,291 @@
         "gap-fill",
         "squares"
       ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-100",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "The HCF of two numbers is 12 and their product is 3,024. What is their LCM?",
+      "options": [
+        "252",
+        "216",
+        "288",
+        "324"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "252 is correct. HCF times LCM equals the product of two numbers, so LCM = 3,024 / 12 = 252.\n\n**Why not the others**\n- 216 — this is 3,024 / 14, which uses the wrong HCF\n- 288 — this is 3,456 / 12, which uses the wrong product\n- 324 — this does not divide the product by 12\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| HCF x LCM | product of the two numbers |\n| 36 and 84 | HCF 12, LCM 252 |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "HCF LCM relation"
+      ],
+      "tags": [
+        "start-here",
+        "hcf-lcm"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-101",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "What is the least number that leaves remainder 2 when divided by 4 and remainder 3 when divided by 5 and remainder 4 when divided by 6?",
+      "options": [
+        "56",
+        "58",
+        "60",
+        "62"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "58 is correct. Each divisor is 2 more than its remainder, so the number is LCM minus 2 = 60 - 2 = 58.\n\n**Why not the others**\n- 56 — it leaves remainder 1 with 5, not 3\n- 60 — this is the LCM and leaves remainder 0\n- 62 — it leaves remainder 2 with 5, not 3\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| LCM of 4, 5, 6 | 60 |\n| Gap rule | divisor - remainder is 2 each time, so LCM - 2 |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "Remainder gap rule"
+      ],
+      "tags": [
+        "start-here",
+        "remainders"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-102",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Using the laws of indices, what is the value of 2 to the power minus 3?",
+      "options": [
+        "-1/8",
+        "-8",
+        "1/8",
+        "1/6"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "1/8 is correct. A negative index means the reciprocal, so 2 to the power minus 3 is 1 / 2^{3} = 1/8.\n\n**Why not the others**\n- -1/8 — a negative index does not make the answer negative\n- -8 — a negative index does not make the answer negative\n- 1/6 — this uses 2 x 3 instead of 2 x 2 x 2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Negative index | reciprocal |\n| 2^{-3} | 1/8 |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "Negative index"
+      ],
+      "tags": [
+        "start-here",
+        "indices"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-103",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "What is the HCF of the fractions 4/9, 8/15 and 12/20?",
+      "options": [
+        "1/180",
+        "4/45",
+        "1/60",
+        "1/45"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "1/45 is correct. HCF of the tops 4, 8, 12 is 4. LCM of the bottoms 9, 15, 20 is 180. So the HCF is 4/180 = 1/45.\n\n**Why not the others**\n- 4/45 — this cancels 4/180 wrongly\n- 1/60 — LCM of 9, 15 and 20 is 180, not 60\n- 1/180 — this forgets to cancel the common 4\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Fraction HCF | HCF of tops over LCM of bottoms |\n| Tops 4, 8, 12 | HCF 4 |\n| Bottoms 9, 15, 20 | LCM 180 |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "HCF of fractions"
+      ],
+      "tags": [
+        "start-here",
+        "fractions"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-104",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Consider the following statements about HCF and LCM:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The product of the HCF and the LCM of two numbers equals the product of the two numbers.",
+        "The product of the HCF and the LCM of three numbers equals the product of the three numbers.",
+        "The HCF of two numbers always divides their LCM."
+      ],
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "Statements 1 and 3 are correct. The product rule works for two numbers only. The HCF is a factor of every number, so it divides the LCM.\n\n**Why not the others**\n- 1 and 2 only — statement 3 is correct and statement 2 is wrong\n- 2 and 3 only — statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Two numbers | HCF x LCM = product |\n| Three numbers | rule fails |\n| HCF and LCM | HCF divides LCM |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "HCF LCM rules"
+      ],
+      "tags": [
+        "start-here",
+        "hcf-lcm"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-105",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Consider the following statements about indices and logarithms:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "2 to the power minus 3 equals minus 8.",
+        "Any non-zero number to the power 0 equals 1.",
+        "The log of a product equals the sum of the logs."
+      ],
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "Statements 2 and 3 are correct. A negative index gives a reciprocal, so 2 to the power minus 3 is 1/8, not minus 8.\n\n**Why not the others**\n- 1 and 2 only — statement 1 is wrong\n- 1 and 3 only — statement 1 is wrong\n- 1, 2 and 3 — statement 1 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Negative index | reciprocal |\n| Zero index | 1 |\n| Log of product | sum of logs |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "Index and log laws"
+      ],
+      "tags": [
+        "start-here",
+        "indices",
+        "logs"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-106",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "answerIndex": 2,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "HCF of 36 and 84"
+          },
+          {
+            "key": "B",
+            "text": "LCM of 36 and 84"
+          },
+          {
+            "key": "C",
+            "text": "Trailing zeros in 200!"
+          },
+          {
+            "key": "D",
+            "text": "Units digit of 3 to the power 47"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "7"
+          },
+          {
+            "key": "2",
+            "text": "49"
+          },
+          {
+            "key": "3",
+            "text": "12"
+          },
+          {
+            "key": "4",
+            "text": "252"
+          }
+        ]
+      },
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "A-3, B-4, C-2, D-1 is correct.\n\n**Why not the others**\n- A-4, B-3, C-2, D-1 — HCF and LCM are swapped\n- A-3, B-4, C-1, D-2 — zeros and units digit are swapped\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| HCF | 12 |\n| LCM | 252 |\n| Trailing zeros | 40 + 8 + 1 = 49 |\n| Units digit | cycle 3, 9, 7, 1 gives 7 |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "Worked values"
+      ],
+      "tags": [
+        "start-here",
+        "hcf-lcm",
+        "zeros"
+      ]
+    },
+    {
+      "id": "ment-powers-roots-hcf-lcm-mcq-107",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-powers-roots-hcf-lcm",
+      "question": "Match List-I with List-II and select the correct answer:",
+      "options": [
+        "A-1, B-2, C-3, D-4",
+        "A-3, B-2, C-4, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-2, D-1"
+      ],
+      "answerIndex": 3,
+      "match": {
+        "leftTitle": "List-I",
+        "rightTitle": "List-II",
+        "left": [
+          {
+            "key": "A",
+            "text": "Least number leaving 5 with 8, 12 and 15"
+          },
+          {
+            "key": "B",
+            "text": "LCM of 13 and 17"
+          },
+          {
+            "key": "C",
+            "text": "Least number leaving 2, 3, 4 with 4, 5, 6"
+          },
+          {
+            "key": "D",
+            "text": "HCF of 4/9, 8/15, 12/20"
+          }
+        ],
+        "right": [
+          {
+            "key": "1",
+            "text": "1/45"
+          },
+          {
+            "key": "2",
+            "text": "58"
+          },
+          {
+            "key": "3",
+            "text": "125"
+          },
+          {
+            "key": "4",
+            "text": "221"
+          }
+        ]
+      },
+      "noteRef": "ment-powers-roots-hcf-lcm-note-start-here",
+      "explanation": "A-3, B-4, C-2, D-1 is correct.\n\n**Why not the others**\n- A-1, B-2, C-3, D-4 — every pair is mixed up\n- A-4, B-3, C-2, D-1 — A and B are swapped\n- A-3, B-2, C-4, D-1 — B and C are swapped\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Same remainder 5 | LCM 120 + 5 = 125 |\n| Co-prime | 13 x 17 = 221 |\n| Gap 2 | 60 - 2 = 58 |\n| Fraction HCF | 4/180 = 1/45 |\n\n*Source: APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map.*",
+      "source": "APPSC Group 1 Mental Ability syllabus (number system, indices, surds, logs, HCF and LCM); standard aptitude methods; every answer checked by Python; the Group 1 past-paper map",
+      "verified": true,
+      "covers": [
+        "Remainder and fraction types"
+      ],
+      "tags": [
+        "start-here",
+        "remainders",
+        "fractions"
+      ]
     }
   ]
 }

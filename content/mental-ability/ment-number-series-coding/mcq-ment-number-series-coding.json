@@ -1965,12 +1965,12 @@
       "subtopicId": "ment-number-series-coding",
       "question": "In a certain code language MONKEY is written as YEKNOM. How is ELEPHANT written in that language?",
       "options": [
-        "TNAPHELE",
+        "TNAHPELE",
         "TNAHPEEL",
         "ELEPHANT",
-        "TNAHPELE"
+        "TNAPHELE"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "noteRef": "ment-number-series-coding-note-start-here",
       "explanation": "TNAHPELE is correct. MONKEY becomes YEKNOM, which is the word written backwards, so ELEPHANT backwards is TNAHPELE.\n\n**Why not the others**\n- TNAHPEEL — the last two letters are in the wrong order\n- ELEPHANT — this leaves the word unchanged\n- TNAPHELE — the middle letters are in the wrong order\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| MONKEY | YEKNOM |\n| Rule | Write the word backwards |\n| ELEPHANT | TNAHPELE |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
       "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
@@ -1992,10 +1992,10 @@
       "options": [
         "TMGIBA",
         "ABGIMT",
-        "TIMGBA",
-        "TMIGBA"
+        "TMIGBA",
+        "TIMGBA"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "noteRef": "ment-number-series-coding-note-series-coding-extras",
       "explanation": "TMIGBA is correct. The letters are arranged from Z towards A. FIXED gives X, I, F, E, D. GAMBIT gives T, M, I, G, B, A.\n\n**Why not the others**\n- ABGIMT — this arranges the letters from A towards Z\n- TIMGBA — M and I are in the wrong order\n- TMGIBA — I and G are in the wrong order\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| FIXED | X I F E D |\n| Rule | Letters in reverse alphabetical order |\n| GAMBIT | T M I G B A |\n\n*Source: Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes.*",
       "source": "Standard letter-coding, number-coding and series methods; the unit-digit cycle of 2 and 1729 as the smallest sum of two positive cubes in two ways (Wikipedia, MathWorld); every answer checked in Python; the topic notes",
@@ -2082,6 +2082,78 @@
         "gap-fill",
         "ramanujan",
         "cubes"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "Find the next term of the series 2, 2, 4, 12, 48, 240, ?",
+      "options": [
+        "960",
+        "1,440",
+        "480",
+        "1,200"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "1,440 is correct. The multipliers increase by 1 each time: 2 x 1 = 2, 2 x 2 = 4, 4 x 3 = 12, 12 x 4 = 48, 48 x 5 = 240. The next multiplier is 6, so the next term is 240 x 6 = 1,440.\n\n**Why not the others**\n- 960 — this is 240 x 4, which repeats an earlier multiplier\n- 480 — this is 240 x 2, which does not follow the rising multipliers\n- 1,200 — this is 240 x 5, which repeats the last multiplier\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Increasing multipliers | The multipliers go x1, x2, x3, x4, x5 and so on |\n| Factorial series | 1, 2, 6, 24, 120 uses the same idea |\n| Here | The next multiplier is x6, so 240 x 6 = 1,440 |\n\n*Source: Standard number-series and figure-puzzle methods (increasing multipliers, factorial series, sum of squares in figures); every answer checked by calculation.*",
+      "source": "Standard number-series and figure-puzzle methods (increasing multipliers, factorial series, sum of squares in figures); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Series with rising multipliers"
+      ],
+      "tags": [
+        "gap-fill",
+        "series"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "Find the next term of the series 1, 2, 6, 24, 120, ?",
+      "options": [
+        "840",
+        "600",
+        "240",
+        "720"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "720 is correct. The multipliers are 1, 2, 3, 4 and 5 (1 x 2 = 2, 2 x 3 = 6, 6 x 4 = 24, 24 x 5 = 120), so the next multiplier is 6 and 120 x 6 = 720. These are the factorials 1!, 2!, 3!, 4!, 5! and 6! = 720.\n\n**Why not the others**\n- 600 — this is 120 x 5, which repeats the last multiplier\n- 240 — this is 120 x 2, which does not follow the rising multipliers\n- 840 — this is 120 x 7, which skips the multiplier 6\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Factorial | n! = n x (n - 1) x ... x 1 |\n| Series | 1, 2, 6, 24, 120, 720 are 1! to 6! |\n| Rule | Multipliers rise by 1 each time |\n\n*Source: Standard number-series and figure-puzzle methods (increasing multipliers, factorial series, sum of squares in figures); every answer checked by calculation.*",
+      "source": "Standard number-series and figure-puzzle methods (increasing multipliers, factorial series, sum of squares in figures); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Factorial series"
+      ],
+      "tags": [
+        "gap-fill",
+        "series"
+      ]
+    },
+    {
+      "id": "ment-number-series-coding-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-number-series-coding",
+      "question": "In each of the first three figures, three outer numbers surround a centre number: outer 2, 3, 4 with centre 29; outer 3, 4, 5 with centre 50; outer 4, 5, 6 with centre 77. In the fourth figure the outer numbers are 5, 6 and 7. What is the centre number?",
+      "options": [
+        "210",
+        "90",
+        "105",
+        "110"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-number-series-coding-note-start-here",
+      "explanation": "110 is correct. Test the sum, the product and the sum of squares of the outer numbers on a complete figure. The sum of squares fits all three: 4 + 9 + 16 = 29, 9 + 16 + 25 = 50 and 16 + 25 + 36 = 77. For the fourth figure, 25 + 36 + 49 = 110.\n\n**Why not the others**\n- 90 — this is not the sum of the squares of 5, 6 and 7\n- 105 — this is the product 5 x 6 x 7 / 2, which does not fit the first three figures\n- 210 — this is the product 5 x 6 x 7, which does not fit the first three figures (2 x 3 x 4 = 24, not 29)\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Figure puzzles with a centre number | Test the sum, the product and the sum of squares of the outer numbers on every complete figure |\n| Rule here | Centre = sum of the squares of the outer numbers |\n| Fourth figure | 25 + 36 + 49 = 110 |\n\n*Source: Standard number-series and figure-puzzle methods (increasing multipliers, factorial series, sum of squares in figures); every answer checked by calculation.*",
+      "source": "Standard number-series and figure-puzzle methods (increasing multipliers, factorial series, sum of squares in figures); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Figure puzzle with centre number"
+      ],
+      "tags": [
+        "gap-fill",
+        "figure"
       ]
     }
   ]

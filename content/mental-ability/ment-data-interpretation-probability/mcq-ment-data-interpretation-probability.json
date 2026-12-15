@@ -2302,6 +2302,155 @@
         "gap-fill",
         "counting"
       ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-91",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Consider the following statements about the table of 5 daily sales figures 4, 6, 6, 8 and 11:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The mean of the figures is 7.",
+        "The mode of the figures is 8.",
+        "The median of the figures is 6."
+      ],
+      "noteRef": "ment-data-interpretation-probability-note-pyq-counting-variants",
+      "explanation": "Statements 1 and 3 are correct. The sum is 35, so the mean is 35 / 5 = 7. After sorting, the middle value of 5 figures is the third, which is 6. The mode is the most frequent value, which is 6 (it appears twice), so statement 2 is wrong.\n\n**Why not the others**\n- 1 and 2 only — statement 2 is wrong; 8 appears once, while 6 appears twice\n- 2 and 3 only — statement 1 is correct, so this option leaves out a correct statement\n- 1, 2 and 3 — statement 2 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mean | Sum divided by the count, here 35 / 5 = 7 |\n| Median | Middle value after sorting, and the average of the two middle values when the count is even |\n| Mode | The most frequent value, here 6 |\n\n*Source: Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting.*",
+      "source": "Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting",
+      "verified": true,
+      "covers": [
+        "Mean median mode from a table"
+      ],
+      "tags": [
+        "gap-fill",
+        "table-stats"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-92",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "A card is drawn from a well-shuffled pack of 52 cards and it is known to be a face card (king, queen or jack). What is the probability that it is a king?",
+      "options": [
+        "1/4",
+        "1/13",
+        "4/13",
+        "1/3"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "1/3 is correct. This is conditional probability: P(B given A) = P(A and B) / P(A). A is \"the card is a face card\", with P(A) = 12/52. A and B is \"the card is a king\", with P(A and B) = 4/52, because every king is a face card. So the answer is (4/52) / (12/52) = 4/12 = 1/3.\n\n**Why not the others**\n- 1/13 — this is the chance of a king from the whole pack, with no use of the information given\n- 4/13 — this is the chance of a face card or of 16 favourable cards in 52, not a king among face cards\n- 1/4 — this treats the four suits as the only cases, which they are not\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Conditional probability | P(B given A) = P(A and B) / P(A) |\n| Face cards in a pack | 12: 4 kings, 4 queens and 4 jacks |\n| Here | (4/52) / (12/52) = 1/3 |\n\n*Source: Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting.*",
+      "source": "Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting",
+      "verified": true,
+      "covers": [
+        "Conditional probability"
+      ],
+      "tags": [
+        "gap-fill",
+        "probability"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-93",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "Six members of the Andhra Pradesh Legislative Assembly sit around a round table. In how many ways can they sit so that two particular members are always together?",
+      "options": [
+        "48",
+        "24",
+        "120",
+        "240"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "48 is correct. Treat the two particular members as one unit. Then there are 5 units, which can be arranged around a circle in (5 - 1)! = 24 ways. The two members can swap places inside their unit in 2 ways. So the total is 24 x 2 = 48, which is 2 x (n - 2)! for n = 6.\n\n**Why not the others**\n- 24 — this forgets the 2 ways in which the two members can swap places\n- 120 — this is (6 - 1)! = 120, which is the number of seatings with no condition\n- 240 — this uses 5! for the units, which is a line arrangement, not a circle\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Circular arrangement of n people | (n - 1)! |\n| Two particular people together | 2 x (n - 2)! |\n| Here | n = 6, so 2 x 4! = 48 |\n\n*Source: Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting.*",
+      "source": "Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting",
+      "verified": true,
+      "covers": [
+        "Circular arrangement with two together"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-94",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "In how many ways can the letters of the word MOTHER be arranged so that the two vowels O and E are never together?",
+      "options": [
+        "480",
+        "240",
+        "360",
+        "720"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "480 is correct. Use \"never together = total minus together\". The total arrangements of 6 different letters are 6! = 720. For the together case, treat O and E as one unit: 5 units can be arranged in 5! = 120 ways, and O and E can swap in 2 ways, so 240. Then 720 - 240 = 480.\n\n**Why not the others**\n- 240 — this is the number of arrangements with the vowels together\n- 360 — this is half of 720 and has no basis in the counting rule\n- 720 — this is the total with no condition\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Never together | Total arrangements minus arrangements with the items together |\n| Total | 6! = 720 |\n| Together | 5! x 2 = 240 |\n| Never together | 720 - 240 = 480 |\n\n*Source: Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting.*",
+      "source": "Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting",
+      "verified": true,
+      "covers": [
+        "Never together"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-95",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "How many different 3-digit numbers can be formed from the digits 0, 1, 2, 3 and 4 if no digit is repeated in a number?",
+      "options": [
+        "100",
+        "60",
+        "64",
+        "48"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "48 is correct. The hundreds place cannot be 0, so it has 4 choices (1, 2, 3 or 4). The tens place can use any of the 4 remaining digits, including 0. The units place then has 3 choices. So the total is 4 x 4 x 3 = 48.\n\n**Why not the others**\n- 60 — this is 5 x 4 x 3, which lets 0 stand in the hundreds place\n- 64 — this is 4 x 4 x 4, which allows repetition of digits\n- 100 — this is the count of all 3-digit numbers formed with repetition and with 0 allowed in front, 5 x 5 x 4\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Digits including 0 | The first place cannot be 0 |\n| Hundreds place | 4 choices |\n| Tens place | 4 choices, after one digit is used |\n| Units place | 3 choices |\n| Total | 4 x 4 x 3 = 48 |\n\n*Source: Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting.*",
+      "source": "Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting",
+      "verified": true,
+      "covers": [
+        "Numbers with digit 0"
+      ],
+      "tags": [
+        "gap-fill",
+        "counting"
+      ]
+    },
+    {
+      "id": "ment-data-interpretation-probability-mcq-96",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-data-interpretation-probability",
+      "question": "A farmers' cooperative in Andhra Pradesh reports that its yearly output rose from 200 tonnes to 260 tonnes over 3 years. Taking the simple average of the total percent change over the years, what is the average yearly growth?",
+      "options": [
+        "9.14%",
+        "30%",
+        "20%",
+        "10%"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-data-interpretation-probability-note-start-here",
+      "explanation": "10% is correct. The total change is 260 - 200 = 60 tonnes, which is 60 / 200 = 30% of the starting output. The simple average of this change over 3 years is 30% / 3 = 10% a year. This is only a rough average; a compound rate, which is lower (about 9.1% a year), is used only when the question says \"compound\".\n\n**Why not the others**\n- 30% — this is the total change over the 3 years, not the yearly average\n- 9.14% — this is the compound annual rate, which is not asked here\n- 20% — this is the average yearly rise of 20 tonnes, not a percentage\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Total percent change | (new - old) / old x 100 = 30% |\n| Simple average yearly growth | Total percent change divided by the number of years = 10% |\n| Compound growth | Used only when the question says compound, about 9.14% a year here |\n| Average yearly rise in tonnes | 60 / 3 = 20 tonnes |\n\n*Source: Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting.*",
+      "source": "Standard descriptive statistics, conditional probability and counting results; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation or brute-force counting",
+      "verified": true,
+      "covers": [
+        "Average growth"
+      ],
+      "tags": [
+        "gap-fill",
+        "growth"
+      ]
     }
   ]
 }

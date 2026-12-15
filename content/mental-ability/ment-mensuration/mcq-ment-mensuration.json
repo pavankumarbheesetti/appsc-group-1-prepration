@@ -2233,6 +2233,102 @@
         "gap-fill",
         "scaling"
       ]
+    },
+    {
+      "id": "ment-mensuration-mcq-86",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "An open box is made from a rectangular metal sheet 24 cm by 18 cm by cutting a square of side 4 cm from each corner and folding up the sides. What is the volume of the box?",
+      "options": [
+        "432 cm³",
+        "1,728 cm³",
+        "1,296 cm³",
+        "640 cm³"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "640 cm³ is correct. After cutting x = 4 cm from each corner, the base is (24 - 2 x 4) by (18 - 2 x 4) = 16 cm by 10 cm, and the height is 4 cm. The volume is 16 x 10 x 4 = 640 cm³.\n\n**Why not the others**\n- 1,728 cm³ — this is 24 x 18 x 4, which ignores the cut corners on the base\n- 1,296 cm³ — this is 18 x 18 x 4 and has no basis in the figure\n- 432 cm³ — this is the area of the sheet, 24 x 18, not a volume\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Open box from a sheet | Cut x from each corner of l by b: volume = (l - 2x)(b - 2x)x |\n| Base | 16 cm by 10 cm |\n| Height | 4 cm |\n| Volume | 16 x 10 x 4 = 640 cm³ |\n\n*Source: Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Open box from a sheet"
+      ],
+      "tags": [
+        "gap-fill",
+        "volume"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-87",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "A sector of a circle with radius 21 cm and an angle of 120 degrees is rolled into a cone. What is the base radius of the cone? (The arc of the sector becomes the base circumference.)",
+      "options": [
+        "7 cm",
+        "14 cm",
+        "10.5 cm",
+        "21 cm"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "7 cm is correct. The radius of the sector, 21 cm, becomes the slant height of the cone. The arc length of the sector is (120 / 360) x 2 x pi x 21 = 14 pi cm, and this becomes the base circumference 2 x pi x r. So 2 pi r = 14 pi and r = 7 cm.\n\n**Why not the others**\n- 14 cm — this is the arc length divided by pi, which is the diameter of the base, not the radius\n- 10.5 cm — this is half of the sector radius and has no basis in the arc length\n- 21 cm — this is the slant height of the cone, not the base radius\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Cone from a sector | Sector radius becomes the slant height |\n| Arc length | Becomes the base circumference of the cone |\n| Here | (1/3) x 2 pi x 21 = 2 pi r, so r = 7 cm |\n\n*Source: Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Cone from a sector"
+      ],
+      "tags": [
+        "gap-fill",
+        "cone"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-88",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "Water flows at 2 m per second through a circular pipe in an Andhra Pradesh irrigation scheme. The pipe has an internal diameter of 14 cm. How many litres of water flow out in one minute? (Take pi = 22/7.)",
+      "options": [
+        "18,480 litres",
+        "184.8 litres",
+        "924 litres",
+        "1,848 litres"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "1,848 litres is correct. The pipe radius is 7 cm, so the cross-section is pi r squared = 22/7 x 7 x 7 = 154 square cm. In one minute the water column is 2 m x 60 = 120 m = 12,000 cm long. The volume is 154 x 12,000 = 1,848,000 cubic cm, which is 1,848 litres because 1 litre is 1,000 cubic cm.\n\n**Why not the others**\n- 184.8 litres — this is one tenth of the correct volume\n- 924 litres — this is half of the correct volume and matches only 30 seconds of flow\n- 18,480 litres — this is ten times the correct volume\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Flow of water | Volume per minute = cross-section area x speed x 60 |\n| Cross-section | 154 square cm |\n| Length per minute | 120 m = 12,000 cm |\n| Conversion | 1 litre = 1,000 cubic cm, so 1,848,000 cubic cm = 1,848 litres |\n\n*Source: Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Flow of water"
+      ],
+      "tags": [
+        "gap-fill",
+        "volume"
+      ]
+    },
+    {
+      "id": "ment-mensuration-mcq-89",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-mensuration",
+      "question": "Two identical cubes, each of edge 4 cm, are joined face to face to make one cuboid. What is the total surface area of the cuboid?",
+      "options": [
+        "192 cm²",
+        "160 cm²",
+        "128 cm²",
+        "96 cm²"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-mensuration-note-start-here",
+      "explanation": "160 cm² is correct. Each cube has a surface area of 6 x 4 x 4 = 96 cm², so the two cubes have 192 cm² before joining. Joining hides one 4 cm by 4 cm face on each cube, which is 2 x 16 = 32 cm². So 192 - 32 = 160 cm². This is 10a squared = 160 for edge a = 4. The cuboid is 8 by 4 by 4, and 2(32 + 16 + 32) = 160.\n\n**Why not the others**\n- 192 cm² — this is the total of the two cubes before joining, with the hidden faces still counted\n- 128 cm² — this removes 64 cm², which is four faces instead of two\n- 96 cm² — this is the surface area of a single cube\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Two cubes joined face to face | Total surface area = 12a squared - 2a squared = 10a squared |\n| Here | a = 4, so 10 x 16 = 160 cm² |\n| Check | The cuboid is 8 by 4 by 4, with surface area 2(32 + 16 + 32) = 160 cm² |\n\n*Source: Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard mensuration formulae (open box, cone and sector, flow of water, joined cubes; NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Joined cubes"
+      ],
+      "tags": [
+        "gap-fill",
+        "surface-area"
+      ]
     }
   ]
 }

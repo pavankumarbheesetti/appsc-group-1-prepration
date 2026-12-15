@@ -1795,6 +1795,126 @@
         "gap-fill",
         "grouped-mean"
       ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-68",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "A bus travels from Vijayawada to Visakhapatnam at 40 km/h and returns by the same road at 60 km/h. What is its average speed for the whole round trip?",
+      "options": [
+        "50 km/h",
+        "48 km/h",
+        "52 km/h",
+        "45 km/h"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "48 km/h is correct. For equal distances the average speed is 2ab / (a + b) = 2 x 40 x 60 / 100 = 48 km/h. Check with 120 km each way: 3 hours plus 2 hours is 5 hours for 240 km, which is 48 km/h.\n\n**Why not the others**\n- 50 km/h — this is the simple mean (40 + 60) / 2, which is wrong because more time is spent at the lower speed\n- 52 km/h — this is larger than the simple mean and cannot be right\n- 45 km/h — this does not match the check of 240 km in 5 hours\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Average speed for equal distances | 2ab / (a + b), not (a + b) / 2 |\n| Why | More time is spent at the slower speed |\n| Here | 2 x 40 x 60 / 100 = 48 km/h |\n\n*Source: Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation.*",
+      "source": "Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Average speed"
+      ],
+      "tags": [
+        "gap-fill",
+        "average-speed"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-69",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "A batter has scored an average of 39 runs in 10 innings. How many runs must he score in the 11th innings to raise his average to 40?",
+      "options": [
+        "40",
+        "45",
+        "55",
+        "50"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "50 is correct. The total after 10 innings is 39 x 10 = 390. The total needed after 11 innings is 40 x 11 = 440. So the next score is 440 - 390 = 50 runs.\n\n**Why not the others**\n- 40 — this only matches the new average and gives nothing extra to lift the earlier 10 innings\n- 45 — this gives a total of 435, an average of about 39.5\n- 55 — this gives a total of 445, an average of about 40.5\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Batting target | Next score = target mean x (n + 1) minus the current total |\n| Current total | 39 x 10 = 390 |\n| Needed total | 40 x 11 = 440 |\n| Next score | 440 - 390 = 50 |\n\n*Source: Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation.*",
+      "source": "Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Batting target"
+      ],
+      "tags": [
+        "gap-fill",
+        "average-target"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-70",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "The average age of 6 members of a committee is 40 years. When one member aged 20 years is replaced by a new member, the average age becomes 42 years. What is the age of the new member?",
+      "options": [
+        "34 years",
+        "30 years",
+        "28 years",
+        "32 years"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-central-tendency-note-moving-average",
+      "explanation": "32 years is correct. The mean rises by 2 for 6 members, so the total rises by 6 x 2 = 12. The new member is 12 years older than the member who left, which gives 20 + 12 = 32 years. Check: (240 - 20 + 32) / 6 = 42.\n\n**Why not the others**\n- 28 years — this is 8 years older than the old member, not 12\n- 30 years — this is 10 years older, not 12\n- 34 years — this is 14 years older, which would raise the mean by more than 2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Replacement | New value = old value + n x (change in the mean) |\n| Change in total | 6 x 2 = 12 |\n| New member | 20 + 12 = 32 |\n| Check | (240 - 20 + 32) / 6 = 42 |\n\n*Source: Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation.*",
+      "source": "Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Replacement and average"
+      ],
+      "tags": [
+        "gap-fill",
+        "average-replace"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-71",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "The class marks 10, 20, 30, 40 and 50 have frequencies 6, 8, f, 4 and 2, and the mean of the distribution is 26. What is the missing frequency f?",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "14"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "10 is correct. Use the sum of (frequency x mark) = mean x total frequency. The left side is 60 + 160 + 30f + 160 + 100 = 480 + 30f. The right side is 26 x (20 + f) = 520 + 26f. Setting them equal gives 4f = 40, so f = 10. Check: the total of (frequency x mark) is 780, the total frequency is 30, and 780 / 30 = 26.\n\n**Why not the others**\n- 8 — then the sum is 720 over 28, which is about 25.7, not 26\n- 12 — then the sum is 840 over 32, which is 26.25, not 26\n- 14 — then the sum is 900 over 34, which is about 26.5, not 26\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Missing frequency | Write sum of (frequency x mark) = mean x total frequency and solve for f |\n| Here | 480 + 30f = 520 + 26f, so f = 10 |\n| Check | 780 / 30 = 26 |\n\n*Source: Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation.*",
+      "source": "Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Missing frequency"
+      ],
+      "tags": [
+        "gap-fill",
+        "grouped-mean"
+      ]
+    },
+    {
+      "id": "ment-central-tendency-mcq-72",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-central-tendency",
+      "question": "Andhra Pradesh sends 25 members to the Lok Sabha. What is the mean of the first 25 even natural numbers, 2, 4, 6 and so on?",
+      "options": [
+        "25",
+        "24",
+        "26",
+        "25.5"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-central-tendency-note-start-here",
+      "explanation": "26 is correct. The sum of the first n even numbers is n(n + 1), so the mean is n + 1 = 26. Check: 25 x 26 = 650, and 650 / 25 = 26.\n\n**Why not the others**\n- 25 — this is the mean of the first 25 odd numbers, which is n\n- 24 — this is n minus 1 and matches neither list\n- 25.5 — this is the mean of the natural numbers 1 to 50, not of the even numbers\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| First n even numbers | Sum n(n + 1), mean n + 1 |\n| First n odd numbers | Sum n squared, mean n |\n| Here | n = 25, so the even-number mean is 26 and the odd-number mean is 25 |\n\n*Source: Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation.*",
+      "source": "Standard statistics definitions (mean, harmonic form for average speed, totals); Andhra Pradesh sends 25 members to the Lok Sabha (Election Commission of India); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Mean of even numbers"
+      ],
+      "tags": [
+        "gap-fill",
+        "mean-formula"
+      ]
     }
   ]
 }

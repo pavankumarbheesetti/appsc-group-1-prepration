@@ -2159,12 +2159,12 @@
       "subtopicId": "ment-clocks-calendars-ages",
       "question": "At what time between 5 and 6 o'clock do the two hands of a clock first make an angle of 60 degrees?",
       "options": [
-        "5:16 4/11",
         "5:38 2/11",
+        "5:16 4/11",
         "5:21 9/11",
         "5:27 3/11"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "noteRef": "ment-clocks-calendars-ages-note-start-here",
       "explanation": "5:16 4/11 is correct. M = 2 x (30 x 5 minus 60) / 11 = 180 / 11 = 16 4/11 minutes past 5.\n\n**Why not the others**\n- 5:38 2/11 — this is the second time the angle is 60 degrees\n- 5:21 9/11 — this is not a time when the angle is 60 degrees\n- 5:27 3/11 — this is not a time when the angle is 60 degrees\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Formula | M = 2 x (30H minus A) / 11 for the first time |\n| First time | 5:16 4/11 |\n| Second time | 5:38 2/11 |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
       "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
@@ -2209,12 +2209,12 @@
       "subtopicId": "ment-clocks-calendars-ages",
       "question": "The sum of the present ages of a father and his son is 56 years. After how many years will the sum of their ages be 80 years?",
       "options": [
-        "12 years",
         "24 years",
+        "12 years",
         "6 years",
         "8 years"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "noteRef": "ment-clocks-calendars-ages-note-start-here",
       "explanation": "12 years is correct. Both get one year older each year, so the sum grows by 2 every year. The sum must rise by 24, so it takes 12 years.\n\n**Why not the others**\n- 24 years — this forgets that two people are ageing\n- 6 years — this divides by 4 instead of 2\n- 8 years — this divides by 3 instead of 2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Sum now | 56 |\n| Sum later | 80 |\n| Growth | 2 a year, so 24 / 2 = 12 years |\n\n*Source: Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes.*",
       "source": "Gregorian calendar and clock-hand rules checked with Python datetime and exact fractions; Wikipedia and Britannica for the Andhra Pradesh (1 November 1956) and Telangana (2 June 2014) dates; the topic notes",
@@ -2225,6 +2225,150 @@
       "tags": [
         "gap-fill",
         "ages"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-88",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "Andhra Pradesh Formation Day is observed on 1 November. Which day of the week is 1 November 2026?",
+      "options": [
+        "Saturday",
+        "Friday",
+        "Monday",
+        "Sunday"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "Sunday is correct. Take 1 January 2026, which is a Thursday. The days from 1 January to 1 November 2026 are 31 + 28 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 31 = 304. Since 304 = 7 x 43 + 3, there are 3 odd days, and Thursday plus 3 days is Sunday.\n\n**Why not the others**\n- Saturday — this is only 2 odd days after Thursday\n- Monday — this is 4 odd days after Thursday\n- Friday — this is only 1 odd day after Thursday\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Reference date | 1 January 2026 is a Thursday |\n| Days from 1 January to 1 November 2026 | 304, which is 43 weeks and 3 odd days |\n| Result | Thursday plus 3 days is Sunday |\n\n*Source: Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions.*",
+      "source": "Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions",
+      "verified": true,
+      "covers": [
+        "Weekday of a date"
+      ],
+      "tags": [
+        "gap-fill",
+        "calendar"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-89",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "November 2026 begins on a Sunday and has 30 days. How many Sundays does November 2026 have?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "3"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "5 is correct. A 30-day month is 28 days plus 2 extra days. The weekdays of the 1st and the 2nd each occur 5 times. The 1st is a Sunday, so the Sundays are 1, 8, 15, 22 and 29, which makes 5. Monday, the 2nd, also occurs 5 times.\n\n**Why not the others**\n- 4 — every weekday occurs 4 times in the first 28 days, but the 1st and 2nd occur once more\n- 6 — a 30-day month cannot hold 6 of one weekday, which needs at least 36 days\n- 3 — this is fewer than the 4 that every weekday has in 28 days\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 31-day month | 28 days plus 3 extra, so the weekdays of the 1st, 2nd and 3rd occur 5 times |\n| 30-day month | The weekdays of the 1st and 2nd occur 5 times |\n| February | Only the weekday of the 1st occurs 5 times in a leap year, and none does otherwise |\n| November 2026 | Sundays on 1, 8, 15, 22 and 29 |\n\n*Source: Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions.*",
+      "source": "Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions",
+      "verified": true,
+      "covers": [
+        "Weekday count in a month"
+      ],
+      "tags": [
+        "gap-fill",
+        "calendar"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-90",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "1 January 2028 is a Saturday. Which day of the week is 31 December 2028?",
+      "options": [
+        "Sunday",
+        "Saturday",
+        "Monday",
+        "Friday"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "Sunday is correct. 2028 is a leap year with 366 days, which is 52 weeks and 2 odd days. So 31 December falls 1 weekday later than 1 January, and Saturday plus 1 is Sunday. In an ordinary year of 365 days, 31 December falls on the same weekday as 1 January.\n\n**Why not the others**\n- Saturday — this would be right for an ordinary year, but 2028 is a leap year\n- Monday — this adds 2 days, which is the number of odd days in the whole year, not the shift to the last day\n- Friday — the weekday moves forward, not backward\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Ordinary year | 31 December has the same weekday as 1 January, for example 2026 Thursday to Thursday |\n| Leap year | 31 December is one weekday later, for example 2028 Saturday to Sunday |\n| Leap year test | 2028 is divisible by 4 |\n\n*Source: Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions.*",
+      "source": "Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions",
+      "verified": true,
+      "covers": [
+        "Last day of the year"
+      ],
+      "tags": [
+        "gap-fill",
+        "calendar"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-91",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "A 24-hour railway timetable shows a departure at 15:20. What is the smaller angle between the hour hand and the minute hand of an analogue clock at that time?",
+      "options": [
+        "40 degrees",
+        "10 degrees",
+        "30 degrees",
+        "20 degrees"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "20 degrees is correct. Subtract 12 from the hour to get 3:20. The angle is abs(30H - 5.5M) = |30 x 3 - 5.5 x 20| = abs(90 - 110) = 20 degrees.\n\n**Why not the others**\n- 10 degrees — this is half of the correct angle\n- 30 degrees — this comes from using 30H alone with no minute correction\n- 40 degrees — this is twice the correct angle\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| 24-hour time | Subtract 12 from the hour first, so 15:20 is 3:20 |\n| Angle formula | abs(30H - 5.5M) degrees, and use 360 minus the result if it exceeds 180 |\n| Here | abs(90 - 110) = 20 degrees |\n\n*Source: Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions.*",
+      "source": "Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions",
+      "verified": true,
+      "covers": [
+        "24-hour clock angle"
+      ],
+      "tags": [
+        "gap-fill",
+        "clock"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-92",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "The time shown on a clock is 12:30. What is the time shown by its mirror image?",
+      "options": [
+        "11:30",
+        "12:30",
+        "6:30",
+        "11:00"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "11:30 is correct. The mirror image of a clock time is 11:60 minus the time. For 12:30, take 12:30 as 0:30 for the subtraction: 11:60 minus 0:30 = 11:30. A time from 12:00 to 12:59 is treated as 0:xx, which is why the result is 11:xx.\n\n**Why not the others**\n- 12:30 — this would be the time itself, but the mirror reverses the positions of the hands\n- 6:30 — this is the time for the opposite direction of the hour hand, not the mirror\n- 11:00 — this subtracts only the hour and forgets the 30 minutes\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mirror image rule | Mirror time = 11:60 minus the given time |\n| Times between 12:00 and 1:00 | Treat 12 as 0, so the mirror image of 12:30 is 11:30 |\n| Check | The minute hand at 30 points straight down in both |\n\n*Source: Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions.*",
+      "source": "Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions",
+      "verified": true,
+      "covers": [
+        "Mirror image of 12:xx"
+      ],
+      "tags": [
+        "gap-fill",
+        "mirror"
+      ]
+    },
+    {
+      "id": "ment-clocks-calendars-ages-mcq-93",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-clocks-calendars-ages",
+      "question": "The average age of 4 members of a family is 30 years. After 5 years a newborn baby joins the family. What is the average age of the 5 members at that time?",
+      "options": [
+        "28 years",
+        "35 years",
+        "30 years",
+        "32 years"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-clocks-calendars-ages-note-start-here",
+      "explanation": "28 years is correct. After 5 years each of the 4 members is 5 years older, so their total age is 4 x 35 = 140. The newborn adds 0 years, so the average of the 5 members is 140 / 5 = 28 years.\n\n**Why not the others**\n- 35 years — this is the average of the original 4 members after 5 years, before the baby joins\n- 30 years — this is the old average and ignores both the 5 years and the baby\n- 32 years — this does not match the total of 140 over 5 members\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| After n years | Every member is n years older, so the average of the same group rises by n |\n| A newborn joining | Adds a member of age 0, so the average falls |\n| Here | (4 x 35 + 0) / 5 = 28 |\n\n*Source: Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions.*",
+      "source": "Standard calendar and clock rules (odd days, 12 and 24 hour clocks, mirror images); Andhra Pradesh Formation Day is 1 November (Government of Andhra Pradesh); every answer checked by Python datetime and exact fractions",
+      "verified": true,
+      "covers": [
+        "Average age with a newborn"
+      ],
+      "tags": [
+        "gap-fill",
+        "age-average"
       ]
     }
   ]

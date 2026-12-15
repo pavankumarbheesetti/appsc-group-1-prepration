@@ -1911,12 +1911,12 @@
       "subtopicId": "ment-algebra-bodmas",
       "question": "Which value of k gives the pair 2x + 3y = 5 and 4x + 6y = k infinitely many solutions?",
       "options": [
-        "5",
         "10",
+        "5",
         "12",
         "20"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "noteRef": "ment-algebra-bodmas-note-start-here",
       "explanation": "10 is correct. The ratios a1/a2 = b1/b2 = 1/2 already match, so the lines coincide only when c1/c2 is also 1/2, which gives k = 10.\n\n**Why not the others**\n- 5 — this repeats the right-hand side of the first equation, which gives no matching ratio\n- 12 — this gives parallel lines and no solution\n- 20 — the ratio 5/20 is 1/4, not 1/2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Ratios | 2/4 = 3/6 = 1/2 |\n| Third ratio | 5/k = 1/2, so k = 10 |\n| k = 12 | No solution |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
       "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
@@ -1985,10 +1985,10 @@
       "options": [
         "3 1/2",
         "2 3/4",
-        "2 1/2",
-        "2 1/4"
+        "2 1/4",
+        "2 1/2"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "noteRef": "ment-algebra-bodmas-note-start-here",
       "explanation": "2 1/2 is correct. 3 3/4 = 15/4 and 1 1/2 of 5 = 7 1/2 = 15/2. Then (15/4) divided by (15/2) = 1/2. Adding 2 gives 2 1/2.\n\n**Why not the others**\n- 2 3/4 — this does not follow from 15/4 divided by 15/2\n- 3 1/2 — this treats the division result as 1 1/2 instead of 1/2\n- 2 1/4 — this does not follow from 15/4 divided by 15/2\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Mixed fractions | 3 3/4 = 15/4, 1 1/2 = 3/2 |\n| Of | 3/2 x 5 = 15/2 |\n| Division | 15/4 / 15/2 = 1/2 |\n\n*Source: Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes.*",
       "source": "Standard algebra rules (discriminant, sum and product of roots, pairs of linear equations, AM-GM-HM, three-variable identity, mixed fractions in BODMAS); every answer checked by calculation in python; the topic notes",
@@ -1999,6 +1999,155 @@
       "tags": [
         "gap-fill",
         "bodmas"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-79",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Two parties together won all 175 seats of the Andhra Pradesh Legislative Assembly in a mock election exercise. One party won 25 seats more than the other. How many seats did the party with more seats win?",
+      "options": [
+        "150",
+        "75",
+        "125",
+        "100"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "100 is correct. Let the smaller party win x seats, so the other wins x + 25. Then x + (x + 25) = 175, which gives 2x = 150 and x = 75. The larger party wins 75 + 25 = 100 seats.\n\n**Why not the others**\n- 75 — this is the seat count of the smaller party, not the larger one\n- 125 — this would leave only 50 seats for the other party, a gap of 75, not 25\n- 150 — this would leave only 25 seats for the other party, a gap of 125, not 25\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Two numbers with a given sum S | If one number is x, the other is S minus x |\n| Two numbers with sum S and difference d | Larger = (S + d) / 2 and smaller = (S - d) / 2 |\n| Here | S = 175 and d = 25, so larger = 100 and smaller = 75 |\n\n*Source: Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation.*",
+      "source": "Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Sum and difference word problem"
+      ],
+      "tags": [
+        "gap-fill",
+        "word-problem"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-80",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "The sum of three consecutive integers is 87. What is the largest of the three integers?",
+      "options": [
+        "30",
+        "29",
+        "28",
+        "31"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "30 is correct. Three consecutive integers are x, x + 1 and x + 2. Their sum is 3x + 3 = 87, so x = 28. The integers are 28, 29 and 30, and the largest is 30.\n\n**Why not the others**\n- 28 — this is the smallest integer, x\n- 29 — this is the middle integer, which is also the mean 87 / 3\n- 31 — the integers 29, 30 and 31 add up to 90, not 87\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Consecutive integers | x, x + 1, x + 2 |\n| Consecutive even or odd integers | x, x + 2, x + 4 |\n| Middle value of three consecutive integers | The sum divided by 3, here 87 / 3 = 29 |\n| Here | 28 + 29 + 30 = 87 |\n\n*Source: Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation.*",
+      "source": "Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Consecutive integers"
+      ],
+      "tags": [
+        "gap-fill",
+        "word-problem"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-81",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "A father is three times as old as his son. After 10 years the father will be twice as old as the son. What is the present age of the son?",
+      "options": [
+        "8 years",
+        "10 years",
+        "12 years",
+        "15 years"
+      ],
+      "answerIndex": 1,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "10 years is correct. Let the son be x years old now, so the father is 3x. After 10 years the ages are x + 10 and 3x + 10, and 3x + 10 = 2(x + 10) gives x = 10. The father is 30 now.\n\n**Why not the others**\n- 8 years — then the father is 24, and after 10 years the ages 34 and 18 are not in the ratio 2 to 1\n- 12 years — then the father is 36, and after 10 years the ages 46 and 22 are not in the ratio 2 to 1\n- 15 years — then the father is 45, and after 10 years the ages 55 and 25 are not in the ratio 2 to 1\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Age problems | Write both ages now, then write both ages after t years by adding t to each |\n| Now | Son x and father 3x |\n| After 10 years | Son x + 10 and father 3x + 10 = 2(x + 10), so x = 10 |\n\n*Source: Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation.*",
+      "source": "Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Age equation"
+      ],
+      "tags": [
+        "gap-fill",
+        "word-problem"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-82",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Find the approximate value of 49.8 x 4.1 divided by 9.9, using rounding to easy numbers.",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "20 is correct. In an approximation question round each number to a nearby easy value: 49.8 becomes 50, 4.1 becomes 4 and 9.9 becomes 10. Then 50 x 4 / 10 = 20. The exact value is about 20.6, and 20 is the closest option.\n\n**Why not the others**\n- 10 — this is half of the rounded answer\n- 15 — this is far from 20.6\n- 30 — this is far from 20.6\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Approximation method | Round each number to a nearby easy value, compute, and pick the closest option |\n| Rounded values | 49.8 to 50, 4.1 to 4, 9.9 to 10 |\n| Result | 50 x 4 / 10 = 20, and the exact value is about 20.6 |\n\n*Source: Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation.*",
+      "source": "Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Approximation"
+      ],
+      "tags": [
+        "gap-fill",
+        "approximation"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-83",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "What is the sum to infinity of the series 1 + 2(1/2) + 3(1/4) + 4(1/8) + ... , in which each term is the term number times a power of 1/2?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-algebra-bodmas-note-start-here",
+      "explanation": "4 is correct. This is an arithmetico-geometric series (AGP) with common ratio r = 1/2. Write S, then subtract rS: S - S/2 = 1 + 1/2 + 1/4 + ... = 2, so S/2 = 2 and S = 4. The same result comes from 1 / (1 - r) squared = 1 / (1/2) squared = 4.\n\n**Why not the others**\n- 2 — this is the sum of the plain GP 1 + 1/2 + 1/4 + ..., which ignores the multipliers 1, 2, 3\n- 3 — the first eight terms already add up to more than 3.5\n- 8 — this is twice the correct sum\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| AGP | Each term is an arithmetic multiplier times a geometric term |\n| Method | Find S, then S minus rS, which reduces to a plain GP |\n| Shortcut | 1 + 2r + 3r squared + ... = 1 / (1 - r) squared for r less than 1 |\n| Here | r = 1/2, so the sum is 4 |\n\n*Source: Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation.*",
+      "source": "Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "AGP sum"
+      ],
+      "tags": [
+        "gap-fill",
+        "agp"
+      ]
+    },
+    {
+      "id": "ment-algebra-bodmas-mcq-84",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-algebra-bodmas",
+      "question": "Consider the following statements about set counts using a Venn diagram:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "statements": [
+        "If 60 of 100 people like tea and 35 of them like both tea and coffee, then 25 people like tea only.",
+        "For any two sets, n(A - B) is equal to n(A) + n(B).",
+        "If a party wins 100 of the 175 seats in the Andhra Pradesh Legislative Assembly, the number of seats it does not win is 75."
+      ],
+      "noteRef": "ment-algebra-bodmas-note-bodmas",
+      "explanation": "Statements 1 and 3 are correct. For two sets, n(A - B) = n(A) - n(A and B), so tea only is 60 - 35 = 25. The complement is n(A') = n(universe) - n(A), so 175 - 100 = 75. Statement 2 is wrong because n(A - B) removes the overlap from A, while n(A) + n(B) adds the two sets together.\n\n**Why not the others**\n- 1 and 2 only — statement 3 is correct and statement 2 is wrong\n- 2 and 3 only — statement 1 is correct and statement 2 is wrong\n- 1, 2 and 3 — statement 2 is wrong; n(A - B) = n(A) - n(A and B)\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| n(A - B) | n(A) - n(A and B), the number in A only |\n| Complement n(A') | n(universe) - n(A) |\n| Tea only | 60 - 35 = 25 |\n| Seats not won | 175 - 100 = 75 |\n\n*Source: Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation.*",
+      "source": "Standard school algebra, set theory and approximation methods; Andhra Pradesh Legislative Assembly has 175 seats (PRS Legislative Research); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "n(A - B) and complement"
+      ],
+      "tags": [
+        "gap-fill",
+        "sets"
       ]
     }
   ]

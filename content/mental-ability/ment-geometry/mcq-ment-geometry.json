@@ -2448,6 +2448,131 @@
         "gap-fill",
         "statements"
       ]
+    },
+    {
+      "id": "ment-geometry-mcq-97",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "In triangle ABC, the sides AB and AC are equal and the angle at A is 40 degrees. What is the size of the angle at B?",
+      "options": [
+        "100 degrees",
+        "40 degrees",
+        "80 degrees",
+        "70 degrees"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "70 degrees is correct. In an isosceles triangle the angles opposite the equal sides are equal, so angle B = angle C. The angles of a triangle add up to 180 degrees, so angle B + angle C = 180 - 40 = 140, and each is 70 degrees.\n\n**Why not the others**\n- 40 degrees — this is the angle at A, not at B\n- 80 degrees — this is 40 x 2, which has no basis in the angle sum\n- 100 degrees — this would make the angle sum 240 degrees\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Isosceles triangle | Angles opposite equal sides are equal |\n| Equilateral triangle | 60 degrees at every corner |\n| Angle sum of a triangle | 180 degrees |\n| Here | Base angles are (180 - 40) / 2 = 70 degrees each |\n\n*Source: Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Isosceles base angles"
+      ],
+      "tags": [
+        "gap-fill",
+        "triangle"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-98",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "A rhombus-shaped plot in an Andhra Pradesh village has diagonals of 16 m and 12 m. What is the length of each side of the plot?",
+      "options": [
+        "10 m",
+        "14 m",
+        "8 m",
+        "12 m"
+      ],
+      "answerIndex": 0,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "10 m is correct. The diagonals of a rhombus bisect each other at right angles, so each side is the hypotenuse of a right triangle with legs of half of each diagonal, which are 8 m and 6 m. The side is the square root of 8 squared plus 6 squared, which is the square root of 100, or 10 m.\n\n**Why not the others**\n- 14 m — this is the mean of the two diagonals and has no basis in the figure\n- 8 m — this is half of the longer diagonal, one leg of the right triangle\n- 12 m — this is the shorter diagonal, not a side\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Rhombus | All sides are equal and the diagonals bisect each other at right angles |\n| Half diagonals | 8 m and 6 m |\n| Side | The square root of 64 + 36, which is 10 m |\n\n*Source: Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Rhombus side from diagonals"
+      ],
+      "tags": [
+        "gap-fill",
+        "quadrilateral"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-99",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "Consider the following statements about quadrilaterals:\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "statements": [
+        "The diagonals of a rectangle are equal in length.",
+        "The diagonals of a rhombus bisect each other at right angles.",
+        "The diagonals of every parallelogram are equal in length."
+      ],
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong because the diagonals of a parallelogram only bisect each other. They are equal only when the parallelogram is a rectangle, so a general parallelogram or a rhombus has unequal diagonals.\n\n**Why not the others**\n- 1 and 3 only — statement 3 is wrong; only a rectangle (and a square) has equal diagonals\n- 2 and 3 only — statement 1 is correct, so this option leaves out a correct statement\n- 1, 2 and 3 — statement 3 is wrong\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Parallelogram | Opposite sides and angles are equal, and the diagonals bisect each other |\n| Rhombus | All sides equal, and the diagonals bisect at right angles |\n| Rectangle | All angles 90 degrees, and the diagonals are equal |\n| Trapezium | Only one pair of sides is parallel |\n\n*Source: Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Quadrilateral properties"
+      ],
+      "tags": [
+        "gap-fill",
+        "quadrilateral"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-100",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "A straight line passes through the point (1, 5) and has a slope of 3. What is the y-intercept of the line?",
+      "options": [
+        "8",
+        "3",
+        "5",
+        "2"
+      ],
+      "answerIndex": 3,
+      "noteRef": "ment-geometry-note-start-here",
+      "explanation": "2 is correct. A line through (x1, y1) with slope m is y - y1 = m(x - x1), so y - 5 = 3(x - 1), which gives y = 3x + 2. In the form y = mx + c, the y-intercept is c = 2. Check: at x = 1, y = 3 + 2 = 5.\n\n**Why not the others**\n- 3 — this is the slope m, not the intercept c\n- 5 — this is the y-coordinate of the given point, not the intercept\n- 8 — this comes from adding 3 to 5 instead of subtracting the slope times x1\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| Slope-intercept form | y = mx + c has slope m and y-intercept c |\n| Point-slope form | y - y1 = m(x - x1) |\n| Here | y = 3x + 2, so c = 2 |\n\n*Source: Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Line equation and intercept"
+      ],
+      "tags": [
+        "gap-fill",
+        "coordinate"
+      ]
+    },
+    {
+      "id": "ment-geometry-mcq-101",
+      "subjectCode": "MENT",
+      "subtopicId": "ment-geometry",
+      "question": "A straight canal on the map grid of an Andhra Pradesh district follows the line 3x + 4y = 12, with distances in km. What is the area of the triangle that this line makes with the two coordinate axes?",
+      "options": [
+        "3 square km",
+        "12 square km",
+        "6 square km",
+        "7 square km"
+      ],
+      "answerIndex": 2,
+      "noteRef": "ment-geometry-note-triangle-facts",
+      "explanation": "6 square km is correct. Put y = 0 to get the x-intercept: 3x = 12, so x = 4. Put x = 0 to get the y-intercept: 4y = 12, so y = 3. The triangle with the axes has base 4 and height 3, so its area is 1/2 x 4 x 3 = 6 square km.\n\n**Why not the others**\n- 12 square km — this is 4 x 3 with no half, which is the area of the rectangle\n- 3 square km — this is the y-intercept, not an area\n- 7 square km — this adds the intercepts 4 + 3, which is not an area\n\n**Key facts**\n| Item | Fact |\n|---|---|\n| x-intercept | Put y = 0, which gives x = 4 |\n| y-intercept | Put x = 0, which gives y = 3 |\n| Area with the axes | 1/2 x 4 x 3 = 6 |\n\n*Source: Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation.*",
+      "source": "Standard Euclidean geometry (triangle and quadrilateral properties) and coordinate geometry (slope and intercepts, NCERT Class 9 to 10 mathematics); every answer checked by calculation",
+      "verified": true,
+      "covers": [
+        "Intercepts and area"
+      ],
+      "tags": [
+        "gap-fill",
+        "coordinate"
+      ]
     }
   ]
 }
